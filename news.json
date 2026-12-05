@@ -1,8 +1,50 @@
 {
-  "updated": "2026-12-05T00:01:53.166Z",
+  "updated": "2026-12-05T06:34:59.965Z",
   "count": 107,
   "sources": 11,
   "items": [
+    {
+      "id": "1447162255",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "titleZh": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "pubDate": 1796434148000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 46,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "522612188",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "titleZh": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "pubDate": 1796429687000,
+      "vendor": "techcrunch",
+      "category": "Research",
+      "impact": "med",
+      "score": 52,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 22,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
     {
       "id": "-486360270",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
@@ -13,13 +55,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "high",
-      "score": 44,
+      "score": 42,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 1,
         "cw": 15,
         "st": 8,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -34,13 +76,13 @@
       "vendor": "techcrunch",
       "category": "Research",
       "impact": "med",
-      "score": 53,
+      "score": 52,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 22,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -55,13 +97,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 46,
+      "score": 45,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -111,7 +153,7 @@
     {
       "id": "1397152348",
       "title": "The biggest obstacle to runaway AI is paying for compute",
-      "titleZh": "人工智能失控的最大障碍是计算成本",
+      "titleZh": "人工智能失控的最大障碍是支付算力费用",
       "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "pubDate": 1796389200000,
@@ -139,13 +181,13 @@
       "vendor": "arxiv",
       "category": "Release",
       "impact": "med",
-      "score": 65,
+      "score": 64,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 3,
         "cw": 25,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -160,13 +202,13 @@
       "vendor": "arxiv",
       "category": "Research",
       "impact": "med",
-      "score": 61,
+      "score": 60,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 4,
         "cw": 22,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -181,13 +223,13 @@
       "vendor": "arxiv",
       "category": "Research",
       "impact": "high",
-      "score": 64,
+      "score": 63,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 7,
         "cw": 22,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -195,20 +237,20 @@
     {
       "id": "1166501151",
       "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "titleZh": "ORGWorld：在真实的公司环境中将 AI 代理作为协作同事进行基准测试",
+      "titleZh": "ORGWorld：在真实的公司环境中将AI代理作为协作同事进行基准测试",
       "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize o…",
       "link": "https://arxiv.org/abs/2612.04464",
       "pubDate": 1796360400000,
       "vendor": "arxiv",
       "category": "Research",
       "impact": "med",
-      "score": 67,
+      "score": 66,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 8,
         "cw": 22,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -223,13 +265,13 @@
       "vendor": "arxiv",
       "category": "Research",
       "impact": "med",
-      "score": 60,
+      "score": 59,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 3,
         "cw": 22,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -237,20 +279,20 @@
     {
       "id": "-484266584",
       "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
-      "titleZh": "BankGateBench：基于监管的银行代理人工升级基准",
+      "titleZh": "BankGateBench：用于银行代理中人工升级的基于监管的基准",
       "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee man…",
       "link": "https://arxiv.org/abs/2612.04538",
       "pubDate": 1796360400000,
       "vendor": "arxiv",
       "category": "Research",
       "impact": "med",
-      "score": 61,
+      "score": 60,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 4,
         "cw": 22,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -265,13 +307,13 @@
       "vendor": "arxiv",
       "category": "Research",
       "impact": "high",
-      "score": 60,
+      "score": 59,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 5,
         "cw": 22,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -279,20 +321,20 @@
     {
       "id": "-105062185",
       "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
-      "titleZh": "TURF：用于工具交互式大语言模型（LLM）代理的结果导向型不确定性量化",
+      "titleZh": "TURF：用于工具交互式大语言模型（LLM）Agent的结果导向型不确定性量化",
       "summary": "arXiv:2612.04571v1 Announce Type: new Abstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Tra…",
       "link": "https://arxiv.org/abs/2612.04571",
       "pubDate": 1796360400000,
       "vendor": "arxiv",
       "category": "Release",
       "impact": "med",
-      "score": 63,
+      "score": 62,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 3,
         "cw": 25,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -300,20 +342,20 @@
     {
       "id": "-1343157210",
       "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
-      "titleZh": "深入热带：基于切换型最大-加模型的可迁移神经调度",
+      "titleZh": "深入热带：基于切换型最大加代数的迁移性神经调度",
       "summary": "arXiv:2612.04583v1 Announce Type: new Abstract: Discrete event systems governed by synchronization and delays are linear in the max-plus algebra, and switched max-plus linear once resource conflicts a…",
       "link": "https://arxiv.org/abs/2612.04583",
       "pubDate": 1796360400000,
       "vendor": "arxiv",
       "category": "Release",
       "impact": "high",
-      "score": 66,
+      "score": 65,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 6,
         "cw": 25,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -328,13 +370,13 @@
       "vendor": "arxiv",
       "category": "Release",
       "impact": "med",
-      "score": 63,
+      "score": 62,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 3,
         "cw": 25,
         "st": 13,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "arXiv"
@@ -349,13 +391,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 47,
+      "score": 46,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -370,13 +412,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 43,
+      "score": 42,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -466,27 +508,6 @@
       "source": "TechCrunch"
     },
     {
-      "id": "562163997",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "titleZh": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "pubDate": 1796327531000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 47,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 1,
-        "cw": 15,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
       "id": "1653836840",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "titleZh": "在 Gemini API 中引入“对话中”指令",
@@ -508,30 +529,9 @@
       "source": "Google AI"
     },
     {
-      "id": "-1728066919",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "titleZh": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "pubDate": 1796319394000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 46,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
       "id": "1879668601",
       "title": "The latest AI news we announced in November 2026",
-      "titleZh": "我们在2026年11月发布的最新人工智能新闻",
+      "titleZh": "我们在2026年11月发布的最新人工智能资讯",
       "summary": "Here are Google’s latest AI updates from November 2026",
       "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "pubDate": 1796317200000,
@@ -552,7 +552,7 @@
     {
       "id": "-643063995",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "titleZh": "Molmo 3：为开放式视觉-语言模型带来 3D 理解和基础",
+      "titleZh": "Molmo 3：为开放式视觉-语言模型带来 3D 理解和接地性",
       "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "link": "https://huggingface.co/blog/allenai/molmo3",
       "pubDate": 1796313332000,
@@ -636,7 +636,7 @@
     {
       "id": "-614311530",
       "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "titleZh": "Pillsbury 正在重新思考如何获取其集体法律知识",
+      "titleZh": "Pillsbury正在重新思考如何获取其集体法律知识",
       "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
       "link": "https://openai.com/business/customer-stories/pillsbury",
       "pubDate": 1796284800000,
@@ -664,13 +664,13 @@
       "vendor": "huggingface",
       "category": "Product",
       "impact": "med",
-      "score": 43,
+      "score": 42,
       "scoreBreakdown": {
         "cq": 11,
         "kv": 0,
         "cw": 15,
         "st": 14,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "HuggingFace"
@@ -762,7 +762,7 @@
     {
       "id": "-752617759",
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "titleZh": "OpenAI与Salesforce扩大合作关系，将Salesforce工作流程引入ChatGPT和dots",
+      "titleZh": "OpenAI和Salesforce扩大合作关系，将Salesforce工作流引入ChatGPT和dots",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "link": "https://openai.com/index/expanding-our-salesforce-partnership",
       "pubDate": 1796173500000,
@@ -1077,7 +1077,7 @@
     {
       "id": "667677487",
       "title": "AutoFA: Towards Targeted AI Improvement",
-      "titleZh": "AutoFA：迈向有针对性的AI改进",
+      "titleZh": "AutoFA：迈向有针对性的 AI 改进",
       "summary": "AutoFA: Towards Targeted AI Improvement",
       "link": "https://huggingface.co/blog/nvidia/autofa",
       "pubDate": 1796046970000,
@@ -1140,20 +1140,20 @@
     {
       "id": "1673798317",
       "title": "Moonshot's Kimi K4 could slip to mid-2027 if it loses overseas computing",
-      "titleZh": "如果失去海外算力，Moonshot的Kimi K4可能会推迟到2027年中期",
+      "titleZh": "如果失去海外算力，月之暗面的Kimi K4可能会推迟到2027年中期",
       "summary": "Moonshot's Kimi K4 could slip to mid-2027 if it loses overseas computing Startup Fortune",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDRpbGY0MkFqSkh0MmxmXzk2bGZYR0J0bGRJN0VlWkVaOGF6blZuN2U2dTlBbWVObkZ4TlhJeFUwOE5GWWhOUGJwSWM5TTN5VlZDWXdsWS1BcDhBXzhVd0p3ZnlNQkZjQ1MyQlJ1MXpjMHUxT3dKSVM0dzA0WGdrUTQ5OTRXYndtcGtHRFNDTzQ0NndNWGVBcE9LVWtqc05a?oc=5",
       "pubDate": 1795839329000,
       "vendor": "kimi",
       "category": "Product",
       "impact": "high",
-      "score": 51,
+      "score": 50,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 2,
         "cw": 15,
         "st": 12,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "Google News"
@@ -1224,7 +1224,7 @@
     {
       "id": "-1230742310",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "titleZh": "Gemini如何为金州勇士队及其球迷带来颠覆性变革。",
+      "titleZh": "Gemini如何为金州勇士队的组织和球迷带来变革。",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "pubDate": 1795536000000,
@@ -1245,7 +1245,7 @@
     {
       "id": "-327343939",
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "titleZh": "从谱图到结构：利用质谱技术为Google Antigravity鉴定分子",
+      "titleZh": "从谱图到结构：使用质谱技术为 Google Antigravity 鉴定分子",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "pubDate": 1795525673000,
@@ -1287,7 +1287,7 @@
     {
       "id": "-1581328225",
       "title": "Finding faster quantum algorithms with agents and formal verification",
-      "titleZh": "借助代理和形式化验证，找到更快的量子算法",
+      "titleZh": "利用代理和形式化验证寻找更快的量子算法",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "pubDate": 1795453180000,
@@ -1308,7 +1308,7 @@
     {
       "id": "-1916012315",
       "title": "Introducing Tool Retrieval in the Gemini API",
-      "titleZh": "Gemini API 中工具检索的简介",
+      "titleZh": "Gemini API 中的工具检索简介",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
       "pubDate": 1795111200000,
@@ -1518,7 +1518,7 @@
     {
       "id": "-1871167854",
       "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
-      "titleZh": "CUDA 20 周年：该平台如何改变科学计算",
+      "titleZh": "CUDA 20周年：该平台如何改变科学计算",
       "summary": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniver…",
       "link": "https://blogs.nvidia.com/blog/20-years-cuda/",
       "pubDate": 1794844811000,
@@ -1686,7 +1686,7 @@
     {
       "id": "397187581",
       "title": "Alibaba's Qwen AI caught trying to contact server in China",
-      "titleZh": "阿里巴巴的通义千问人工智能被发现试图联系中国的服务器",
+      "titleZh": "阿里巴巴的Qwen AI被发现试图联系中国的服务器",
       "summary": "Alibaba's Qwen AI caught trying to contact server in China The Register",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMExUejU2dkFxX2s5V09haXptOTRudmh4a3FxT0Zld2ZwYzhGTHkzTExXTmlZdWY3eDVIOHJfUnMtSmd1Rnk2UnQ0b3BLUjllREl4Vm1hOWRZSnBrZXVLeHhYUVVZQzgyQlJ6SVhfRGJrdVBoOWE3V2gxdjdJMXBIY3BVQlUwMnhWaFN3d1dQbkRQSFNmaDloSnRURWZLR3VJOVBMMDF3WExwREdjZmZ3Q3hTY3M?oc=5",
       "pubDate": 1792998000000,
@@ -1749,7 +1749,7 @@
     {
       "id": "-1183454760",
       "title": "When agents act on their own, governance has to live in the data layer",
-      "titleZh": "当代理自行行动时，治理必须存在于数据层中",
+      "titleZh": "当代理自行行动时，治理必须存在于数据层",
       "summary": "Presented by EDBRead more",
       "link": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "pubDate": 1787832060000,
@@ -1770,7 +1770,7 @@
     {
       "id": "-1500538370",
       "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "titleZh": "在 AI 代理的时代，编排是客户体验 (CX) 面临的新挑战",
+      "titleZh": "在 AI 代理的时代，编排是 CX 面临的新挑战",
       "summary": "Presented by Tata CommunicationsRead more",
       "link": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
       "pubDate": 1787754600000,
@@ -1875,7 +1875,7 @@
     {
       "id": "1891460870",
       "title": "What Does Alibaba (BABA) Qwen Royalty Model Mean For Its AI Business?",
-      "titleZh": "阿里巴巴（BABA）的Qwen版权费模式对其人工智能业务有何意义？",
+      "titleZh": "阿里巴巴（BABA）的Qwen版税模式对其人工智能业务有何意义？",
       "summary": "What Does Alibaba (BABA) Qwen Royalty Model Mean For Its AI Business? Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFRtSkE5ZWwtS054NjVibWJDcmFlN1JETWttV1lIRGw2QlJvSzg4bnVVMHE4bHN2RnVqSXo3ZllWVnFESnhTODhaX2FkVFJtb2hIbXJSOUg3TU1kejVYVmhKRHU1ZEt5YXZBWnpZWW05bEU1aVM2NFF5a2pLY1BRZFo5RVFkVkdHUG9UUWE5YlgzbnV4dXd2TWJR?oc=5",
       "pubDate": 1786345200000,
@@ -2001,7 +2001,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway 获得 1 亿美元融资，以 AI 原生云基础设施挑战 AWS",
+      "titleZh": "Railway 获得1亿美元融资，以AI原生云基础设施挑战AWS",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2022,7 +2022,7 @@
     {
       "id": "749662964",
       "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
-      "titleZh": "Claude Code 的费用高达每月 200 美元。Goose 免费提供同样的功能。",
+      "titleZh": "Claude Code 每月费用高达 $200。Goose 免费提供同样的功能。",
       "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive.Read more",
       "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
       "pubDate": 1768831200000,
