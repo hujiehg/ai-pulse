@@ -1,8 +1,50 @@
 {
-  "updated": "2026-12-06T12:47:43.981Z",
+  "updated": "2026-12-06T21:02:28.126Z",
   "count": 117,
   "sources": 12,
   "items": [
+    {
+      "id": "966781141",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "titleZh": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "pubDate": 1796588962000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 47,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "204238140",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "titleZh": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "pubDate": 1796574756000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 44,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
     {
       "id": "1005940830",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -13,13 +55,13 @@
       "vendor": "techcrunch",
       "category": "Release",
       "impact": "high",
-      "score": 62,
+      "score": 61,
       "scoreBreakdown": {
         "cq": 22,
         "kv": 3,
         "cw": 25,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -34,13 +76,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 41,
+      "score": 40,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -55,13 +97,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 43,
+      "score": 42,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -69,7 +111,7 @@
     {
       "id": "697525879",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "titleZh": "OpenAI和Anthropic关于近期密码学进展的联合声明",
+      "titleZh": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "pubDate": 1796461200000,
@@ -132,7 +174,7 @@
     {
       "id": "-486360270",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
+      "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都对芯片“饥渴难耐”",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "pubDate": 1796422055000,
@@ -181,13 +223,13 @@
       "vendor": "qwen",
       "category": "Research",
       "impact": "high",
-      "score": 55,
+      "score": 54,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -202,13 +244,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 44,
+      "score": 43,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -223,13 +265,13 @@
       "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 51,
+      "score": 50,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -244,13 +286,13 @@
       "vendor": "huggingface",
       "category": "Research",
       "impact": "med",
-      "score": 50,
+      "score": 49,
       "scoreBreakdown": {
         "cq": 11,
         "kv": 0,
         "cw": 22,
         "st": 14,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "HuggingFace"
@@ -258,20 +300,20 @@
     {
       "id": "-219755911",
       "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
-      "titleZh": "DeepSeek可能会因大规模网络攻击的风险而限制开源人工智能模型",
+      "titleZh": "DeepSeek或将限制开源人工智能模型，以防范大规模网络攻击的风险",
       "summary": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81V0UxYzBUZkc3VkFXLTh6cXR3Z2UwR3JvSTVyV2k0MmVOWEF1VVpsTG1pYloyM0dsQWJNTEhncVFyQ2F3VWNVUU52MGV5QXBlOTFKZFZDUFlTZUVvQW5TRkRoV0tjVnRkVjdZS3E2MHJ1MGl3X194YWpB0gF_QVVfeXFMT2ljX0FTVngzT1JRNVlsUmh5bk1GSk5ZMWVIRFo0QXNuSjJHZ1RDRmFrcDM5UXhIQmcwTlJ4UlR1YW9QNExRLW12RG0xVkhDNHVzMG5YcGlNS04tb21WaXVuT19ybXdLT0dvVDJCU1RIRnRRQkhrSFc5ZHh2aGIzVQ?oc=5",
       "pubDate": 1796394393000,
       "vendor": "deepseek",
       "category": "Safety",
       "impact": "med",
-      "score": 48,
+      "score": 47,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 3,
         "cw": 10,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -286,42 +328,21 @@
       "vendor": "qwen",
       "category": "Research",
       "impact": "med",
-      "score": 57,
+      "score": 56,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
     },
     {
-      "id": "1397152348",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "titleZh": "人工智能失控的最大障碍是支付计算费用",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "pubDate": 1796389200000,
-      "vendor": "techcrunch",
-      "category": "Agent",
-      "impact": "med",
-      "score": 39,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 12,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
       "id": "354007440",
       "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "titleZh": "阿里巴巴的新开源Qwen模型以0.55美元的价格运行任务，比其前身便宜约6倍。",
+      "titleZh": "阿里巴巴的新型开源Qwen模型以0.55美元的价格运行任务，比其前身便宜约6倍。",
       "summary": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor The Decoder",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
       "pubDate": 1796379456000,
@@ -342,7 +363,7 @@
     {
       "id": "1290689233",
       "title": "DeepSeek Sets Limits on Open-Weight AI Releases",
-      "titleZh": "DeepSeek 对开源权重 AI 的发布设定了限制",
+      "titleZh": "DeepSeek 对开源权重人工智能发布设定限制",
       "summary": "DeepSeek Sets Limits on Open-Weight AI Releases Technology Org",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJibFFQeFJTbkZBMk9lcWpUa2ZwN2RzcXNYZUNDQ0gyUDFmMjV0SnREZW5Dem1GaDlHMVVhVmhvQUhralppY0hFXzRhZDRZSnlLdWRudGhsNnBHSEQ0Qi1KYXlkMnVOckdoQzZKNHBrQWhNUjNoWmJRalVEYldBT3JIUDNVWVRVOFNKV2x6TFQzZmZtRkoyUDBXOA?oc=5",
       "pubDate": 1796375700000,
@@ -468,7 +489,7 @@
     {
       "id": "1166501151",
       "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "titleZh": "ORGWorld：在真实的公司环境中将AI代理作为协作同事进行基准测试",
+      "titleZh": "ORGWorld：在真实的公司环境中将 AI 代理作为协作同事进行基准测试",
       "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize o…",
       "link": "https://arxiv.org/abs/2612.04464",
       "pubDate": 1796360400000,
@@ -489,7 +510,7 @@
     {
       "id": "-1395416284",
       "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-      "titleZh": "TagOut：在不过度拒绝或做出虚假承诺的情况下安全地限制客服代表工具",
+      "titleZh": "TagOut：在不过度拒绝或做出虚假承诺的情况下安全地限制代理工具",
       "summary": "arXiv:2612.04470v1 Announce Type: new Abstract: AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an attached…",
       "link": "https://arxiv.org/abs/2612.04470",
       "pubDate": 1796360400000,
@@ -552,7 +573,7 @@
     {
       "id": "-105062185",
       "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
-      "titleZh": "TURF：用于工具交互式大语言模型（LLM）代理的结果导向型不确定性量化",
+      "titleZh": "TURF：用于工具交互式大语言模型（LLM）Agent的结果导向型不确定性量化",
       "summary": "arXiv:2612.04571v1 Announce Type: new Abstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Tra…",
       "link": "https://arxiv.org/abs/2612.04571",
       "pubDate": 1796360400000,
@@ -573,7 +594,7 @@
     {
       "id": "-1343157210",
       "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
-      "titleZh": "深入热带：基于切换型最大加代数的迁移性神经调度",
+      "titleZh": "深入热带：基于切换式最大-加模型的可迁移神经调度",
       "summary": "arXiv:2612.04583v1 Announce Type: new Abstract: Discrete event systems governed by synchronization and delays are linear in the max-plus algebra, and switched max-plus linear once resource conflicts a…",
       "link": "https://arxiv.org/abs/2612.04583",
       "pubDate": 1796360400000,
@@ -655,27 +676,6 @@
       "source": "Google News"
     },
     {
-      "id": "-200279205",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "titleZh": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "pubDate": 1796344552000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 45,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
       "id": "-1324352305",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "titleZh": "Sierra 使用 Codex 在 2 天内完成了 3 个月的工作量",
@@ -720,7 +720,7 @@
     {
       "id": "1037955325",
       "title": "DeepSeek Signals Growing Limits of Open-Source AI",
-      "titleZh": "DeepSeek 揭示开源人工智能的日益明显局限性",
+      "titleZh": "DeepSeek 揭示开源人工智能的日益凸显的局限性",
       "summary": "DeepSeek Signals Growing Limits of Open-Source AI Gizmodo",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDhkazlYdVhDeUNvZjRMd082cWdyUGxwWndodGNRVG9BSHUyX2x5Q1ItSGFlWTl1X2ttczdzeVJuSHg1Ql9rbjR2bHplbTJXTUNwMTUxdWxTVmFVdTY4VktGdFNGT1o1WVpqMFE2V0llZUJ1NUo3Wlh6d0JrV0ZHMEdXYVc4RDVYZXVlZkhDTQ?oc=5",
       "pubDate": 1796332215000,
@@ -783,7 +783,7 @@
     {
       "id": "-304152225",
       "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
-      "titleZh": "DeepSeek或将以网络攻击为由限制其最强大的模型",
+      "titleZh": "DeepSeek或将限制其最强大的模型，理由是网络攻击",
       "summary": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks WSJ",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5",
       "pubDate": 1796318640000,
@@ -993,7 +993,7 @@
     {
       "id": "179821993",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "titleZh": "VisionPsy2：推动设备端 VLM 突破 10 亿参数大关",
+      "titleZh": "VisionPsy2：推动设备端 VLM 迈向 10 亿参数以下的新疆域",
       "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "pubDate": 1796274091000,
@@ -1077,7 +1077,7 @@
     {
       "id": "-755787063",
       "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "titleZh": "阿里云通义千问发布全双工语音模型Qwen-Audio-3.1-Live，该模型可在Agent工作时进行语音对话",
+      "titleZh": "阿里巴巴通义千问发布全双工语音模型Qwen-Audio-3.1-Live，可在Agent工作时进行语音对话",
       "summary": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
       "pubDate": 1796218933000,
@@ -1098,7 +1098,7 @@
     {
       "id": "-254445324",
       "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips",
-      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以在华为芯片上运行人工智能",
+      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码，以便在华为芯片上运行人工智能",
       "summary": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
       "pubDate": 1796200212000,
@@ -1287,7 +1287,7 @@
     {
       "id": "-2115157368",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间情报处理速度",
+      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，加速从地球到轨道的地理空间智能",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially p…",
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "pubDate": 1796119247000,
@@ -1434,7 +1434,7 @@
     {
       "id": "-1878667822",
       "title": "We're rolling out a new model training control for Search Services History.",
-      "titleZh": "我们正在推出一项针对“搜索服务历史记录”的新模型训练控制功能。",
+      "titleZh": "我们正在为“搜索服务历史记录”推出新的模型训练控制功能。",
       "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
       "pubDate": 1796050800000,
@@ -1483,13 +1483,13 @@
       "vendor": "qwen",
       "category": "Research",
       "impact": "med",
-      "score": 56,
+      "score": 55,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "Google News"
@@ -1497,7 +1497,7 @@
     {
       "id": "-817593568",
       "title": "Moonshot AI Eyes IPO as Kimi K3 Drives ARR to $300M",
-      "titleZh": "随着Kimi K3将年度经常性收入推至3亿美元，Moonshot AI正考虑IPO",
+      "titleZh": "随着Kimi K3将ARR推至3亿美元，Moonshot AI正考虑IPO",
       "summary": "Moonshot AI Eyes IPO as Kimi K3 Drives ARR to $300M TechRepublic",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5",
       "pubDate": 1795766400000,
@@ -1518,7 +1518,7 @@
     {
       "id": "-1230742310",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "titleZh": "Gemini如何为金州勇士队及其球迷带来颠覆性变革。",
+      "titleZh": "Gemini如何为金州勇士队的组织和球迷带来颠覆性变革。",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "pubDate": 1795536000000,
@@ -1539,7 +1539,7 @@
     {
       "id": "-327343939",
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "titleZh": "从谱图到结构：使用质谱技术为Google Antigravity鉴定分子",
+      "titleZh": "从谱图到结构：利用质谱技术为Google Antigravity鉴定分子",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "pubDate": 1795525673000,
@@ -1581,7 +1581,7 @@
     {
       "id": "-1581328225",
       "title": "Finding faster quantum algorithms with agents and formal verification",
-      "titleZh": "借助代理和形式化验证，找到更快的量子算法",
+      "titleZh": "借助代理和形式化验证寻找更快的量子算法",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "pubDate": 1795453180000,
@@ -1623,7 +1623,7 @@
     {
       "id": "1342133570",
       "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "titleZh": "Walter Isaacson谈论人工智能时代的好奇心和创造力。",
+      "titleZh": "Walter Isaacson谈人工智能时代的好奇心与创造力。",
       "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
       "pubDate": 1795107600000,
@@ -1833,7 +1833,7 @@
     {
       "id": "-1871167854",
       "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
-      "titleZh": "CUDA 20周年：该平台如何改变科学计算",
+      "titleZh": "CUDA 20 周年：该平台如何改变科学计算",
       "summary": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniver…",
       "link": "https://blogs.nvidia.com/blog/20-years-cuda/",
       "pubDate": 1794844811000,
@@ -1875,7 +1875,7 @@
     {
       "id": "1068220548",
       "title": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten",
-      "titleZh": "随着基准得分的增长趋于平缓，月之暗面 AI 将 Kimi 模型从编码转向科学",
+      "titleZh": "随着基准得分增长趋于平缓，月之暗面 AI 将 Kimi 模型从编码转向科学",
       "summary": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten The Decoder",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0U1Q09VT0FiYVVVZklnTjB6a3MzQm4wTXExdTRqSG1LdXpfWWU3MUdrNjg3M3RnSzliZmJiN21ScldFT0QyOHQxRFlkcGJTSXNWTVRtWU1zaEoyVnRsWTlSMHBLdzV3dWNJT0FCdjNfN18xandubGlWc2IzN19jbWdhQXp5d083T3FCYUVXc2xWa25IVTJadW5RN2ZRcUt2UDNCYV8wY0Q?oc=5",
       "pubDate": 1794816000000,
@@ -2022,7 +2022,7 @@
     {
       "id": "2147151731",
       "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "titleZh": "企业人工智能的真正风险并不在于自主代理。而是它们之间的复杂性。",
+      "titleZh": "企业人工智能的真正风险并不是自主代理。而是它们之间的复杂性。",
       "summary": "Presented by GraviteeRead more",
       "link": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
       "pubDate": 1787839260000,
@@ -2106,7 +2106,7 @@
     {
       "id": "257049637",
       "title": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic",
-      "titleZh": "中国月之暗面人工智能公司声称Kimi K3可以与OpenAI和Anthropic相媲美",
+      "titleZh": "中国月之暗面（Moonshot AI）声称Kimi K3可以与OpenAI和Anthropic相媲美",
       "summary": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRWRCTzZXLWRlVV9jYTRzN3ktc1lFLWExbVlPa09HSVEwR0VyVWhxYkcxNG5mRUVHcDdGRVFaQ0hoOU95OHQ5ZmtRWkYxcnh6Z2dkYUowZ0FmQQ?oc=5",
       "pubDate": 1784271600000,
@@ -2127,7 +2127,7 @@
     {
       "id": "-1808614551",
       "title": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift",
-      "titleZh": "中国人工智能已然升级，并使人们的目光重新聚焦于开放权重模型的转变",
+      "titleZh": "中国人工智能已然升级，并使人们的注意力重新聚焦于开放权重模型的转变",
       "summary": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift CNBC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2gxRHB2VXl2NEdXWHowb0QtcEFsanhlQk5zTEQzWE03cjd5QWluNjV0VWtWUi1Ia2JIOFVQODdhYWloYTdxR0xWOU5MSHBXazJkeEo4SW1Db2I2Ul9CMjRjeVBLLUVFWS1objBHNy1Rb2NYYTFQT0pKWlZja0tVMThCWlJ3SkFVY3N6VmJB0gGTAUFVX3lxTE1sd0lHVWVmRHpwZ1FtV3BGV1E0TGpLRzhuWE14QTZ6ZUJjblBEdXVFYnhtbnJYR3BCcHhPVFFUcmxOS1cxU0NmMnc4VkwydVpIZVZPWUVQdUo4aDhRc3lEaWh1N0JWcy1iZTdHZldtZm1RN0c4WTNYQlV3REJtZVhjZjBVd0tuTzhnTmNLS1lHRl90NA?oc=5",
       "pubDate": 1784271600000,
@@ -2148,7 +2148,7 @@
     {
       "id": "888498936",
       "title": "China's Moonshot unveils world's largest open AI model, closing in on US rivals",
-      "titleZh": "中国Moonshot发布全球最大开源人工智能模型，与美国竞争对手的差距正在缩小",
+      "titleZh": "中国Moonshot推出全球最大开源人工智能模型，与美国竞争对手的差距正在缩小",
       "summary": "China's Moonshot unveils world's largest open AI model, closing in on US rivals Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUFBidnJRbHRkSDh4WXNUVlBOY1VmZ3NCSlRhQzEwZWY3dGJfeXlMQ1FWN1FheElOWU0wdFBJZ2p0Y0VDSnd2RDlDSExSQ3lOb19UYkc4Q0d6UEtsQzN4TWg2LWtianhwbEgtZmR4OWs4QU9QbjM3RkJqNHI2TmgzRVRxcXhuRlE4ZHdlRFRvNlBvWUxYUkFQRmZ1Y3NaeWh1V0swM2NHaW5NcEg2UGdiOHFMMzN4bGMweVE?oc=5",
       "pubDate": 1784271600000,
@@ -2232,7 +2232,7 @@
     {
       "id": "749662964",
       "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
-      "titleZh": "Claude Code的费用高达每月200美元。Goose 免费提供同样的功能。",
+      "titleZh": "Claude Code 的费用高达每月 200 美元。Goose 免费提供同样的功能。",
       "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive.Read more",
       "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
       "pubDate": 1768831200000,
@@ -2253,7 +2253,7 @@
     {
       "id": "251294355",
       "title": "Technology, recovery, and responsibility",
-      "titleZh": "技术、恢复和责任",
+      "titleZh": "技术、回收和责任",
       "summary": "By Sriram Rajamani, Managing Director, Microsoft Research India We started 2021 with the hope that the COVID-19 vaccines will immunize enough of the world’s population to give herd immunity in the com…",
       "link": "https://news.microsoft.com/en-in/technology-recovery-and-responsibility-sriram-rajamani/",
       "pubDate": 1615961906000,
@@ -2400,7 +2400,7 @@
     {
       "id": "-150806068",
       "title": "Microsoft announces program to accelerate growth of agritech startups in India",
-      "titleZh": "微软宣布推出一项计划，以加速印度农业科技初创企业的成长",
+      "titleZh": "微软宣布推出计划，以加速印度农业科技初创企业的成长",
       "summary": "New Delhi, June 03, 2020: Microsoft announced the launch of a program for agritech startups in India that are committed to driving transformation in agriculture. The Microsoft for Agritech Startups pr…",
       "link": "https://news.microsoft.com/en-in/microsoft-agritech-startups-program-india-launch/",
       "pubDate": 1591162175000,
