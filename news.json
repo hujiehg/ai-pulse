@@ -1,28 +1,280 @@
 {
-  "updated": "2026-12-08T00:59:59.084Z",
+  "updated": "2026-12-08T11:39:29.995Z",
   "count": 117,
   "sources": 12,
   "items": [
     {
+      "id": "1117907396",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "titleZh": "为什么个性化 LLM 代理无法更新隐性偏好",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th…",
+      "link": "https://arxiv.org/abs/2612.06323",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Release",
+      "impact": "high",
+      "score": 69,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 9,
+        "cw": 25,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1673954133",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "titleZh": "大型语言模型如何自主执行决策分析：在经典的因果关系图中，边界在哪里？",
+      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di…",
+      "link": "https://arxiv.org/abs/2612.06327",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Product",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 8,
+        "cw": 15,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-1497952329",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "titleZh": "SWO：用于自我改进型人工智能代理的结构化工作流优化",
+      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp…",
+      "link": "https://arxiv.org/abs/2612.06334",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 64,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 5,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-1509384337",
+      "title": "OwnPI: Your Own Principal Investigator",
+      "titleZh": "OwnPI：您自己的主要研究者",
+      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains cha…",
+      "link": "https://arxiv.org/abs/2612.06341",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Product",
+      "impact": "med",
+      "score": 51,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 3,
+        "cw": 15,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1336106435",
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "titleZh": "语言-质量精度：有限日志和无限模型语言的测度论视角",
+      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass…",
+      "link": "https://arxiv.org/abs/2612.06345",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-514808773",
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "titleZh": "TRACE：在协变量和后验漂移下对文本进行代理因果估计的基准测试",
+      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightfo…",
+      "link": "https://arxiv.org/abs/2612.06351",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 64,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 7,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "2076679647",
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "titleZh": "Nomi-Mem：受海马体-新皮层启发的LLM代理稀疏-密集记忆自组织",
+      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Rele…",
+      "link": "https://arxiv.org/abs/2612.06375",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 65,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1354594791",
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "titleZh": "可解释性需要四个层面：识别、行为、决策和预测",
+      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Predi…",
+      "link": "https://arxiv.org/abs/2612.06379",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 66,
+      "scoreBreakdown": {
+        "cq": 22,
+        "kv": 5,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-690821985",
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "titleZh": "从置信度到可靠性：采用自适应JEV级联的误差受控在线LLM评判",
+      "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective jud…",
+      "link": "https://arxiv.org/abs/2612.06384",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 3,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-81553295",
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "titleZh": "HARNESS-SHIFT：在工作流转变下对代理Harness进行循证自我修改",
+      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions u…",
+      "link": "https://arxiv.org/abs/2612.06385",
+      "pubDate": 1796706000000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 3,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "372325687",
+      "title": "Post-quantum SSH on the Hub",
+      "titleZh": "Hub 上的后量子 SSH",
+      "summary": "Post-quantum SSH on the Hub",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "pubDate": 1796688000000,
+      "vendor": "huggingface",
+      "category": "Product",
+      "impact": "med",
+      "score": 40,
+      "scoreBreakdown": {
+        "cq": 7,
+        "kv": 0,
+        "cw": 15,
+        "st": 14,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "HuggingFace"
+    },
+    {
       "id": "1294070799",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "titleZh": "Instinct 与 DoorDash 合作，提供由派送员负责的派送服务",
+      "titleZh": "Instinct 与 DoorDash 合作，推出由派送员负责的派送服务",
       "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
       "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "pubDate": 1796685694000,
       "vendor": "techcrunch",
       "category": "Agent",
       "impact": "med",
-      "score": 42,
+      "score": 40,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 12,
         "st": 8,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
+    },
+    {
+      "id": "828712483",
+      "title": "Nvidia's non-public deal with China may have helped DeepSeek train an AI model — TechCrunch",
+      "titleZh": "Nvidia's non-public deal with China may have helped DeepSeek train an AI model — TechCrunch",
+      "summary": "Nvidia's non-public deal with China may have helped DeepSeek train an AI model — TechCrunch UA.NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWZPQ2NXU0JxWUNEajhsanZhVUV1cmEzMTV4WVlRc3pMWE41S05fMnF2S3g3bHJkNXpsZzE5THhxRm9UaFlsZ0lhX1pnTnJMVno1TW50dzNjOUMzTExiZ3g3Y1NrWlIzT2wwcUg3cTFGeEMwTld3LWNDS3dOckdmLVNXZkg2a1ExRkJtSHlxOUpFZUVZbGstVHJqcE11RjRTVGxNN2c4T3pBNHF3b3JRT211TG1QdWFCNzdYdWg2QzBZZ05qRGJuRDlVdjBwUUNt?oc=5",
+      "pubDate": 1796679192000,
+      "vendor": "deepseek",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 2,
+        "cw": 22,
+        "st": 12,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "Google News"
     },
     {
       "id": "835687202",
@@ -34,13 +286,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 52,
+      "score": 51,
       "scoreBreakdown": {
         "cq": 22,
         "kv": 2,
         "cw": 15,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -55,13 +307,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 42,
+      "score": 41,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -111,7 +363,7 @@
     {
       "id": "-963560580",
       "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "titleZh": "特斯拉与SpaceX因估值分歧取消合并计划",
+      "titleZh": "特斯拉与SpaceX因估值分歧取消合并",
       "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
       "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
       "pubDate": 1796652555000,
@@ -153,7 +405,7 @@
     {
       "id": "790992164",
       "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "titleZh": "QIZ Security完成1900万美元A轮融资，承诺在网络安全形势严峻的当下提供更出色的加密技术",
+      "titleZh": "QIZ Security完成1900万美元A轮融资，承诺在网络安全形势严峻的当下提供更好的加密技术",
       "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
       "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
       "pubDate": 1796648400000,
@@ -172,214 +424,25 @@
       "source": "TechCrunch"
     },
     {
-      "id": "1117907396",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "titleZh": "为什么个性化大语言模型代理无法更新隐性偏好",
-      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts th…",
-      "link": "https://arxiv.org/abs/2612.06323",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Release",
-      "impact": "high",
-      "score": 69,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 9,
-        "cw": 25,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1673954133",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "titleZh": "大型语言模型如何自主执行决策分析：在经典的因果关系图中，边界在哪里？",
-      "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence di…",
-      "link": "https://arxiv.org/abs/2612.06327",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Product",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 8,
-        "cw": 15,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1497952329",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "titleZh": "SWO：用于自我改进型人工智能代理的结构化工作流优化",
-      "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow comp…",
-      "link": "https://arxiv.org/abs/2612.06334",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
+      "id": "666125994",
+      "title": "DeepSeek May Close Frontier AI Models Under New Safety Policy",
+      "titleZh": "根据新安全政策，DeepSeek可能会关闭前沿人工智能模型",
+      "summary": "DeepSeek May Close Frontier AI Models Under New Safety Policy Dataconomy",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTmNjbHpzMzJjUUpLVzRodHpmbjdPWUNTb2xuVFRES0R3YXJaYU5DSmROQmFPNVhvcHpEMlVRT3lobFR4cGVPa3dreWtWSHVUX2FveEF2eTdCaHU5a2hXZ3VTZHZ2bG9aUkNfeG9jVm5IQmdwdGZjSXFkOFlCR1JPMDI0dkF5ZWJrT3NCcWFHRUt2dFk?oc=5",
+      "pubDate": 1796628439000,
+      "vendor": "deepseek",
       "category": "Research",
       "impact": "med",
-      "score": 64,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1509384337",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "titleZh": "OwnPI：您自己的主要研究者",
-      "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains cha…",
-      "link": "https://arxiv.org/abs/2612.06341",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Product",
-      "impact": "med",
-      "score": 51,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 3,
-        "cw": 15,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1336106435",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "titleZh": "语言-质量精度：有限对数和无限模型语言的测度论视角",
-      "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass…",
-      "link": "https://arxiv.org/abs/2612.06345",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 61,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 4,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-514808773",
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "titleZh": "TRACE：在协变量和后验漂移下对文本进行智能体因果估计的基准测试",
-      "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightfo…",
-      "link": "https://arxiv.org/abs/2612.06351",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 64,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 7,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "2076679647",
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "titleZh": "Nomi-Mem：受海马体-新皮层启发的用于大语言模型（LLM）智能体的稀疏-密集记忆自组织",
-      "summary": "arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Rele…",
-      "link": "https://arxiv.org/abs/2612.06375",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 65,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 6,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1354594791",
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "titleZh": "可解释性需要四个层面：识别、行为、决策和预测",
-      "summary": "arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Predi…",
-      "link": "https://arxiv.org/abs/2612.06379",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 66,
-      "scoreBreakdown": {
-        "cq": 22,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-690821985",
-      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
-      "titleZh": "从置信度到可靠性：采用自适应JEV级联的误差受控在线LLM评判",
-      "summary": "arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective jud…",
-      "link": "https://arxiv.org/abs/2612.06384",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 60,
+      "score": 58,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 3,
         "cw": 22,
-        "st": 13,
-        "rc": 3,
+        "st": 12,
+        "rc": 2,
         "cs": 1
       },
-      "source": "arXiv"
-    },
-    {
-      "id": "-81553295",
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "titleZh": "HARNESS-SHIFT：在工作流转变下对代理Harness进行循证自我修改",
-      "summary": "arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions u…",
-      "link": "https://arxiv.org/abs/2612.06385",
-      "pubDate": 1796619600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 3,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
+      "source": "Google News"
     },
     {
       "id": "-1299542045",
@@ -464,6 +527,27 @@
         "cs": 1
       },
       "source": "TechCrunch"
+    },
+    {
+      "id": "-2092385678",
+      "title": "DeepSeek may stop releasing its most powerful AI models as open weights",
+      "titleZh": "DeepSeek可能不再以开放权重形式发布其最强大的AI模型",
+      "summary": "DeepSeek may stop releasing its most powerful AI models as open weights The Next Web",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
+      "pubDate": 1796572881000,
+      "vendor": "deepseek",
+      "category": "Research",
+      "impact": "med",
+      "score": 57,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 2,
+        "cw": 22,
+        "st": 12,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "Google News"
     },
     {
       "id": "697525879",
@@ -552,10 +636,10 @@
     {
       "id": "-219755911",
       "title": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks",
-      "titleZh": "DeepSeek或将限制开源人工智能模型，以防范大规模网络攻击风险",
+      "titleZh": "DeepSeek或将限制开源人工智能模型，以防范大规模网络攻击的风险",
       "summary": "DeepSeek May Restrict Open-Source AI Models Over Risks of Large-Scale Cyberattacks CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81V0UxYzBUZkc3VkFXLTh6cXR3Z2UwR3JvSTVyV2k0MmVOWEF1VVpsTG1pYloyM0dsQWJNTEhncVFyQ2F3VWNVUU52MGV5QXBlOTFKZFZDUFlTZUVvQW5TRkRoV0tjVnRkVjdZS3E2MHJ1MGl3X194YWpB0gF_QVVfeXFMT2ljX0FTVngzT1JRNVlsUmh5bk1GSk5ZMWVIRFo0QXNuSjJHZ1RDRmFrcDM5UXhIQmcwTlJ4UlR1YW9QNExRLW12RG0xVkhDNHVzMG5YcGlNS04tb21WaXVuT19ybXdLT0dvVDJCU1RIRnRRQkhrSFc5ZHh2aGIzVQ?oc=5",
-      "pubDate": 1796394393000,
+      "pubDate": 1796393052000,
       "vendor": "deepseek",
       "category": "Safety",
       "impact": "med",
@@ -594,7 +678,7 @@
     {
       "id": "354007440",
       "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "titleZh": "阿里巴巴的新开源Qwen模型以0.55美元的价格运行任务，比其前身便宜约6倍。",
+      "titleZh": "阿里巴巴的新开源模型Qwen的运行任务费用为0.55美元，比其前身便宜约6倍。",
       "summary": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor The Decoder",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
       "pubDate": 1796379456000,
@@ -697,27 +781,6 @@
       "source": "Google News"
     },
     {
-      "id": "-739620489",
-      "title": "DeepSeek sets conditions for withholding its most advanced AI models",
-      "titleZh": "DeepSeek设定了不公开其最先进人工智能模型的条件",
-      "summary": "DeepSeek sets conditions for withholding its most advanced AI models Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MRUNwRHRzMl9jcVNlcjJ3SkMyVmVpdG5FMTBHcmxzZnl2NFdxLU1JRTJKSnZSMTRfUENsZzN6NEY3ZUtEUk1EZjhBMVJxUTlyWHpoZm1wa093UHB5am1qaFpTOG8teWM3QUFJYVNwOE9jUG8?oc=5",
-      "pubDate": 1796348665000,
-      "vendor": "deepseek",
-      "category": "Research",
-      "impact": "med",
-      "score": 56,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 2,
-        "cw": 22,
-        "st": 12,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "Google News"
-    },
-    {
       "id": "-1324352305",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "titleZh": "Sierra 使用 Codex 在 2 天内完成了 3 个月的工作量",
@@ -760,51 +823,9 @@
       "source": "HuggingFace"
     },
     {
-      "id": "1037955325",
-      "title": "DeepSeek Signals Growing Limits of Open-Source AI",
-      "titleZh": "DeepSeek 揭示开源人工智能的日益明显局限性",
-      "summary": "DeepSeek Signals Growing Limits of Open-Source AI Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDhkazlYdVhDeUNvZjRMd082cWdyUGxwWndodGNRVG9BSHUyX2x5Q1ItSGFlWTl1X2ttczdzeVJuSHg1Ql9rbjR2bHplbTJXTUNwMTUxdWxTVmFVdTY4VktGdFNGT1o1WVpqMFE2V0llZUJ1NUo3Wlh6d0JrV0ZHMEdXYVc4RDVYZXVlZkhDTQ?oc=5",
-      "pubDate": 1796332215000,
-      "vendor": "deepseek",
-      "category": "Product",
-      "impact": "med",
-      "score": 49,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 2,
-        "cw": 15,
-        "st": 12,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "Google News"
-    },
-    {
-      "id": "2086174267",
-      "title": "DeepSeek may withhold some AI models from open-source release",
-      "titleZh": "DeepSeek可能会不将某些人工智能模型以开源方式发布",
-      "summary": "DeepSeek may withhold some AI models from open-source release Quartz",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SdGNZcmNjYnlEUHF4cFk1X3hlZFdtYUFobVhEM1UxdUt3UEJuVVZVb245MThnNkRXRVVLVEdCZHhsZTZiVG5zVlZYRWZVOVFGWEJUaTBRVG03RlN5cGZ1MEJZeHE0MW5JYU5ZT2l1WlA?oc=5",
-      "pubDate": 1796323326000,
-      "vendor": "deepseek",
-      "category": "Release",
-      "impact": "high",
-      "score": 61,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 4,
-        "cw": 25,
-        "st": 12,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "Google News"
-    },
-    {
       "id": "1653836840",
       "title": "Introducing mid-conversation instructions in the Gemini API",
-      "titleZh": "在 Gemini API 中引入“对话中”指令",
+      "titleZh": "在 Gemini API 中引入对话中指令",
       "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "pubDate": 1796320800000,
@@ -825,7 +846,7 @@
     {
       "id": "-304152225",
       "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
-      "titleZh": "DeepSeek或将以网络攻击为由限制其最强大的模型",
+      "titleZh": "DeepSeek或将限制其最强大的模型，理由是网络攻击",
       "summary": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks WSJ",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5",
       "pubDate": 1796318640000,
@@ -867,7 +888,7 @@
     {
       "id": "-643063995",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "titleZh": "Molmo 3：为开放式视觉-语言模型带来 3D 理解和接地性",
+      "titleZh": "Molmo 3：为开放式视觉-语言模型带来 3D 理解和基础",
       "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "link": "https://huggingface.co/blog/allenai/molmo3",
       "pubDate": 1796313332000,
@@ -1035,7 +1056,7 @@
     {
       "id": "179821993",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "titleZh": "VisionPsy2：推动设备端 VLM 的 10 亿参数以下前沿技术",
+      "titleZh": "VisionPsy2：推动设备端 VLM 突破 10 亿参数大关",
       "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "pubDate": 1796274091000,
@@ -1119,7 +1140,7 @@
     {
       "id": "-755787063",
       "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "titleZh": "阿里巴巴通义千问发布全双工语音模型Qwen-Audio-3.1-Live，可在Agent工作时进行语音对话",
+      "titleZh": "阿里云通义千问发布全双工语音模型Qwen-Audio-3.1-Live，可在Agent工作时进行语音对话",
       "summary": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
       "pubDate": 1796218933000,
@@ -1140,7 +1161,7 @@
     {
       "id": "-254445324",
       "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips",
-      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以在华为芯片上运行人工智能",
+      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以便在华为芯片上运行人工智能",
       "summary": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
       "pubDate": 1796200212000,
@@ -1182,7 +1203,7 @@
     {
       "id": "-752617759",
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "titleZh": "OpenAI与Salesforce扩大合作，将Salesforce工作流程引入ChatGPT和dots",
+      "titleZh": "OpenAI和Salesforce扩大合作，将Salesforce工作流程引入ChatGPT和dots",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
       "link": "https://openai.com/index/expanding-our-salesforce-partnership",
       "pubDate": 1796173500000,
@@ -1329,20 +1350,20 @@
     {
       "id": "-2115157368",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，加速从地球到轨道的地理空间智能",
+      "titleZh": "NVIDIA GeoNeMo帮助开发人员构建代理，以加快从地球到轨道的地理空间情报处理速度",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially p…",
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "pubDate": 1796119247000,
       "vendor": "nvidia",
       "category": "Research",
       "impact": "med",
-      "score": 63,
+      "score": 62,
       "scoreBreakdown": {
         "cq": 24,
         "kv": 5,
         "cw": 22,
         "st": 10,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "NVIDIA"
@@ -1357,13 +1378,13 @@
       "vendor": "nvidia",
       "category": "Safety",
       "impact": "high",
-      "score": 49,
+      "score": 48,
       "scoreBreakdown": {
         "cq": 24,
         "kv": 3,
         "cw": 10,
         "st": 10,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "NVIDIA"
@@ -1378,13 +1399,13 @@
       "vendor": "nvidia",
       "category": "Product",
       "impact": "med",
-      "score": 56,
+      "score": 55,
       "scoreBreakdown": {
         "cq": 22,
         "kv": 7,
         "cw": 15,
         "st": 10,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "NVIDIA"
@@ -1399,13 +1420,13 @@
       "vendor": "nvidia",
       "category": "Research",
       "impact": "med",
-      "score": 66,
+      "score": 65,
       "scoreBreakdown": {
         "cq": 22,
         "kv": 10,
         "cw": 22,
         "st": 10,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "NVIDIA"
@@ -1453,27 +1474,6 @@
       "source": "Google AI"
     },
     {
-      "id": "-1369283073",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "titleZh": "Granite Docling V2：用于端到端文档转换的紧凑型视觉-语言模型",
-      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "pubDate": 1796051401000,
-      "vendor": "huggingface",
-      "category": "Research",
-      "impact": "med",
-      "score": 48,
-      "scoreBreakdown": {
-        "cq": 11,
-        "kv": 0,
-        "cw": 22,
-        "st": 14,
-        "rc": 0,
-        "cs": 1
-      },
-      "source": "HuggingFace"
-    },
-    {
       "id": "-1878667822",
       "title": "We're rolling out a new model training control for Search Services History.",
       "titleZh": "我们正在为“搜索服务历史记录”推出新的模型训练控制功能。",
@@ -1518,7 +1518,7 @@
     {
       "id": "-817593568",
       "title": "Moonshot AI Eyes IPO as Kimi K3 Drives ARR to $300M",
-      "titleZh": "随着Kimi K3将年度经常性收入推至3亿美元，Moonshot AI正考虑IPO",
+      "titleZh": "随着Kimi K3将ARR推至3亿美元，Moonshot AI正考虑IPO",
       "summary": "Moonshot AI Eyes IPO as Kimi K3 Drives ARR to $300M TechRepublic",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RT2tDYU1XQk9RUHpwZUhxbUttN3Y4UnVaeC1IUkJkbkJSVVdFZXNiMnl4TVhtY3dDaE5wQ0psTWF0S2tqUU9iQnFpcVlzWGRaSmRwYWlIc3pVYk9uaUhoc3VZWGFrczdVV0hKUkh2a2JqSVpIRE45Qnlzak4?oc=5",
       "pubDate": 1795766400000,
@@ -1539,7 +1539,7 @@
     {
       "id": "-1230742310",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "titleZh": "Gemini如何为金州勇士队的组织和球迷带来变革。",
+      "titleZh": "Gemini如何为金州勇士队及其球迷带来颠覆性变革。",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
       "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "pubDate": 1795536000000,
@@ -1602,7 +1602,7 @@
     {
       "id": "-1581328225",
       "title": "Finding faster quantum algorithms with agents and formal verification",
-      "titleZh": "借助代理和形式化验证来寻找更快的量子算法",
+      "titleZh": "利用代理和形式化验证寻找更快的量子算法",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "pubDate": 1795453180000,
@@ -1644,7 +1644,7 @@
     {
       "id": "1342133570",
       "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "titleZh": "Walter Isaacson谈人工智能时代的好奇心与创造力。",
+      "titleZh": "Walter Isaacson谈论人工智能时代的好奇心和创造力。",
       "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
       "pubDate": 1795107600000,
@@ -1812,7 +1812,7 @@
     {
       "id": "-813510184",
       "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-      "titleZh": "Lambda 利用 NVIDIA 光学技术提升 AI 工厂的弹性和效率",
+      "titleZh": "Lambda 利用 NVIDIA 光学技术提升 AI 工厂的韧性和效率",
       "summary": "To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-pac…",
       "link": "https://blogs.nvidia.com/blog/lambda-photonics/",
       "pubDate": 1794844851000,
@@ -1875,7 +1875,7 @@
     {
       "id": "1068220548",
       "title": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten",
-      "titleZh": "随着基准得分趋于平稳，月之暗面将 Kimi 模型从编码转向科学",
+      "titleZh": "随着基准得分的增长趋于平缓，月之暗面 AI 将 Kimi 模型从编码转向科学",
       "summary": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten The Decoder",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR0U1Q09VT0FiYVVVZklnTjB6a3MzQm4wTXExdTRqSG1LdXpfWWU3MUdrNjg3M3RnSzliZmJiN21ScldFT0QyOHQxRFlkcGJTSXNWTVRtWU1zaEoyVnRsWTlSMHBLdzV3dWNJT0FCdjNfN18xandubGlWc2IzN19jbWdhQXp5d083T3FCYUVXc2xWa25IVTJadW5RN2ZRcUt2UDNCYV8wY0Q?oc=5",
       "pubDate": 1794816000000,
@@ -2022,7 +2022,7 @@
     {
       "id": "2147151731",
       "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "titleZh": "企业人工智能的真正风险并不在于自主代理。而是它们之间的复杂性。",
+      "titleZh": "企业人工智能的真正风险并不是自主代理。而是它们之间的复杂性。",
       "summary": "Presented by GraviteeRead more",
       "link": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
       "pubDate": 1787839260000,
@@ -2106,7 +2106,7 @@
     {
       "id": "257049637",
       "title": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic",
-      "titleZh": "中国月之暗面的人工智能声称Kimi K3可以与OpenAI和Anthropic相媲美",
+      "titleZh": "中国月之暗面AI声称Kimi K3可与OpenAI和Anthropic媲美",
       "summary": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRWRCTzZXLWRlVV9jYTRzN3ktc1lFLWExbVlPa09HSVEwR0VyVWhxYkcxNG5mRUVHcDdGRVFaQ0hoOU95OHQ5ZmtRWkYxcnh6Z2dkYUowZ0FmQQ?oc=5",
       "pubDate": 1784271600000,
@@ -2127,7 +2127,7 @@
     {
       "id": "-1808614551",
       "title": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift",
-      "titleZh": "中国人工智能已然升级，并使人们重新关注开放权重模型的转变",
+      "titleZh": "中国人工智能已然升级，并使人们的注意力重新聚焦于开放权重模型的转变",
       "summary": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift CNBC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2gxRHB2VXl2NEdXWHowb0QtcEFsanhlQk5zTEQzWE03cjd5QWluNjV0VWtWUi1Ia2JIOFVQODdhYWloYTdxR0xWOU5MSHBXazJkeEo4SW1Db2I2Ul9CMjRjeVBLLUVFWS1objBHNy1Rb2NYYTFQT0pKWlZja0tVMThCWlJ3SkFVY3N6VmJB0gGTAUFVX3lxTE1sd0lHVWVmRHpwZ1FtV3BGV1E0TGpLRzhuWE14QTZ6ZUJjblBEdXVFYnhtbnJYR3BCcHhPVFFUcmxOS1cxU0NmMnc4VkwydVpIZVZPWUVQdUo4aDhRc3lEaWh1N0JWcy1iZTdHZldtZm1RN0c4WTNYQlV3REJtZVhjZjBVd0tuTzhnTmNLS1lHRl90NA?oc=5",
       "pubDate": 1784271600000,
@@ -2211,7 +2211,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway获得1亿美元融资，将以原生AI云基础设施向AWS发起挑战",
+      "titleZh": "Railway 获得 1 亿美元融资，以 AI 原生云基础设施挑战 AWS",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2232,7 +2232,7 @@
     {
       "id": "749662964",
       "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
-      "titleZh": "Claude Code 的费用高达每月 200 美元。Goose 免费提供同样的功能。",
+      "titleZh": "Claude Code的费用高达每月200美元。Goose 免费提供同样的功能。",
       "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive.Read more",
       "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
       "pubDate": 1768831200000,
@@ -2400,7 +2400,7 @@
     {
       "id": "-150806068",
       "title": "Microsoft announces program to accelerate growth of agritech startups in India",
-      "titleZh": "微软宣布一项计划，以加速印度农业科技初创企业的成长",
+      "titleZh": "微软宣布推出一项计划，以加速印度农业科技初创企业的成长",
       "summary": "New Delhi, June 03, 2020: Microsoft announced the launch of a program for agritech startups in India that are committed to driving transformation in agriculture. The Microsoft for Agritech Startups pr…",
       "link": "https://news.microsoft.com/en-in/microsoft-agritech-startups-program-india-launch/",
       "pubDate": 1591162175000,
@@ -2421,7 +2421,7 @@
     {
       "id": "297070690",
       "title": "Microsoft empowers startups in India to achieve more",
-      "titleZh": "微软助力印度的初创企业取得更多成就",
+      "titleZh": "微软助力印度初创企业成就更多",
       "summary": "Five startups showcase their unique propositions at Future Decoded Tech Summit Bengaluru, February 25, 2020: Startups are an indisputable innovation engine, and Microsoft is partnering with startups a…",
       "link": "https://news.microsoft.com/en-in/microsoft-empowers-startups-in-india-to-achieve-more/",
       "pubDate": 1582633175000,
