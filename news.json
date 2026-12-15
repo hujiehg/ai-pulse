@@ -1,8 +1,512 @@
 {
-  "updated": "2026-12-14T08:07:03.530Z",
+  "updated": "2026-12-15T05:26:48.038Z",
   "count": 117,
   "sources": 12,
   "items": [
+    {
+      "id": "-2001869153",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "titleZh": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "pubDate": 1797295607000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 44,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-1731275286",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "titleZh": "程序化推理：将请求编译成自我验证程序",
+      "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "pubDate": 1797284984000,
+      "vendor": "huggingface",
+      "category": "Product",
+      "impact": "med",
+      "score": 44,
+      "scoreBreakdown": {
+        "cq": 11,
+        "kv": 0,
+        "cw": 15,
+        "st": 14,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "HuggingFace"
+    },
+    {
+      "id": "-1917949770",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "titleZh": "在Nvidia的参与下，Perplexity的估值升至350亿美元",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "pubDate": 1797280912000,
+      "vendor": "techcrunch",
+      "category": "Funding",
+      "impact": "med",
+      "score": 48,
+      "scoreBreakdown": {
+        "cq": 14,
+        "kv": 2,
+        "cw": 20,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "209960902",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "titleZh": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "pubDate": 1797278400000,
+      "vendor": "openai",
+      "category": "Product",
+      "impact": "med",
+      "score": 54,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 0,
+        "cw": 15,
+        "st": 15,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "-1826650315",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "titleZh": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "pubDate": 1797277091000,
+      "vendor": "techcrunch",
+      "category": "Research",
+      "impact": "med",
+      "score": 52,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 22,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-582537758",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "titleZh": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "pubDate": 1797276748000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 43,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "603018059",
+      "title": "Meet Skydive",
+      "titleZh": "认识 Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "link": "https://openai.com/index/meet-skydive",
+      "pubDate": 1797271200000,
+      "vendor": "openai",
+      "category": "Product",
+      "impact": "med",
+      "score": 47,
+      "scoreBreakdown": {
+        "cq": 13,
+        "kv": 0,
+        "cw": 15,
+        "st": 15,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "-6819410",
+      "title": "Is insurance the answer?",
+      "titleZh": "保险是解决之道吗？",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "pubDate": 1797271200000,
+      "vendor": "openai",
+      "category": "Research",
+      "impact": "med",
+      "score": 53,
+      "scoreBreakdown": {
+        "cq": 12,
+        "kv": 0,
+        "cw": 22,
+        "st": 15,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "1811453594",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "titleZh": "Kara筹集820万美元，用实验室培育的钻石为AI芯片降温",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "pubDate": 1797267600000,
+      "vendor": "techcrunch",
+      "category": "Funding",
+      "impact": "med",
+      "score": 47,
+      "scoreBreakdown": {
+        "cq": 14,
+        "kv": 1,
+        "cw": 20,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "993523151",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "titleZh": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "pubDate": 1797267600000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 51,
+      "scoreBreakdown": {
+        "cq": 22,
+        "kv": 2,
+        "cw": 15,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-982109822",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "titleZh": "在超智能时代保留人类的理解力",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "pubDate": 1797249600000,
+      "vendor": "openai",
+      "category": "Research",
+      "impact": "med",
+      "score": 59,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 22,
+        "st": 15,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "-1928647020",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "titleZh": "审计自主形式化中的语义保真度：来自 Anthropic 对费马大定理的精益机械化的证据",
+      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematic…",
+      "link": "https://arxiv.org/abs/2612.17398",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Product",
+      "impact": "med",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 22,
+        "kv": 8,
+        "cw": 15,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-932960571",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "titleZh": "大语言模型作为自动化交易策略生成器",
+      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model …",
+      "link": "https://arxiv.org/abs/2612.17405",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "547448433",
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "titleZh": "在检索增强生成中厘清工程标准答案的正确性和证据来源",
+      "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply…",
+      "link": "https://arxiv.org/abs/2612.17422",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "high",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-433249853",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "titleZh": "正弛豫端口的无寄生三频定律",
+      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation f…",
+      "link": "https://arxiv.org/abs/2612.17425",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-1682969918",
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "titleZh": "带证明的假设检验：由人工智能进行的经认证的统计推断",
+      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as provi…",
+      "link": "https://arxiv.org/abs/2612.17446",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-862309628",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "titleZh": "从代理轨迹中学习可重用的偏序技能",
+      "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-O…",
+      "link": "https://arxiv.org/abs/2612.17451",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1203554042",
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "titleZh": "谁说了什么？分解多模态思维链中的模态信息",
+      "summary": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and expl…",
+      "link": "https://arxiv.org/abs/2612.17452",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 62,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "49918853",
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "titleZh": "OmniMemory：迈向统一的全模态记忆，用于长时程交互式助手",
+      "summary": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory m…",
+      "link": "https://arxiv.org/abs/2612.17453",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-952307601",
+      "title": "When Should Agents Build Reusable Tools?",
+      "titleZh": "代理应何时构建可重复使用的工具？",
+      "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investmen…",
+      "link": "https://arxiv.org/abs/2612.17463",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "high",
+      "score": 62,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-423299201",
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "titleZh": "MetaEnv：在工具环境合成中扩展世界的复杂性",
+      "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environmen…",
+      "link": "https://arxiv.org/abs/2612.17495",
+      "pubDate": 1797224400000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 63,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 5,
+        "cw": 22,
+        "st": 13,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-157535722",
+      "title": "How teams across MIXI build software with Codex",
+      "titleZh": "MIXI 的各个团队如何使用 Codex 构建软件",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "pubDate": 1797206400000,
+      "vendor": "openai",
+      "category": "Product",
+      "impact": "med",
+      "score": 49,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 15,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "379613713",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "titleZh": "在 CodeRabbit，设计师使用 Codex 将创意转化为软件",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "pubDate": 1797206400000,
+      "vendor": "openai",
+      "category": "Product",
+      "impact": "med",
+      "score": 49,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 15,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "-483160278",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "titleZh": "Ollive AI 通过 Decisions API 和 Codex 让坐席始终处于掌控之中",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "pubDate": 1797206400000,
+      "vendor": "openai",
+      "category": "Product",
+      "impact": "med",
+      "score": 49,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 15,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
     {
       "id": "-434447495",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -13,13 +517,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "high",
-      "score": 43,
+      "score": 42,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 2,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -34,34 +538,34 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 52,
+      "score": 51,
       "scoreBreakdown": {
         "cq": 22,
         "kv": 3,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
     },
     {
-      "id": "119458065",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "titleZh": "There’s more to the AI viking slop that’s circulating the internet",
+      "id": "-1214245724",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "titleZh": "There’s more to the AI Viking slop that’s circulating on the internet",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "pubDate": 1797177600000,
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 41,
+      "score": 40,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -69,20 +573,20 @@
     {
       "id": "296212279",
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "titleZh": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻止人工智能网络攻击",
+      "titleZh": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻碍人工智能网络攻击",
       "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
       "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "pubDate": 1797174000000,
       "vendor": "techcrunch",
       "category": "Research",
       "impact": "med",
-      "score": 50,
+      "score": 49,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 22,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -97,310 +601,16 @@
       "vendor": "deepseek",
       "category": "Product",
       "impact": "med",
-      "score": 51,
+      "score": 50,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 2,
         "cw": 15,
         "st": 12,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google News"
-    },
-    {
-      "id": "1517461150",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "titleZh": "谷歌可能已暂停与数据标注初创公司Mercor的合作",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "pubDate": 1797108656000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 42,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "300911814",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "titleZh": "OpenAI和Anthropic的前安全内部人士向立法者求助，以期遏制前雇主",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A…",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "pubDate": 1797098400000,
-      "vendor": "techcrunch",
-      "category": "Safety",
-      "impact": "med",
-      "score": 46,
-      "scoreBreakdown": {
-        "cq": 24,
-        "kv": 1,
-        "cw": 10,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "607086827",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "titleZh": "据报道，OpenAI的收入大幅放缓",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "pubDate": 1797096475000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 44,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "204876842",
-      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-      "titleZh": "评估结果是否是设计选择的产物？从生成式人工智能简历筛选的审计研究中汲取的经验教训",
-      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibil…",
-      "link": "https://arxiv.org/abs/2612.15599",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 58,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1596695772",
-      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-      "titleZh": "ChEBI2Logic：用于化学分类的自然语言到逻辑的翻译",
-      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but ma…",
-      "link": "https://arxiv.org/abs/2612.15625",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 62,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1743701162",
-      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-      "titleZh": "Qwen-SVG：通过纯代码表示实现统一的视觉-语言-音频生成",
-      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these …",
-      "link": "https://arxiv.org/abs/2612.15631",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 65,
-      "scoreBreakdown": {
-        "cq": 22,
-        "kv": 6,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1941246842",
-      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-      "titleZh": "用于多目标布尔优化问题的偏好引导算法",
-      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-opt…",
-      "link": "https://arxiv.org/abs/2612.15677",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Release",
-      "impact": "med",
-      "score": 63,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 5,
-        "cw": 25,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1031002342",
-      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-      "titleZh": "通过可编程的潜在上下文在架构层面进行线束/模型协同设计",
-      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, …",
-      "link": "https://arxiv.org/abs/2612.15697",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 58,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 3,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "845333643",
-      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
-      "titleZh": "人工智能走向主流：规模化时代与生成式人工智能的崛起",
-      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic asse…",
-      "link": "https://arxiv.org/abs/2612.15820",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1075322215",
-      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
-      "titleZh": "VeriTune：用于基于 LLM 的 RTL 代码生成的合成驱动偏好对齐",
-      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However…",
-      "link": "https://arxiv.org/abs/2612.15841",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 66,
-      "scoreBreakdown": {
-        "cq": 22,
-        "kv": 7,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1514660829",
-      "title": "Personal Agent Market with Verification",
-      "titleZh": "经过验证的个人代理市场",
-      "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort…",
-      "link": "https://arxiv.org/abs/2612.15861",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 56,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 3,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-534229341",
-      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
-      "titleZh": "超越辩论崩溃：在认识不确定性下的多智能体辩论中的证据聚合",
-      "summary": "arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods…",
-      "link": "https://arxiv.org/abs/2612.15896",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 63,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 8,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "379875939",
-      "title": "Agentic Skill Attribution via Causal Graph Discovery",
-      "titleZh": "通过因果图发现进行代理技能归因",
-      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular w…",
-      "link": "https://arxiv.org/abs/2612.15898",
-      "pubDate": 1797051600000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-629108452",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "titleZh": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "pubDate": 1797034281000,
-      "vendor": "techcrunch",
-      "category": "Research",
-      "impact": "med",
-      "score": 48,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 22,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
     },
     {
       "id": "-901820899",
@@ -422,27 +632,6 @@
         "cs": 1
       },
       "source": "Google News"
-    },
-    {
-      "id": "-1081253204",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "titleZh": "SpaceX 正在其数据中心周围建造一道 64 英尺高的墙。这能阻止投诉吗？",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "pubDate": 1797022625000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 41,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
     },
     {
       "id": "1829029335",
@@ -510,7 +699,7 @@
     {
       "id": "2056559853",
       "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "titleZh": "阿里巴巴的Qwen团队发布了Qwen-SVG，这是一款能够以代码形式生成图像、动画、文本和声音的人工智能模型",
+      "titleZh": "阿里巴巴的Qwen团队发布了Qwen-SVG，这是一款能够以代码形式生成图像、动画、文本和声音的人工智能模型。",
       "summary": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code The Decoder",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
       "pubDate": 1797011249000,
@@ -527,27 +716,6 @@
         "cs": 1
       },
       "source": "Google News"
-    },
-    {
-      "id": "-521295162",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "titleZh": "受SpaceX启发的热泵初创公司筹集3.2亿美元用于数据中心制冷",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "pubDate": 1797005427000,
-      "vendor": "techcrunch",
-      "category": "Funding",
-      "impact": "med",
-      "score": 47,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 1,
-        "cw": 20,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
     },
     {
       "id": "-674444627",
@@ -636,7 +804,7 @@
     {
       "id": "-1876891701",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "titleZh": "群组、个人、留言板和Artifactory：什么时候让群组发表意见会有帮助？",
+      "titleZh": "群体、个人、留言板和Artifactory：什么时候让群体发表意见会有帮助？",
       "summary": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "link": "https://huggingface.co/blog/training-swarms-part-2",
       "pubDate": 1796947200000,
@@ -741,7 +909,7 @@
     {
       "id": "-234541625",
       "title": "Playground is expanding to more countries and languages around the world.",
-      "titleZh": "Playground正在扩展到全球更多国家和语言。",
+      "titleZh": "Playground 正在扩展到世界各地更多国家/地区和语言。",
       "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "pubDate": 1796922000000,
@@ -762,7 +930,7 @@
     {
       "id": "79825843",
       "title": "Search Live adds new visual responses for your voice conversations.",
-      "titleZh": "Search Live 为您的语音对话增加了新的视觉响应。",
+      "titleZh": "Search Live 为您的语音对话增添了新的视觉反馈。",
       "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "pubDate": 1796922000000,
@@ -865,27 +1033,6 @@
       "source": "Google News"
     },
     {
-      "id": "822778393",
-      "title": "Honoring human rights defenders",
-      "titleZh": "人权维护者",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "pubDate": 1796911200000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 48,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
       "id": "349147009",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "titleZh": "AlphaFold Kinome：绘制细胞内部线路图",
@@ -928,27 +1075,6 @@
       "source": "Google News"
     },
     {
-      "id": "958605988",
-      "title": "Additional privacy information for Australian users",
-      "titleZh": "针对澳大利亚用户的额外隐私信息",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "pubDate": 1796904000000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 50,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
       "id": "1516865633",
       "title": "Moonshot AI’s Kimi K3.1 Closes Cyber Gap With Anthropic",
       "titleZh": "Moonshot AI’s Kimi K3.1 Closes Cyber Gap With Anthropic",
@@ -989,27 +1115,6 @@
         "cs": 1
       },
       "source": "HuggingFace"
-    },
-    {
-      "id": "598213834",
-      "title": "Reconstructing molecular structures with AI",
-      "titleZh": "利用人工智能重建分子结构",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "pubDate": 1796889600000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 52,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
     },
     {
       "id": "-1340555352",
@@ -1119,7 +1224,7 @@
     {
       "id": "-265771088",
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "titleZh": "使用 Lenovo ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么",
+      "titleZh": "使用联想 ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么",
       "summary": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "pubDate": 1796843693000,
@@ -1131,48 +1236,6 @@
         "cq": 15,
         "kv": 0,
         "cw": 22,
-        "st": 14,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "HuggingFace"
-    },
-    {
-      "id": "1098231851",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "titleZh": "OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "pubDate": 1796839200000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 54,
-      "scoreBreakdown": {
-        "cq": 22,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
-      "id": "-70577692",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "titleZh": "苏醒的代理：CUGA 如何倾听、行动和反馈",
-      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "pubDate": 1796835889000,
-      "vendor": "huggingface",
-      "category": "Agent",
-      "impact": "med",
-      "score": 39,
-      "scoreBreakdown": {
-        "cq": 11,
-        "kv": 0,
-        "cw": 12,
         "st": 14,
         "rc": 1,
         "cs": 1
@@ -1199,27 +1262,6 @@
         "cs": 1
       },
       "source": "Google AI"
-    },
-    {
-      "id": "990520538",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "titleZh": "马自达和OpenAI如何借助Astra重新思考汽车设计",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "pubDate": 1796832000000,
-      "vendor": "openai",
-      "category": "Research",
-      "impact": "med",
-      "score": 59,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 0,
-        "cw": 22,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
     },
     {
       "id": "-1663817920",
@@ -1285,27 +1327,6 @@
       "source": "Google News"
     },
     {
-      "id": "359033878",
-      "title": "How much water and electricity does AI use?",
-      "titleZh": "人工智能消耗多少水和电？",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "pubDate": 1796806800000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 50,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
       "id": "444172338",
       "title": "Qwen Image Generator: Is It Free, Which Model Is It, and Can Your Mac Run It?",
       "titleZh": "Qwen 图像生成器：是否免费？是哪种模型？您的 Mac 能否运行？",
@@ -1325,27 +1346,6 @@
         "cs": 1
       },
       "source": "Google News"
-    },
-    {
-      "id": "-1866123487",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "titleZh": "针对关键漏洞扩大协调响应的规模",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "pubDate": 1796752800000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 51,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 1,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
     },
     {
       "id": "-1457354563",
@@ -1392,7 +1392,7 @@
     {
       "id": "1673815854",
       "title": "DeepSeek-V3.2 Tops 13.55M Downloads, Six Times OpenAI's Model",
-      "titleZh": "DeepSeek-V3.2 下载量突破 1355 万次，是 OpenAI 模型的六倍",
+      "titleZh": "DeepSeek-V3.2 下载量突破 1355 万次，是 OpenAI 模型下载量的六倍",
       "summary": "DeepSeek-V3.2 Tops 13.55M Downloads, Six Times OpenAI's Model Dataconomy",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbHZscFlwNnNMVkpvdlVxOXo5Vml6YmtVUHVqWmpBNHppcU5wNkRMWDl5OXBYWGlnVFVWYm5XWnNXSGRqc1FuRS14OEgwdmZ3Q185ZUlEZk9mZDRBN1ZxaVFDREszdldvdW1ZUlFkU2J5SFdTdTJrNWdEcVJZWElWY283US1JNm15RDJ4aUhnSkhyYlNILXln?oc=5",
       "pubDate": 1796744747000,
@@ -1462,13 +1462,13 @@
       "vendor": "google",
       "category": "Release",
       "impact": "high",
-      "score": 65,
+      "score": 64,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 3,
         "cw": 25,
         "st": 15,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "Google AI"
@@ -1539,7 +1539,7 @@
     {
       "id": "43952430",
       "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "titleZh": "随着全球对人工智能安全的担忧日益加剧，中国的DeepSeek对开源模型设定了限制",
+      "titleZh": "随着全球对人工智能安全的担忧加剧，中国的DeepSeek对开源模型设定了限制",
       "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
       "pubDate": 1796284800000,
@@ -1560,7 +1560,7 @@
     {
       "id": "-755787063",
       "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "titleZh": "阿里云通义千问发布全双工语音模型Qwen-Audio-3.1-Live，该模型可在Agent工作时进行语音对话",
+      "titleZh": "阿里巴巴通义发布全双工语音模型Qwen-Audio-3.1-Live，可在Agent工作时进行语音对话",
       "summary": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
       "pubDate": 1796198400000,
@@ -1581,7 +1581,7 @@
     {
       "id": "-254445324",
       "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips",
-      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码，以便在华为芯片上运行人工智能",
+      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以便在华为芯片上运行人工智能",
       "summary": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
       "pubDate": 1796198400000,
@@ -1644,7 +1644,7 @@
     {
       "id": "-1932610299",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "titleZh": "CellGemma：预测细胞反应，助力加速癌症研究",
+      "titleZh": "CellGemma：预测细胞反应，帮助加速癌症研究",
       "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "pubDate": 1796144506000,
@@ -1812,7 +1812,7 @@
     {
       "id": "-327343939",
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "titleZh": "从谱图到结构：使用质谱技术为 Google Antigravity 鉴定分子",
+      "titleZh": "从谱图到结构：使用质谱技术为Google Antigravity鉴定分子",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "pubDate": 1795525673000,
@@ -1833,7 +1833,7 @@
     {
       "id": "-1581328225",
       "title": "Finding faster quantum algorithms with agents and formal verification",
-      "titleZh": "利用代理和形式化验证找到更快的量子算法",
+      "titleZh": "借助代理和形式化验证找到更快的量子算法",
       "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
       "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "pubDate": 1795453180000,
@@ -2064,7 +2064,7 @@
     {
       "id": "-1183454760",
       "title": "When agents act on their own, governance has to live in the data layer",
-      "titleZh": "当代理自行采取行动时，治理必须存在于数据层中",
+      "titleZh": "当代理自行行动时，治理必须存在于数据层",
       "summary": "Presented by EDBRead more",
       "link": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "pubDate": 1787832060000,
@@ -2127,7 +2127,7 @@
     {
       "id": "-1808614551",
       "title": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift",
-      "titleZh": "中国人工智能已然升级，并使人们的目光重新聚焦于开放权重模型的转变",
+      "titleZh": "中国人工智能已然升级，并使人们重新关注开放权重模型的转变",
       "summary": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift CNBC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2gxRHB2VXl2NEdXWHowb0QtcEFsanhlQk5zTEQzWE03cjd5QWluNjV0VWtWUi1Ia2JIOFVQODdhYWloYTdxR0xWOU5MSHBXazJkeEo4SW1Db2I2Ul9CMjRjeVBLLUVFWS1objBHNy1Rb2NYYTFQT0pKWlZja0tVMThCWlJ3SkFVY3N6VmJB0gGTAUFVX3lxTE1sd0lHVWVmRHpwZ1FtV3BGV1E0TGpLRzhuWE14QTZ6ZUJjblBEdXVFYnhtbnJYR3BCcHhPVFFUcmxOS1cxU0NmMnc4VkwydVpIZVZPWUVQdUo4aDhRc3lEaWh1N0JWcy1iZTdHZldtZm1RN0c4WTNYQlV3REJtZVhjZjBVd0tuTzhnTmNLS1lHRl90NA?oc=5",
       "pubDate": 1784271600000,
@@ -2169,7 +2169,7 @@
     {
       "id": "257049637",
       "title": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic",
-      "titleZh": "中国月之暗面的人工智能声称Kimi K3可以与OpenAI和Anthropic相媲美",
+      "titleZh": "中国月之暗面AI声称Kimi K3可与OpenAI和Anthropic媲美",
       "summary": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRWRCTzZXLWRlVV9jYTRzN3ktc1lFLWExbVlPa09HSVEwR0VyVWhxYkcxNG5mRUVHcDdGRVFaQ0hoOU95OHQ5ZmtRWkYxcnh6Z2dkYUowZ0FmQQ?oc=5",
       "pubDate": 1784271600000,
@@ -2211,7 +2211,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway获得1亿美元融资，以AI原生云基础设施向AWS发起挑战",
+      "titleZh": "Railway 获得1亿美元融资，以AI原生云基础设施挑战AWS",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2253,7 +2253,7 @@
     {
       "id": "251294355",
       "title": "Technology, recovery, and responsibility",
-      "titleZh": "技术、恢复和责任",
+      "titleZh": "技术、回收和责任",
       "summary": "By Sriram Rajamani, Managing Director, Microsoft Research India We started 2021 with the hope that the COVID-19 vaccines will immunize enough of the world’s population to give herd immunity in the com…",
       "link": "https://news.microsoft.com/en-in/technology-recovery-and-responsibility-sriram-rajamani/",
       "pubDate": 1615961906000,
@@ -2421,7 +2421,7 @@
     {
       "id": "297070690",
       "title": "Microsoft empowers startups in India to achieve more",
-      "titleZh": "微软助力印度的初创企业取得更大成就",
+      "titleZh": "微软助力印度初创企业成就更多",
       "summary": "Five startups showcase their unique propositions at Future Decoded Tech Summit Bengaluru, February 25, 2020: Startups are an indisputable innovation engine, and Microsoft is partnering with startups a…",
       "link": "https://news.microsoft.com/en-in/microsoft-empowers-startups-in-india-to-achieve-more/",
       "pubDate": 1582633175000,
