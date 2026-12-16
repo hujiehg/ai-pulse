@@ -1,12 +1,264 @@
 {
-  "updated": "2026-12-16T12:41:05.046Z",
-  "count": 116,
+  "updated": "2026-12-16T21:30:12.866Z",
+  "count": 115,
   "sources": 12,
   "items": [
     {
+      "id": "43559957",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "titleZh": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new …",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "pubDate": 1797454134000,
+      "vendor": "techcrunch",
+      "category": "Safety",
+      "impact": "med",
+      "score": 43,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 1,
+        "cw": 10,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "571625538",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "titleZh": "正在发酵的黄仁勋丑闻：时间线",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "pubDate": 1797453600000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 47,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "1594909556",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "titleZh": "Muse登陆美国Meta AI眼镜",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "pubDate": 1797453487000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 47,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-278713435",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "titleZh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界",
+      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "pubDate": 1797451418000,
+      "vendor": "deepmind",
+      "category": "Product",
+      "impact": "med",
+      "score": 53,
+      "scoreBreakdown": {
+        "cq": 15,
+        "kv": 2,
+        "cw": 15,
+        "st": 15,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "DeepMind"
+    },
+    {
+      "id": "1263682379",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "titleZh": "专注于代理安全的网络安全初创公司Cyera筹集了10亿美元",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "pubDate": 1797448414000,
+      "vendor": "techcrunch",
+      "category": "Safety",
+      "impact": "high",
+      "score": 42,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 3,
+        "cw": 10,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "557128886",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "titleZh": "Cognition收购Zellic，这是该公司在短短几个月内的第二笔网络安全收购",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "pubDate": 1797444000000,
+      "vendor": "techcrunch",
+      "category": "Agent",
+      "impact": "high",
+      "score": 43,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 2,
+        "cw": 12,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-1272096196",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "titleZh": "在与美国联邦贸易委员会（FTC）达成10亿美元和解后，谷歌将允许学校在搜索中关闭人工智能功能",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "pubDate": 1797442793000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 48,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "1806898522",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "titleZh": "借助 Gemini Titanium 推进前沿网络防御",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "pubDate": 1797436800000,
+      "vendor": "google",
+      "category": "Product",
+      "impact": "high",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 5,
+        "cw": 15,
+        "st": 15,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "Google AI"
+    },
+    {
+      "id": "1147270794",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "titleZh": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "pubDate": 1797436498000,
+      "vendor": "techcrunch",
+      "category": "Funding",
+      "impact": "high",
+      "score": 52,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 3,
+        "cw": 20,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "1703132735",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "titleZh": "在支付180亿美元和解金后，Meta增加了青少年安全功能，包括15分钟休息提醒",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "pubDate": 1797435244000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 47,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 1,
+        "cw": 15,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "678276410",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "titleZh": "Adobe将允许Photoshop和Lightroom用户关闭生成式AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "pubDate": 1797429600000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 43,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-1861656348",
+      "title": "Hugging Face Memo Series",
+      "titleZh": "拥抱脸便签系列",
+      "summary": "Hugging Face Memo Series",
+      "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "pubDate": 1797423644000,
+      "vendor": "huggingface",
+      "category": "Funding",
+      "impact": "med",
+      "score": 44,
+      "scoreBreakdown": {
+        "cq": 5,
+        "kv": 1,
+        "cw": 20,
+        "st": 14,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "HuggingFace"
+    },
+    {
       "id": "-1064378667",
       "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "titleZh": "一种由 LLM 驱动的证据约束多智能体框架，用于具有闭环设计-分析验证的可审计机械设计",
+      "titleZh": "一种由大语言模型驱动的证据约束多智能体框架，用于具有闭环设计-分析验证的可审计机械设计",
       "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented gen…",
       "link": "https://arxiv.org/abs/2612.22966",
       "pubDate": 1797397200000,
@@ -27,7 +279,7 @@
     {
       "id": "1950466972",
       "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "titleZh": "SkillRefiner：从历史座席轨迹中离线优化技能",
+      "titleZh": "SkillRefiner：从历史座席跟踪记录中进行离线技能优化",
       "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating ne…",
       "link": "https://arxiv.org/abs/2612.22969",
       "pubDate": 1797397200000,
@@ -48,7 +300,7 @@
     {
       "id": "-1927910003",
       "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "titleZh": "超越完成任务：将客服代表的成就与他们的看法和行为脱钩",
+      "titleZh": "超越完成任务：将客服代表的成就与他们的看法和行为方式脱钩",
       "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task…",
       "link": "https://arxiv.org/abs/2612.22981",
       "pubDate": 1797397200000,
@@ -153,7 +405,7 @@
     {
       "id": "1903830676",
       "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-      "titleZh": "像Jev一样快速决策：剖析用于多模态医学推理的系统1建模",
+      "titleZh": "像 Jev 一样快速决策：剖析用于多模态医学推理的系统 1 建模",
       "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predef…",
       "link": "https://arxiv.org/abs/2612.23041",
       "pubDate": 1797397200000,
@@ -217,7 +469,7 @@
       "id": "-899557828",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "titleZh": "Meta 在迫使 Instinct 退出 WhatsApp 后将 Muse 带入印度市场",
-      "summary": "Muse app will be available only on iOS in India at launch",
+      "summary": "The Muse app will be available only on iOS in India at launch.",
       "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "pubDate": 1797392520000,
       "vendor": "techcrunch",
@@ -237,7 +489,7 @@
     {
       "id": "96312239",
       "title": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking",
-      "titleZh": "Apple Intelligence 在中国上线，由阿里巴巴的通义千问负责思考",
+      "titleZh": "Apple Intelligence 在中国上线，由阿里巴巴的通义千问提供智能支持",
       "summary": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking Startup Fortune",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5",
       "pubDate": 1797383521000,
@@ -277,67 +529,46 @@
       "source": "OpenAI"
     },
     {
-      "id": "1957204769",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "titleZh": "Allstate最终承认大规模技术中断是由人工智能驱动的网络攻击造成的",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "pubDate": 1797378521000,
-      "vendor": "techcrunch",
+      "id": "303728575",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "titleZh": "Brex 如何测试 Daybreak 以加快安全审查速度",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "pubDate": 1797379200000,
+      "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 43,
+      "score": 51,
       "scoreBreakdown": {
         "cq": 16,
-        "kv": 0,
+        "kv": 1,
         "cw": 15,
-        "st": 8,
+        "st": 15,
         "rc": 3,
         "cs": 1
       },
-      "source": "TechCrunch"
+      "source": "OpenAI"
     },
     {
-      "id": "-602835309",
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "titleZh": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "pubDate": 1797377700000,
-      "vendor": "techcrunch",
-      "category": "Funding",
-      "impact": "high",
-      "score": 57,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 5,
-        "cw": 20,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "1321937551",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "titleZh": "英伟达是最新一家用其首个开放权重决策模型挑战Jev的公司",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "pubDate": 1797370450000,
-      "vendor": "techcrunch",
+      "id": "-916331833",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "titleZh": "分词器 v1.0.0：更快。更准确。无处不在。",
+      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "link": "https://huggingface.co/blog/tokenizers-v1-release",
+      "pubDate": 1797379200000,
+      "vendor": "huggingface",
       "category": "Product",
       "impact": "med",
-      "score": 47,
+      "score": 42,
       "scoreBreakdown": {
-        "cq": 20,
+        "cq": 9,
         "kv": 0,
         "cw": 15,
-        "st": 8,
+        "st": 14,
         "rc": 3,
         "cs": 1
       },
-      "source": "TechCrunch"
+      "source": "HuggingFace"
     },
     {
       "id": "1438811332",
@@ -361,69 +592,6 @@
       "source": "Google News"
     },
     {
-      "id": "-28308671",
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "titleZh": "一种新型网络攻击正瞄准编码代理",
-      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "pubDate": 1797367787000,
-      "vendor": "techcrunch",
-      "category": "Agent",
-      "impact": "med",
-      "score": 40,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 12,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "-566046633",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "titleZh": "更可爱的机器人是否会让实体人工智能更快地走进千家万户？",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "pubDate": 1797366525000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 43,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "426356188",
-      "title": "AI agents are running into a busywork problem",
-      "titleZh": "人工智能代理正面临着无效工作的问题",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "pubDate": 1797364131000,
-      "vendor": "techcrunch",
-      "category": "Agent",
-      "impact": "med",
-      "score": 40,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 12,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
       "id": "-137738189",
       "title": "Goodfire Raises $200M at $2.1B to Reverse-Engineer Qwen",
       "titleZh": "Goodfire以21亿美元的估值筹集了2亿美元，用于对Qwen进行逆向工程",
@@ -433,13 +601,13 @@
       "vendor": "qwen",
       "category": "Funding",
       "impact": "med",
-      "score": 57,
+      "score": 56,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 3,
         "cw": 20,
         "st": 12,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google News"
@@ -454,13 +622,13 @@
       "vendor": "deepmind",
       "category": "Product",
       "impact": "med",
-      "score": 45,
+      "score": 44,
       "scoreBreakdown": {
         "cq": 11,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "DeepMind"
@@ -475,13 +643,13 @@
       "vendor": "huggingface",
       "category": "Research",
       "impact": "med",
-      "score": 53,
+      "score": 52,
       "scoreBreakdown": {
         "cq": 13,
         "kv": 0,
         "cw": 22,
         "st": 14,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "HuggingFace"
@@ -496,13 +664,13 @@
       "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 53,
+      "score": 52,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 1,
         "cw": 15,
         "st": 15,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "OpenAI"
@@ -517,13 +685,13 @@
       "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 46,
+      "score": 45,
       "scoreBreakdown": {
         "cq": 12,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "OpenAI"
@@ -538,13 +706,13 @@
       "vendor": "google",
       "category": "Product",
       "impact": "med",
-      "score": 54,
+      "score": 53,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google AI"
@@ -559,13 +727,13 @@
       "vendor": "google",
       "category": "Product",
       "impact": "med",
-      "score": 58,
+      "score": 57,
       "scoreBreakdown": {
         "cq": 22,
         "kv": 2,
         "cw": 15,
         "st": 15,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google AI"
@@ -580,13 +748,13 @@
       "vendor": "qwen",
       "category": "Release",
       "impact": "high",
-      "score": 65,
+      "score": 64,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 4,
         "cw": 25,
         "st": 12,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google News"
@@ -601,13 +769,13 @@
       "vendor": "huggingface",
       "category": "Product",
       "impact": "med",
-      "score": 44,
+      "score": 43,
       "scoreBreakdown": {
         "cq": 11,
         "kv": 0,
         "cw": 15,
         "st": 14,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "HuggingFace"
@@ -615,20 +783,20 @@
     {
       "id": "-510131577",
       "title": "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks",
-      "titleZh": "DeepSeek升级至V4.1 Flash，正值国会考虑对模型下载进行审查之际",
+      "titleZh": "DeepSeek升级V4.1 Flash，美国国会正在考虑对模型下载进行审查",
       "summary": "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks The Rundown AI",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJQ1V3aVNyRjF6WDdsUk5udjczbUtlOVhReFZ5T0sxQms1ZjZ5alhMWmkyaEREclpFUklFLS0wRnVsZy02V2xaV2FKeU1MQVplejRvSm1rdlh6SldHU0lpamdOUklkQ0d2YUJrVEQ1aXVxenAyS2pZ?oc=5",
       "pubDate": 1797348045000,
       "vendor": "deepseek",
       "category": "Research",
       "impact": "med",
-      "score": 58,
+      "score": 57,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google News"
@@ -643,37 +811,16 @@
       "vendor": "huggingface",
       "category": "Research",
       "impact": "med",
-      "score": 53,
+      "score": 52,
       "scoreBreakdown": {
         "cq": 11,
         "kv": 2,
         "cw": 22,
         "st": 14,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "HuggingFace"
-    },
-    {
-      "id": "2120707042",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "titleZh": "据报道，英伟达暂停向中国出货人工智能芯片",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "pubDate": 1797347474000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 47,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
     },
     {
       "id": "1331305451",
@@ -685,13 +832,13 @@
       "vendor": "google",
       "category": "Product",
       "impact": "med",
-      "score": 54,
+      "score": 53,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google AI"
@@ -699,65 +846,23 @@
     {
       "id": "1183881985",
       "title": "3 things we learned from 60 million AI interactions",
-      "titleZh": "我们从6000万次人工智能互动中汲取的3点经验",
+      "titleZh": "我们从6000万次人工智能互动中学到的3件事",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "pubDate": 1797343200000,
       "vendor": "google",
       "category": "Product",
       "impact": "med",
-      "score": 50,
+      "score": 49,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google AI"
-    },
-    {
-      "id": "-1521926385",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "titleZh": "Freebuff筹集1500万美元，押注广告收入可支付免费AI工具费用",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "pubDate": 1797343200000,
-      "vendor": "techcrunch",
-      "category": "Funding",
-      "impact": "med",
-      "score": 47,
-      "scoreBreakdown": {
-        "cq": 14,
-        "kv": 1,
-        "cw": 20,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "-1871849394",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "titleZh": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "pubDate": 1797338518000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 43,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
     },
     {
       "id": "-973312793",
@@ -909,7 +1014,7 @@
     {
       "id": "502379776",
       "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-      "titleZh": "Apple Intelligence在中国上线，登录由阿里云通义千问提供支持；Siri AI暂不推出",
+      "titleZh": "Apple Intelligence 在中国上线，登录由阿里云通义大模型提供支持；Siri AI 功能暂缓推出",
       "summary": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld Tech Times",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
       "pubDate": 1797316832000,
@@ -993,7 +1098,7 @@
     {
       "id": "2020514117",
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "titleZh": "Phonon 变得更小：开源三个文本转语音模型，大小从 12 MB 到 22 MB 不等",
+      "titleZh": "Phonon 变得更小：开源三款文本转语音模型，大小从 12 MB 到 22 MB 不等",
       "summary": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
       "link": "https://huggingface.co/blog/phonon-small",
       "pubDate": 1797292800000,
@@ -1021,13 +1126,13 @@
       "vendor": "google",
       "category": "Research",
       "impact": "med",
-      "score": 56,
+      "score": 55,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 22,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -1042,13 +1147,13 @@
       "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 53,
+      "score": 52,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -1063,13 +1168,13 @@
       "vendor": "qwen",
       "category": "Agent",
       "impact": "med",
-      "score": 47,
+      "score": 46,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 2,
         "cw": 12,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -1084,13 +1189,13 @@
       "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 46,
+      "score": 45,
       "scoreBreakdown": {
         "cq": 13,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -1098,20 +1203,20 @@
     {
       "id": "-6819410",
       "title": "Is insurance the answer?",
-      "titleZh": "保险是答案吗？",
+      "titleZh": "保险是解决之道吗？",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "link": "https://openai.com/index/is-insurance-the-answer",
       "pubDate": 1797271200000,
       "vendor": "openai",
       "category": "Research",
       "impact": "med",
-      "score": 52,
+      "score": 51,
       "scoreBreakdown": {
         "cq": 12,
         "kv": 0,
         "cw": 22,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -1119,20 +1224,20 @@
     {
       "id": "-1632689332",
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "titleZh": "随着人工智能模型不断改进，企业应该投资什么？",
+      "titleZh": "随着人工智能模型不断完善，企业应该投资什么？",
       "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applicat…",
       "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "pubDate": 1797267657000,
       "vendor": "nvidia",
       "category": "Product",
       "impact": "med",
-      "score": 58,
+      "score": 57,
       "scoreBreakdown": {
         "cq": 24,
         "kv": 6,
         "cw": 15,
         "st": 10,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "NVIDIA"
@@ -1147,13 +1252,13 @@
       "vendor": "deepseek",
       "category": "Research",
       "impact": "med",
-      "score": 59,
+      "score": 58,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -1168,13 +1273,13 @@
       "vendor": "deepseek",
       "category": "Release",
       "impact": "high",
-      "score": 64,
+      "score": 63,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 4,
         "cw": 25,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -1182,7 +1287,7 @@
     {
       "id": "-982109822",
       "title": "Preserving human understanding in the age of superintelligence",
-      "titleZh": "在超级智能时代保留人类的理解能力",
+      "titleZh": "在超智能时代保留人类的理解力",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "link": "https://openai.com/index/preserving-human-understanding",
       "pubDate": 1797249600000,
@@ -1194,27 +1299,6 @@
         "cq": 18,
         "kv": 0,
         "cw": 22,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
-      "id": "-157535722",
-      "title": "How teams across MIXI build software with Codex",
-      "titleZh": "MIXI 各团队如何使用 Codex 构建软件",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "link": "https://openai.com/business/customer-stories/mixi-codex",
-      "pubDate": 1797206400000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 48,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
         "st": 15,
         "rc": 1,
         "cs": 1
@@ -1329,7 +1413,7 @@
     {
       "id": "-2016614194",
       "title": "Accurate, robust transcription for real-world audio",
-      "titleZh": "针对真实音频的准确、稳健的转录",
+      "titleZh": "准确、稳健的转录，适用于真实世界的音频",
       "summary": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "pubDate": 1796922400000,
@@ -1371,7 +1455,7 @@
     {
       "id": "-234541625",
       "title": "Playground is expanding to more countries and languages around the world.",
-      "titleZh": "Playground正在扩展到世界各地更多国家/地区和语言。",
+      "titleZh": "Playground 正在扩展到全球更多国家/地区和语言。",
       "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "pubDate": 1796922000000,
@@ -1495,51 +1579,9 @@
       "source": "Google News"
     },
     {
-      "id": "879624448",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "titleZh": "QVAC TranscribePsy2：从手机到 GPU，实现更准确的多语言语音识别",
-      "summary": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "pubDate": 1796894288000,
-      "vendor": "huggingface",
-      "category": "Product",
-      "impact": "med",
-      "score": 42,
-      "scoreBreakdown": {
-        "cq": 11,
-        "kv": 0,
-        "cw": 15,
-        "st": 14,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "HuggingFace"
-    },
-    {
-      "id": "551350743",
-      "title": "Phonon TTS now speaks 15 languages",
-      "titleZh": "Phonon TTS 现在支持 15 种语言",
-      "summary": "Phonon TTS now speaks 15 languages",
-      "link": "https://huggingface.co/blog/phonon-15-languages",
-      "pubDate": 1796860800000,
-      "vendor": "huggingface",
-      "category": "Product",
-      "impact": "med",
-      "score": 38,
-      "scoreBreakdown": {
-        "cq": 7,
-        "kv": 0,
-        "cw": 15,
-        "st": 14,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "HuggingFace"
-    },
-    {
       "id": "-1451876961",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "titleZh": "在符合条件的编码代理中试用您的 Google AI Ultra 方案",
+      "titleZh": "在符合条件的编码代理中试用您的 Google AI Ultra 套餐",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "pubDate": 1796855400000,
@@ -1558,27 +1600,6 @@
       "source": "Google AI"
     },
     {
-      "id": "-677314056",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "titleZh": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "pubDate": 1796835600000,
-      "vendor": "google",
-      "category": "Product",
-      "impact": "med",
-      "score": 50,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "Google AI"
-    },
-    {
       "id": "146912260",
       "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models | AI (artificial intelligence)",
       "titleZh": "研究发现，中国开放权重的人工智能在网络攻击方面的表现与受限的美国模型一样出色 | 人工智能（AI）",
@@ -1588,13 +1609,13 @@
       "vendor": "google",
       "category": "Research",
       "impact": "med",
-      "score": 55,
+      "score": 54,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 22,
         "st": 15,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "Google News"
@@ -1686,7 +1707,7 @@
     {
       "id": "-1651323737",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "titleZh": "NVIDIA 开源模型邀请研究人员在各个领域开拓创新",
+      "titleZh": "NVIDIA开放模型邀请研究人员在各个领域取得突破",
       "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open mode…",
       "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "pubDate": 1796681357000,
@@ -1770,7 +1791,7 @@
     {
       "id": "-254445324",
       "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips",
-      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以在华为芯片上运行人工智能",
+      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以便在华为芯片上运行人工智能",
       "summary": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
       "pubDate": 1796198400000,
@@ -1812,7 +1833,7 @@
     {
       "id": "-1932610299",
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "titleZh": "CellGemma：预测细胞反应，帮助加速癌症研究",
+      "titleZh": "CellGemma：预测细胞反应，助力加速癌症研究",
       "summary": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "pubDate": 1796144506000,
@@ -1831,30 +1852,9 @@
       "source": "DeepMind"
     },
     {
-      "id": "-644466681",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "titleZh": "借助 Google Antigravity 实现准确的科学数据策管和引用验证",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "pubDate": 1796144309000,
-      "vendor": "deepmind",
-      "category": "Research",
-      "impact": "med",
-      "score": 55,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 1,
-        "cw": 22,
-        "st": 15,
-        "rc": 0,
-        "cs": 1
-      },
-      "source": "DeepMind"
-    },
-    {
       "id": "-2115157368",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间情报处理速度",
+      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间智能",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially p…",
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "pubDate": 1796119247000,
@@ -1955,27 +1955,6 @@
         "cs": 1
       },
       "source": "Google News"
-    },
-    {
-      "id": "-327343939",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "titleZh": "从谱图到结构：使用质谱技术为 Google Antigravity 鉴定分子",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "pubDate": 1795525673000,
-      "vendor": "deepmind",
-      "category": "Product",
-      "impact": "med",
-      "score": 49,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 0,
-        "cs": 1
-      },
-      "source": "DeepMind"
     },
     {
       "id": "980294",
@@ -2085,7 +2064,7 @@
     {
       "id": "-1183454760",
       "title": "When agents act on their own, governance has to live in the data layer",
-      "titleZh": "当代理自行行动时，治理必须存在于数据层中",
+      "titleZh": "当代理自行行动时，治理必须存在于数据层",
       "summary": "Presented by EDBRead more",
       "link": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "pubDate": 1787832060000,
@@ -2190,7 +2169,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway 获得 1 亿美元融资，以 AI 原生云基础设施挑战 AWS",
+      "titleZh": "Railway 获得1亿美元融资，以AI原生云基础设施向AWS发起挑战",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2211,7 +2190,7 @@
     {
       "id": "749662964",
       "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
-      "titleZh": "Claude Code 每月费用高达 $200。Goose 免费提供同样的功能。",
+      "titleZh": "Claude Code 的费用高达每月 $200。Goose 免费提供同样的功能。",
       "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive.Read more",
       "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
       "pubDate": 1768831200000,
@@ -2400,7 +2379,7 @@
     {
       "id": "297070690",
       "title": "Microsoft empowers startups in India to achieve more",
-      "titleZh": "微软助力印度的初创企业取得更多成就",
+      "titleZh": "微软助力印度的初创企业成就更多",
       "summary": "Five startups showcase their unique propositions at Future Decoded Tech Summit Bengaluru, February 25, 2020: Startups are an indisputable innovation engine, and Microsoft is partnering with startups a…",
       "link": "https://news.microsoft.com/en-in/microsoft-empowers-startups-in-india-to-achieve-more/",
       "pubDate": 1582633175000,
@@ -2421,7 +2400,7 @@
     {
       "id": "1830923333",
       "title": "Myntra accelerates its digital transformation journey with Microsoft Cloud",
-      "titleZh": "Myntra借助Microsoft Cloud加速数字化转型之旅",
+      "titleZh": "Myntra借助微软云加速其数字化转型之旅",
       "summary": "reimagines online shopping experience for customers Azure powers biggest-ever End of Reason Sale New Delhi, February 19, 2020: Myntra, India’s leading destination for fashion and lifestyle, has partne…",
       "link": "https://news.microsoft.com/en-in/myntra-digital-transformation-microsoft-cloud/",
       "pubDate": 1582092103000,
