@@ -1,8 +1,239 @@
 {
-  "updated": "2026-12-17T01:54:14.305Z",
+  "updated": "2026-12-17T07:56:55.942Z",
   "count": 115,
   "sources": 12,
   "items": [
+    {
+      "id": "-626135239",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "titleZh": "RSIGraph：一种用于可扩展图推理的递归自改进规划器",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particular…",
+      "link": "https://arxiv.org/abs/2612.25152",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 62,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-1776136200",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "titleZh": "校准用于临床预测的智能体大语言模型",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily exami…",
+      "link": "https://arxiv.org/abs/2612.25160",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 64,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "677154798",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "titleZh": "完成教育任务的表现是否取决于大语言模型的数学能力？",
+      "summary": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational …",
+      "link": "https://arxiv.org/abs/2612.25177",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 63,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 5,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "607126231",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "titleZh": "用于机器学习论文复现的自改进评分细则生成代理",
+      "summary": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBenc…",
+      "link": "https://arxiv.org/abs/2612.25198",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 64,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-776409967",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "titleZh": "AIDE：用于可拉伸电子器件逆向结构设计的端到端智能体AI",
+      "summary": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and …",
+      "link": "https://arxiv.org/abs/2612.25217",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 64,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "37772476",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "titleZh": "用于闭环TCAD器件优化的模板引导通用代理",
+      "summary": "arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requireme…",
+      "link": "https://arxiv.org/abs/2612.25247",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 3,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1309288398",
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "titleZh": "RoVeRSI：从批量数据流中的噪声反馈实现滚动验证的递归自我改进",
+      "summary": "arXiv:2612.25282v1 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated imp…",
+      "link": "https://arxiv.org/abs/2612.25282",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 63,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 5,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1388147507",
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "titleZh": "框架：提示缓存作为代理上下文的第三个类别，与记忆和技能并列",
+      "summary": "arXiv:2612.25352v1 Announce Type: new Abstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it wor…",
+      "link": "https://arxiv.org/abs/2612.25352",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 64,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "696655308",
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "titleZh": "拓扑作为跨生命周期物料清单视图验证语义互操作性的桥梁",
+      "summary": "arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT…",
+      "link": "https://arxiv.org/abs/2612.25357",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 65,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 7,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1713952719",
+      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+      "titleZh": "根据现实世界的观测结果预测加拿大明年各地的森林火灾燃烧概率",
+      "summary": "arXiv:2612.25373v1 Announce Type: new Abstract: Canadian wildfires pose a growing threat to ecosystems, communities, and infrastructure, highlighting the need for reliable spatial predictions of wildf…",
+      "link": "https://arxiv.org/abs/2612.25373",
+      "pubDate": 1797483600000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 3,
+        "cw": 22,
+        "st": 13,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1163073196",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "titleZh": "Higgsfield如何围绕AI视频打造快速发展的业务",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "pubDate": 1797483204000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 44,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
     {
       "id": "-402238776",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -13,13 +244,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 49,
+      "score": 47,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -34,13 +265,13 @@
       "vendor": "techcrunch",
       "category": "Research",
       "impact": "med",
-      "score": 62,
+      "score": 60,
       "scoreBreakdown": {
         "cq": 24,
         "kv": 2,
         "cw": 22,
         "st": 8,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -55,13 +286,13 @@
       "vendor": "techcrunch",
       "category": "Research",
       "impact": "high",
-      "score": 57,
+      "score": 56,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 2,
         "cw": 22,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -70,19 +301,19 @@
       "id": "43559957",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "titleZh": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new …",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new…",
       "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "pubDate": 1797454134000,
       "vendor": "techcrunch",
       "category": "Safety",
       "impact": "med",
-      "score": 42,
+      "score": 41,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 1,
         "cw": 10,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -97,13 +328,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 46,
+      "score": 45,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -118,13 +349,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 46,
+      "score": 45,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -132,20 +363,20 @@
     {
       "id": "-278713435",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "titleZh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界",
+      "titleZh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的疆界",
       "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "pubDate": 1797451418000,
       "vendor": "deepmind",
       "category": "Product",
       "impact": "med",
-      "score": 52,
+      "score": 51,
       "scoreBreakdown": {
         "cq": 15,
         "kv": 2,
         "cw": 15,
         "st": 15,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "DeepMind"
@@ -235,27 +466,6 @@
       "source": "Google AI"
     },
     {
-      "id": "1147270794",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "titleZh": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "pubDate": 1797436498000,
-      "vendor": "techcrunch",
-      "category": "Funding",
-      "impact": "high",
-      "score": 51,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 3,
-        "cw": 20,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
       "id": "-1861656348",
       "title": "Hugging Face Memo Series",
       "titleZh": "拥抱脸便签系列",
@@ -277,219 +487,9 @@
       "source": "HuggingFace"
     },
     {
-      "id": "-1064378667",
-      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-      "titleZh": "一种由大语言模型驱动的证据约束多智能体框架，用于具有闭环设计-分析验证的可审计机械设计",
-      "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented gen…",
-      "link": "https://arxiv.org/abs/2612.22966",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1950466972",
-      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-      "titleZh": "SkillRefiner：从历史座席轨迹中离线精炼技能",
-      "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating ne…",
-      "link": "https://arxiv.org/abs/2612.22969",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Release",
-      "impact": "med",
-      "score": 64,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 4,
-        "cw": 25,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1927910003",
-      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
-      "titleZh": "超越完成任务：将客服代表的成就与他们的看法和行为方式脱钩",
-      "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task…",
-      "link": "https://arxiv.org/abs/2612.22981",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "high",
-      "score": 65,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 6,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "721417518",
-      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
-      "titleZh": "让求解器进行推理，让模型进行理解：以证明义务为导向的桥接",
-      "summary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These app…",
-      "link": "https://arxiv.org/abs/2612.22994",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 63,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 6,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-377921941",
-      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
-      "titleZh": "对“连锁思维”的依赖并不能保证可监测性",
-      "summary": "arXiv:2612.22997v1 Announce Type: new Abstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action,…",
-      "link": "https://arxiv.org/abs/2612.22997",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 62,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 5,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "858058882",
-      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
-      "titleZh": "可签约的工业人工智能：证据与有条件采用",
-      "summary": "arXiv:2612.23011v1 Announce Type: new Abstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and wha…",
-      "link": "https://arxiv.org/abs/2612.23011",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 3,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-571038701",
-      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
-      "titleZh": "OPTAgent：从独立求解器到部署感知型求解器生态系统",
-      "summary": "arXiv:2612.23020v1 Announce Type: new Abstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, co…",
-      "link": "https://arxiv.org/abs/2612.23020",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 3,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1903830676",
-      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
-      "titleZh": "像 Jev 一样快速决策：剖析用于多模态医学推理的系统 1 建模",
-      "summary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predef…",
-      "link": "https://arxiv.org/abs/2612.23041",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 64,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 7,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-474332015",
-      "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
-      "titleZh": "无生成推理：使用冻结决策模型和符号控制器的约束求解",
-      "summary": "arXiv:2612.23085v1 Announce Type: new Abstract: Most language-model reasoning methods have the model write. We ask how far a frozen 4B decision model, which returns only a calibrated distribution over…",
-      "link": "https://arxiv.org/abs/2612.23085",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "high",
-      "score": 65,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 8,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "440587072",
-      "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
-      "titleZh": "潜意识启动：使用混合偏好数据训练的模型更容易受到潜意识迁移的影响",
-      "summary": "arXiv:2612.23123v1 Announce Type: new Abstract: Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such as number sequences, …",
-      "link": "https://arxiv.org/abs/2612.23123",
-      "pubDate": 1797397200000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "high",
-      "score": 63,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 6,
-        "cw": 22,
-        "st": 13,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
       "id": "96312239",
       "title": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking",
-      "titleZh": "Apple Intelligence在中国上线，由阿里巴巴的Qwen提供智能支持",
+      "titleZh": "Apple Intelligence 在中国上线，由阿里巴巴的通义千问提供智能支持",
       "summary": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking Startup Fortune",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5",
       "pubDate": 1797383521000,
@@ -594,7 +594,7 @@
     {
       "id": "-137738189",
       "title": "Goodfire Raises $200M at $2.1B to Reverse-Engineer Qwen",
-      "titleZh": "Goodfire以21亿美元的估值筹集了2亿美元，用于对Qwen进行逆向工程",
+      "titleZh": "Goodfire以21亿美元的估值筹集2亿美元，用于对Qwen进行逆向工程",
       "summary": "Goodfire Raises $200M at $2.1B to Reverse-Engineer Qwen AI Weekly",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTTRCaHhEMU9hT2RHMERkSEc4MTEtYUxpRXZfTmZsVHg1Smt1LUVCdGVQQ0U3Tlh1ZTBrajNUZ3BNcndmZGhFTERXcnNhMk44SGFiQmZTOHFfOTZhSjBXUG13VE5iazEtNjdWOHdiZWlrMDVMY25YS1NFUFNrQmJJcHJxOWtBdw?oc=5",
       "pubDate": 1797359274000,
@@ -783,7 +783,7 @@
     {
       "id": "-510131577",
       "title": "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks",
-      "titleZh": "DeepSeek升级V4.1 Flash，美国国会正考虑对模型下载进行审查",
+      "titleZh": "DeepSeek升级至V4.1 Flash，正值国会考虑对模型下载进行审查之际",
       "summary": "DeepSeek upgrades V4.1 Flash as Congress weighs model download checks The Rundown AI",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJQ1V3aVNyRjF6WDdsUk5udjczbUtlOVhReFZ5T0sxQms1ZjZ5alhMWmkyaEREclpFUklFLS0wRnVsZy02V2xaV2FKeU1MQVplejRvSm1rdlh6SldHU0lpamdOUklkQ0d2YUJrVEQ1aXVxenAyS2pZ?oc=5",
       "pubDate": 1797348045000,
@@ -846,7 +846,7 @@
     {
       "id": "1183881985",
       "title": "3 things we learned from 60 million AI interactions",
-      "titleZh": "我们从6000万次人工智能互动中汲取的3点经验",
+      "titleZh": "我们从6000万次人工智能互动中学到的3件事",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "pubDate": 1797343200000,
@@ -951,7 +951,7 @@
     {
       "id": "653135048",
       "title": "What can Alibaba gain from integrating Qwen into the iPhone?",
-      "titleZh": "阿里巴巴将Qwen集成到iPhone中可以获得哪些益处？",
+      "titleZh": "阿里巴巴将Qwen集成到iPhone中可以获得什么好处？",
       "summary": "What can Alibaba gain from integrating Qwen into the iPhone? Moomoo",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWRFSUR5TFh3NFdaWFlTTFVBVnk3NW5pdC1HVHNCOW43RWZzXzA2cEpqMFhxUGVjWHJjcVpUNk15Q0J0ZFYzMEVnRjBSNTJJM2lON19QQnRWWFQtVFpPX1NhcThxMS02QVRiQXVWUFhKbi1jWkVuSmFYMlV4VU1BZ2JqZGMtM0R0MnZualJwRDluUmUwY3FEQlNaYnhXT05VUlhrWFJ3?oc=5",
       "pubDate": 1797322710000,
@@ -1021,13 +1021,13 @@
       "vendor": "qwen",
       "category": "Release",
       "impact": "high",
-      "score": 62,
+      "score": 61,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 4,
         "cw": 25,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -1042,13 +1042,13 @@
       "vendor": "openai",
       "category": "Agent",
       "impact": "med",
-      "score": 46,
+      "score": 45,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 12,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -1056,7 +1056,7 @@
     {
       "id": "-1240848009",
       "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-      "titleZh": "适用于 Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 的最佳推理平台（2026 年 12 月）",
+      "titleZh": "适用于Kimi K3.1 Pro和DeepSeek V4.1 Flash的最佳推理平台（2026年12月）",
       "summary": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNW5vbWZ3bXpCUFBwSEVjYW1mS2g0MTRPRHZkbWdlSWFLUW93NXJzaHdEZXg0S1habms1NkVlX1A2dE52QUNQUlhjZEhZcV90UmNGRDUyRHpZTnU3UnFiV09hZVJXNnRwbmJfN1cxTU1sbkYxYXBEODlDNXFieXByekRvdUtmWGZnMlBCcDZZLUpOYnFBTzdpTGRreFdlRVhw0gGgAUFVX3lxTE81bm9tZndtekJQUHBIRWNhbWZLaDQxNE9EdmRtZ2VJYUtRb3c1cnNod0RleDRLWFpuazU2RWVfUDZ0TnZBQ1BSWGNkSFlxX3RSY0ZENTJEellOdTdScWJXT2FlUlc2dHBuYl83VzFNTWxuRjFhcEQ4OUM1cWJ5cHJ6RG91S2ZYZmcyUEJwNlktSk5icUFPN2lMZGt4V2VFWHA?oc=5",
       "pubDate": 1797293403000,
@@ -1203,7 +1203,7 @@
     {
       "id": "-6819410",
       "title": "Is insurance the answer?",
-      "titleZh": "保险是解决之道吗？",
+      "titleZh": "保险是答案吗？",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "link": "https://openai.com/index/is-insurance-the-answer",
       "pubDate": 1797271200000,
@@ -1224,7 +1224,7 @@
     {
       "id": "-1632689332",
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "titleZh": "随着人工智能模型不断改进，企业应该投资什么？",
+      "titleZh": "随着人工智能模型不断进步，企业应该投资什么？",
       "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applicat…",
       "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "pubDate": 1797267657000,
@@ -1287,7 +1287,7 @@
     {
       "id": "-982109822",
       "title": "Preserving human understanding in the age of superintelligence",
-      "titleZh": "在超级智能时代保留人类的理解力",
+      "titleZh": "在超智能时代保留人类的理解力",
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "link": "https://openai.com/index/preserving-human-understanding",
       "pubDate": 1797249600000,
@@ -1308,7 +1308,7 @@
     {
       "id": "-674444627",
       "title": "Moonshot Kimi K3.1 Pro Matches Claude Mythos in Cyber Tests",
-      "titleZh": "Moonshot Kimi K3.1 Pro 在网络测试中与 Claude Mythos 旗鼓相当",
+      "titleZh": "Moonshot Kimi K3.1 Pro 在网络测试中与 Claude Mythos 打成平手",
       "summary": "Moonshot Kimi K3.1 Pro Matches Claude Mythos in Cyber Tests AI Magazine",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5",
       "pubDate": 1797005280000,
@@ -1350,7 +1350,7 @@
     {
       "id": "-729846865",
       "title": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports",
-      "titleZh": "Kimi K3发布8周后，月之暗面开始报警",
+      "titleZh": "Kimi K3发布8周后，月之暗面正在向警方报案",
       "summary": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports BeInCrypto",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRzNrbmhWd3ZSNVhkSkJRWWJpNmVScF85dkpackVmcWU3NzdCS01HeThMTFNXbDdMTjFZNVFJWVdEREpOX1VjT3huSGtpRlB3VVpwZnMtekk5SjlBYnhVU1MxR2llVzRsNkVHOXFFRnNIUjZLOHc?oc=5",
       "pubDate": 1796992344000,
@@ -1455,7 +1455,7 @@
     {
       "id": "-234541625",
       "title": "Playground is expanding to more countries and languages around the world.",
-      "titleZh": "Playground 正在扩展到世界各地更多国家/地区和语言。",
+      "titleZh": "Playground正在扩展到全球更多国家和语言。",
       "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "pubDate": 1796922000000,
@@ -1539,7 +1539,7 @@
     {
       "id": "349147009",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "titleZh": "AlphaFold Kinome：绘制细胞内部线路图",
+      "titleZh": "AlphaFold Kinome：绘制细胞的内部“线路”",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "pubDate": 1796911165000,
@@ -1581,7 +1581,7 @@
     {
       "id": "-1451876961",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "titleZh": "在符合条件的编码代理中试用您的 Google AI Ultra 套餐",
+      "titleZh": "在符合条件的编码代理中试用您的 Google AI Ultra 计划",
       "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "pubDate": 1796855400000,
@@ -1770,7 +1770,7 @@
     {
       "id": "43952430",
       "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "titleZh": "随着全球对人工智能安全的担忧加剧，中国的DeepSeek对开源模型设定了限制",
+      "titleZh": "随着全球对人工智能安全的担忧日益加剧，中国的DeepSeek对开源模型设定了限制",
       "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
       "pubDate": 1796284800000,
@@ -1791,7 +1791,7 @@
     {
       "id": "-254445324",
       "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips",
-      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以在华为芯片上运行人工智能",
+      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码，以便在华为芯片上运行人工智能",
       "summary": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
       "pubDate": 1796198400000,
@@ -1854,7 +1854,7 @@
     {
       "id": "-2115157368",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "titleZh": "NVIDIA GeoNeMo帮助开发人员构建代理，以加快从地球到轨道的地理空间情报处理速度",
+      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间智能",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially p…",
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "pubDate": 1796119247000,
@@ -2064,7 +2064,7 @@
     {
       "id": "-1183454760",
       "title": "When agents act on their own, governance has to live in the data layer",
-      "titleZh": "当代理自行行动时，治理必须存在于数据层中",
+      "titleZh": "当代理自行行动时，治理必须存在于数据层",
       "summary": "Presented by EDBRead more",
       "link": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "pubDate": 1787832060000,
@@ -2127,7 +2127,7 @@
     {
       "id": "257049637",
       "title": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic",
-      "titleZh": "中国月之暗面AI声称Kimi K3可与OpenAI和Anthropic相媲美",
+      "titleZh": "中国月之暗面的人工智能声称Kimi K3可以与OpenAI和Anthropic相媲美",
       "summary": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRWRCTzZXLWRlVV9jYTRzN3ktc1lFLWExbVlPa09HSVEwR0VyVWhxYkcxNG5mRUVHcDdGRVFaQ0hoOU95OHQ5ZmtRWkYxcnh6Z2dkYUowZ0FmQQ?oc=5",
       "pubDate": 1784271600000,
@@ -2169,7 +2169,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway 获得1亿美元融资，以AI原生云基础设施挑战AWS",
+      "titleZh": "Railway 获得 1 亿美元融资，以 AI 原生云基础设施挑战 AWS",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2358,7 +2358,7 @@
     {
       "id": "-150806068",
       "title": "Microsoft announces program to accelerate growth of agritech startups in India",
-      "titleZh": "微软宣布推出计划，以加速印度农业科技初创企业的成长",
+      "titleZh": "微软宣布推出一项计划，以加速印度农业科技初创企业的成长",
       "summary": "New Delhi, June 03, 2020: Microsoft announced the launch of a program for agritech startups in India that are committed to driving transformation in agriculture. The Microsoft for Agritech Startups pr…",
       "link": "https://news.microsoft.com/en-in/microsoft-agritech-startups-program-india-launch/",
       "pubDate": 1591162175000,
@@ -2379,7 +2379,7 @@
     {
       "id": "297070690",
       "title": "Microsoft empowers startups in India to achieve more",
-      "titleZh": "微软助力印度的初创企业成就更多",
+      "titleZh": "微软助力印度的初创企业取得更多成就",
       "summary": "Five startups showcase their unique propositions at Future Decoded Tech Summit Bengaluru, February 25, 2020: Startups are an indisputable innovation engine, and Microsoft is partnering with startups a…",
       "link": "https://news.microsoft.com/en-in/microsoft-empowers-startups-in-india-to-achieve-more/",
       "pubDate": 1582633175000,
