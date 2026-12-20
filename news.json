@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:54:14.320Z",
+  "updated": "2026-12-20T15:00:03.973Z",
   "count": 115,
   "sources": 12,
   "items": [
@@ -97,13 +97,13 @@
       "vendor": "qwen",
       "category": "Research",
       "impact": "med",
-      "score": 60,
+      "score": 59,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google News"
@@ -153,7 +153,7 @@
     {
       "id": "-893590603",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "titleZh": "EFF呼吁Google允许所有人关闭搜索中的AI功能，并推出了一个移除AI的扩展程序",
+      "titleZh": "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "pubDate": 1797632384000,
@@ -174,7 +174,7 @@
     {
       "id": "678756915",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "titleZh": "Anthropic 希望放缓人工智能的发展步伐。华尔街则押注于加速发展。",
+      "titleZh": "Anthropic希望放缓人工智能的发展步伐。华尔街则押注于加速发展。",
       "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode…",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "pubDate": 1797626906000,
@@ -244,13 +244,13 @@
       "vendor": "openai",
       "category": "Research",
       "impact": "med",
-      "score": 58,
+      "score": 57,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 22,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -258,7 +258,7 @@
     {
       "id": "708004762",
       "title": "How we built Intelligent UI in ChatGPT",
-      "titleZh": "我们是如何在ChatGPT中构建智能UI的",
+      "titleZh": "我们是如何在 ChatGPT 中构建智能 UI 的",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "link": "https://openai.com/index/how-we-built-intelligent-ui",
       "pubDate": 1797580800000,
@@ -279,7 +279,7 @@
     {
       "id": "-208507717",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "titleZh": "隆重推出支持全双工视频的GPT-Live-1.2",
+      "titleZh": "隆重推出支持全双工视频的 GPT-Live-1.2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "pubDate": 1797580800000,
@@ -321,7 +321,7 @@
     {
       "id": "-1699473257",
       "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "titleZh": "一种用于药理警戒中疑似重复报告的第二阶段裁定概率锚定方法：算法的开发与验证",
+      "titleZh": "一种用于药理警戒中疑似重复报告第二阶段裁定的概率锚定方法：算法的开发与验证",
       "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements li…",
       "link": "https://arxiv.org/abs/2612.27260",
       "pubDate": 1797570000000,
@@ -405,7 +405,7 @@
     {
       "id": "-1078305160",
       "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "titleZh": "经验不是证据：迈向证据主导的临床诊断试剂记忆",
+      "titleZh": "经验并非证据：迈向证据主导的临床诊断试剂记忆",
       "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from com…",
       "link": "https://arxiv.org/abs/2612.27408",
       "pubDate": 1797570000000,
@@ -489,7 +489,7 @@
     {
       "id": "-1571074486",
       "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "titleZh": "Refit：将MAPF算法通过LLM驱动的方式适配到新的智能体模型",
+      "titleZh": "Refit：将 MAPF 算法通过 LLM 驱动的方式适配到新的智能体模型",
       "summary": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep c…",
       "link": "https://arxiv.org/abs/2612.27557",
       "pubDate": 1797570000000,
@@ -510,7 +510,7 @@
     {
       "id": "1160752433",
       "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
-      "titleZh": "从主张到语境：整体信息核验需要语境信号",
+      "titleZh": "从断言到语境：全面信息核验需要语境信号",
       "summary": "arXiv:2612.27575v1 Announce Type: new Abstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative …",
       "link": "https://arxiv.org/abs/2612.27575",
       "pubDate": 1797570000000,
@@ -531,7 +531,7 @@
     {
       "id": "-1287838260",
       "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "titleZh": "Thinking Machines推出实时AI模型，现正处于限量预览阶段",
+      "titleZh": "Thinking Machines推出实时AI模型，现正处于有限预览阶段",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "pubDate": 1797557545000,
@@ -594,7 +594,7 @@
     {
       "id": "675805786",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "titleZh": "Qodo的审核代码速度提升1.5倍，代币使用量减少50%",
+      "titleZh": "Qodo 的代码审核速度提升 1.5 倍，代币使用量减少 50%",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "link": "https://openai.com/business/customer-stories/qodo",
       "pubDate": 1797552000000,
@@ -825,7 +825,7 @@
     {
       "id": "-886516211",
       "title": "What artists taught us about creative tools in 2026",
-      "titleZh": "2026年艺术家教会我们的创意工具知识",
+      "titleZh": "2026 年艺术家向我们传授的创意工具知识",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "pubDate": 1797516000000,
@@ -888,7 +888,7 @@
     {
       "id": "-221533091",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "titleZh": "绘制人工智能评估生态系统蓝图：专业知识、可及性和开放性",
+      "titleZh": "绘制人工智能评估生态系统的蓝图：专业知识、可及性和开放性",
       "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "pubDate": 1797465600000,
@@ -930,7 +930,7 @@
     {
       "id": "-729846865",
       "title": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports",
-      "titleZh": "Kimi K3发布8周后，月之暗面开始报警",
+      "titleZh": "Kimi K3发布8周后，月之暗面正在向警方报案",
       "summary": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports BeInCrypto",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRzNrbmhWd3ZSNVhkSkJRWWJpNmVScF85dkpackVmcWU3NzdCS01HeThMTFNXbDdMTjFZNVFJWVdEREpOX1VjT3huSGtpRlB3VVpwZnMtekk5SjlBYnhVU1MxR2llVzRsNkVHOXFFRnNIUjZLOHc?oc=5",
       "pubDate": 1797464915000,
@@ -993,7 +993,7 @@
     {
       "id": "-1861656348",
       "title": "Hugging Face Memo Series",
-      "titleZh": "拥抱脸备忘录系列",
+      "titleZh": "拥抱脸便签系列",
       "summary": "Hugging Face Memo Series",
       "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "pubDate": 1797423644000,
@@ -1014,7 +1014,7 @@
     {
       "id": "96312239",
       "title": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking",
-      "titleZh": "Apple Intelligence在中国上线，由阿里巴巴的Qwen提供智能支持",
+      "titleZh": "Apple Intelligence 在中国上线，由阿里巴巴的 Qwen 提供智能支持",
       "summary": "Apple Intelligence goes live in China with Alibaba's Qwen doing the thinking Startup Fortune",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONkVqdDRDbmxJUTIzbVdpcDhlQXY5Ul9GMVQ3QXdydTdVXzZZMDYwUlFHblhNRS1mNjV6VmxocFB2ZWJQRVFkSzUwTDdwSFFGRE1PbDI5bkR6NUpMUlZFdVUxTnN5dDE2S3hFN0JneUM3ZFpGU1BVazNrQWtEd1o0NUQwMDNRWUxOZk1IV3ZlQWRJd3FuUUtPWTdhci05aTBMNjAycDlB?oc=5",
       "pubDate": 1797383521000,
@@ -1098,7 +1098,7 @@
     {
       "id": "-1524666874",
       "title": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models",
-      "titleZh": "您的企业应该使用 DeepSeek V4.1-Flash-1214 还是 OpenAI GPT-6.3 Astra？以下是它们与另外 9 款领先 AI 模型对比的结果",
+      "titleZh": "您的企业应该使用 DeepSeek V4.1-Flash-1214 还是 OpenAI GPT-6.3 Astra？以下是它们与另外 9 款领先 AI 模型之间的对比情况",
       "summary": "Should your business use DeepSeek V4.1-Flash-1214 or OpenAI GPT-6.3 Astra? Here's how they stack up against 9 other leading AI models VentureBeat",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzlFdVBRUmxySnVTY0xnNmJhWFdobDRZNnRGUHRJenV6aUduSUk0dHZDSGJaT29zQ1JELWRvUGtCZ3hLRHhrSjJ1S0lfa2Q0SlQtM0dxa1NHYWVzNVNNSUNfa0tKOUNENFNaRTZNeUhDaEt5S0s1aGtoWjRmWHdhMUpmUnVZakpaOGZBYWZsY1BBOWFuMGV1dEJtNWZwVVNpVGVHVzI4YnFfc2JSUTV2QzkweEVvN0oyWmZzMEJQRW5aTlByVV9Wb3JUa2pfT3lXajFKRkFsUlNna185S2hMR0ZuRndELWUyeFdzMEE0amJXY2RlMHRLNEFR?oc=5",
       "pubDate": 1797369253000,
@@ -1245,7 +1245,7 @@
     {
       "id": "1183881985",
       "title": "3 things we learned from 60 million AI interactions",
-      "titleZh": "我们从6000万次人工智能互动中汲取的3大经验",
+      "titleZh": "我们从6000万次人工智能互动中学到的3件事",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "pubDate": 1797343200000,
@@ -1371,7 +1371,7 @@
     {
       "id": "502379776",
       "title": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld",
-      "titleZh": "Apple Intelligence 在中国上线，登录由阿里云通义千问提供支持；Siri AI 功能暂缓推出",
+      "titleZh": "Apple Intelligence在中国上线，登录由阿里云通义千问提供支持；Siri AI暂不提供",
       "summary": "Apple Intelligence Launches in China With Alibaba Qwen Behind Sign-In; Siri AI Withheld Tech Times",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSV9NMVNlSXkzNmcwUXA3TS1rY0dnZXV2T3N0dFNqSk1pMHUxVEZlMXlUVVhpc0JFeUVFVkk2V1YzVUwxcWFKWUZLSnVTZTBwRnFuV05zaFlqUmNvRFExTlZHa283MDZrNGtvcGhfRldVUFZKM1Y0d1NaWE1ySWotU1NkdnNKb2oxNHQzdUF2bWE1X0ZwcFVIRkl0YTE3VGRnYnlXSGlrYTZEVDNfTHZKQ0g0TjEwR3hUWXpDbzdrSUVWRFE5V1dOZnF3?oc=5",
       "pubDate": 1797316832000,
@@ -1539,7 +1539,7 @@
     {
       "id": "-2016614194",
       "title": "Accurate, robust transcription for real-world audio",
-      "titleZh": "针对真实音频的准确、稳健的转录",
+      "titleZh": "准确、稳健的真实音频转录",
       "summary": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "pubDate": 1796922400000,
@@ -1581,7 +1581,7 @@
     {
       "id": "349147009",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "titleZh": "AlphaFold Kinome：绘制细胞内部“线路图”",
+      "titleZh": "AlphaFold Kinome：绘制细胞内部线路图",
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "pubDate": 1796911165000,
@@ -1665,7 +1665,7 @@
     {
       "id": "-1651323737",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "titleZh": "NVIDIA开放模型邀请研究人员在各个领域开拓创新",
+      "titleZh": "NVIDIA 开源模型邀请研究人员在各个领域开拓创新",
       "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open mode…",
       "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "pubDate": 1796681357000,
@@ -1770,7 +1770,7 @@
     {
       "id": "-2115157368",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，加速从地球到轨道的地理空间智能",
+      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间智能",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially p…",
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "pubDate": 1796119247000,
@@ -2022,7 +2022,7 @@
     {
       "id": "2147151731",
       "title": "Enterprise AI's real risk isn't autonomous agents. It's the complexity between them.",
-      "titleZh": "企业人工智能的真正风险并不在于自主代理。而是它们之间的复杂性。",
+      "titleZh": "企业人工智能的真正风险并不是自主代理。而是它们之间的复杂性。",
       "summary": "Presented by GraviteeRead more",
       "link": "https://venturebeat.com/ai/enterprise-ais-real-risk-isnt-autonomous-agents-its-the-complexity-between-them",
       "pubDate": 1787839260000,
@@ -2064,7 +2064,7 @@
     {
       "id": "-1500538370",
       "title": "Orchestration is the new challenge for CX in the age of AI agents",
-      "titleZh": "在 AI 代理的时代，编排是 CX 面临的新挑战",
+      "titleZh": "在 AI 代理的时代，编排是客户体验 (CX) 面临的新挑战",
       "summary": "Presented by Tata CommunicationsRead more",
       "link": "https://venturebeat.com/orchestration/orchestration-is-the-new-challenge-for-cx-in-the-age-of-ai-agents",
       "pubDate": 1787754600000,
@@ -2106,7 +2106,7 @@
     {
       "id": "257049637",
       "title": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic",
-      "titleZh": "中国月之暗面（Moonshot AI）声称Kimi K3可与OpenAI和Anthropic相媲美",
+      "titleZh": "中国月之暗面的人工智能声称Kimi K3可以与OpenAI和Anthropic相媲美",
       "summary": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRWRCTzZXLWRlVV9jYTRzN3ktc1lFLWExbVlPa09HSVEwR0VyVWhxYkcxNG5mRUVHcDdGRVFaQ0hoOU95OHQ5ZmtRWkYxcnh6Z2dkYUowZ0FmQQ?oc=5",
       "pubDate": 1784271600000,
@@ -2169,7 +2169,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway 获得 1 亿美元融资，以 AI 原生云基础设施挑战 AWS",
+      "titleZh": "Railway获得1亿美元融资，以AI原生云基础设施向AWS发起挑战",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2211,7 +2211,7 @@
     {
       "id": "251294355",
       "title": "Technology, recovery, and responsibility",
-      "titleZh": "技术、回收和责任",
+      "titleZh": "技术、恢复和责任",
       "summary": "By Sriram Rajamani, Managing Director, Microsoft Research India We started 2021 with the hope that the COVID-19 vaccines will immunize enough of the world’s population to give herd immunity in the com…",
       "link": "https://news.microsoft.com/en-in/technology-recovery-and-responsibility-sriram-rajamani/",
       "pubDate": 1615961906000,
@@ -2400,7 +2400,7 @@
     {
       "id": "1830923333",
       "title": "Myntra accelerates its digital transformation journey with Microsoft Cloud",
-      "titleZh": "Myntra借助微软云加速其数字化转型之旅",
+      "titleZh": "Myntra借助Microsoft Cloud加速其数字化转型之旅",
       "summary": "reimagines online shopping experience for customers Azure powers biggest-ever End of Reason Sale New Delhi, February 19, 2020: Myntra, India’s leading destination for fashion and lifestyle, has partne…",
       "link": "https://news.microsoft.com/en-in/myntra-digital-transformation-microsoft-cloud/",
       "pubDate": 1582092103000,
