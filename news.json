@@ -1,12 +1,411 @@
 {
-  "updated": "2026-12-21T08:06:45.465Z",
+  "updated": "2026-12-21T18:03:06.009Z",
   "count": 115,
   "sources": 12,
   "items": [
     {
+      "id": "-443893599",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "titleZh": "Proton推出注重隐私的翻译服务，与Google翻译展开竞争",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "pubDate": 1797874949000,
+      "vendor": "techcrunch",
+      "category": "Research",
+      "impact": "med",
+      "score": 54,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 22,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-1436429373",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "titleZh": "从提示到行动：在 Isaac Sim 和 Jetson Orin Nano 中对 Microduck 进行自主控制",
+      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "pubDate": 1797872929000,
+      "vendor": "huggingface",
+      "category": "Agent",
+      "impact": "med",
+      "score": 43,
+      "scoreBreakdown": {
+        "cq": 11,
+        "kv": 0,
+        "cw": 12,
+        "st": 14,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "HuggingFace"
+    },
+    {
+      "id": "1471627972",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "titleZh": "Earendil发布开源智能体操作系统Pi Roam",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "pubDate": 1797872400000,
+      "vendor": "techcrunch",
+      "category": "Release",
+      "impact": "high",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 6,
+        "cw": 25,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "1288661943",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "titleZh": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become …",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "pubDate": 1797871331000,
+      "vendor": "techcrunch",
+      "category": "Agent",
+      "impact": "med",
+      "score": 48,
+      "scoreBreakdown": {
+        "cq": 22,
+        "kv": 0,
+        "cw": 12,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-897122253",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "titleZh": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "pubDate": 1797864756000,
+      "vendor": "techcrunch",
+      "category": "Agent",
+      "impact": "med",
+      "score": 39,
+      "scoreBreakdown": {
+        "cq": 14,
+        "kv": 0,
+        "cw": 12,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-218848874",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "titleZh": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "pubDate": 1797863650000,
+      "vendor": "techcrunch",
+      "category": "Research",
+      "impact": "med",
+      "score": 53,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 22,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "844472164",
+      "title": "Introducing OpenAI Voyager",
+      "titleZh": "隆重推出 OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "link": "https://openai.com/index/voyager",
+      "pubDate": 1797861600000,
+      "vendor": "openai",
+      "category": "Release",
+      "impact": "med",
+      "score": 63,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 25,
+        "st": 15,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "-652866164",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "titleZh": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "pubDate": 1797832800000,
+      "vendor": "openai",
+      "category": "Research",
+      "impact": "med",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 0,
+        "cw": 22,
+        "st": 15,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "-1121570969",
+      "title": "The next generation of game development",
+      "titleZh": "新一代游戏开发",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "pubDate": 1797831840000,
+      "vendor": "openai",
+      "category": "Product",
+      "impact": "med",
+      "score": 52,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 15,
+        "st": 15,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "OpenAI"
+    },
+    {
+      "id": "-1066959147",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "titleZh": "通过语言模型从观察到的行为中归纳出一致性角色，用于用户模拟",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users …",
+      "link": "https://arxiv.org/abs/2612.29581",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 63,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1488535392",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "titleZh": "NVIDIA-Labs Open Computer Agent (NOCA)：安全、可扩展的计算机使用",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API ex…",
+      "link": "https://arxiv.org/abs/2612.29645",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "high",
+      "score": 64,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 5,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "576060860",
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "titleZh": "椭圆曲线上的无除法合力、全密度模子集和与代数系属",
+      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked t…",
+      "link": "https://arxiv.org/abs/2612.29654",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1846248140",
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "titleZh": "跨越自我认知和自我关照倾向指标的LLM中的尺度关系和家族相似性效应",
+      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recogn…",
+      "link": "https://arxiv.org/abs/2612.29685",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 58,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 3,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "354597753",
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "titleZh": "生成式推荐不是语言处理：在生成式检索中将项目序列与离散标记解耦",
+      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoin…",
+      "link": "https://arxiv.org/abs/2612.29693",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 60,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 5,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1104580188",
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "titleZh": "从被动观察到自然对话：基于多模态fMRI的基础模型",
+      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation mod…",
+      "link": "https://arxiv.org/abs/2612.29697",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 65,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 8,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1183575577",
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "titleZh": "使用 Hanabi 提示编码行动建议",
+      "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s …",
+      "link": "https://arxiv.org/abs/2612.29698",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "-262902193",
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "titleZh": "基于智能苹果传感器记录的历史条件苹果硬度预测：循环模型与表格模型的比较",
+      "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environ…",
+      "link": "https://arxiv.org/abs/2612.29743",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "med",
+      "score": 59,
+      "scoreBreakdown": {
+        "cq": 16,
+        "kv": 4,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "486818469",
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "titleZh": "Delta Steering：RLVR数学推理能力能否在模型之间迁移？",
+      "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent …",
+      "link": "https://arxiv.org/abs/2612.29747",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "high",
+      "score": 65,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 8,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
+      "id": "1518910863",
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "titleZh": "概率引导的推理：一种新的弹性测试时推理范式",
+      "summary": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to…",
+      "link": "https://arxiv.org/abs/2612.29759",
+      "pubDate": 1797829200000,
+      "vendor": "arxiv",
+      "category": "Research",
+      "impact": "high",
+      "score": 63,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 6,
+        "cw": 22,
+        "st": 13,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "arXiv"
+    },
+    {
       "id": "-139146621",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "titleZh": "在印度，得益于人工智能的推动，占星应用已经超过了约会应用。",
+      "titleZh": "在印度，得益于人工智能的推动，占星应用程序已经超过了约会应用程序。",
       "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
       "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "pubDate": 1797814800000,
@@ -27,7 +426,7 @@
     {
       "id": "194272212",
       "title": "Why European Companies Could Turn to DeepSeek and Other Chinese AI Models",
-      "titleZh": "为什么欧洲公司会转向DeepSeek和其他中国人工智能模型",
+      "titleZh": "为什么欧洲公司会转向DeepSeek和其他中国人工智能模型？",
       "summary": "Why European Companies Could Turn to DeepSeek and Other Chinese AI Models Coinpaper",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR09hMTlhVFRzaWp2U2I3cGN4cGNZSGQ5cWU4WVV0TEFVb2g4bU96MTVHcWtSNktMQnNjelhsNnlnN3RfbXFWcnYyY2pXaDI3ejJIWXMtZEZlaFp6NURuOTRYNDVNVDh3R3kxekFIUTF2TGR2cjlrR1NSd1cxNTNpZGVsRFY4aWFLVklmakViTXRTdHdRSHFCNFhkbnBoMkRhYlBWdQ?oc=5",
       "pubDate": 1797805554000,
@@ -97,13 +496,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 43,
+      "score": 42,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -115,90 +514,6 @@
       "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
       "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "pubDate": 1797783000000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 43,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "-1809511413",
-      "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
-      "titleZh": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
-      "summary": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUQ0X2JxNWQxNHZKdEVrRGxZdU96QW1wemtEUDNoelVqV2ZrMzJzYXVBdEFqNXVzZjBGTlIxMk5XZVhuQS16WVdwV0FUYjExX3J5RGl4Vk5HcU5mMGM2QXFLX1FGdXpnV2JJcGxIczktcEtZeVpjUzlOcDJQclE1LXFkRUlLS1QtQUhZcWtKSVg?oc=5",
-      "pubDate": 1797771000000,
-      "vendor": "deepseek",
-      "category": "Research",
-      "impact": "high",
-      "score": 59,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 3,
-        "cw": 22,
-        "st": 12,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "Google News"
-    },
-    {
-      "id": "-1430502024",
-      "title": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw",
-      "titleZh": "基于阿里巴巴通义千问的本地人工智能模拟了2026年圣诞彩票开奖",
-      "summary": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw Euronews.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYWVhYXBWdVA2cTRvV05icHg2SDBsSkRsckVrUHFpeG5uT2luZUJ3WWpaNG5MeURCQ2xzS3lnMHptd1hlTXdDZWlfYnpBbEFEd3dzaGg4aFpqTmRqZmUtSThOdmhFenMwaGliMThsT1NQY1M2SmZvamVjb1FiUFE2VXhxd0lfcHFzaDJmUWI4dkp1eXRJVDYzMWpxNXFoVzNZLUpkUHBYTVc?oc=5",
-      "pubDate": 1797765092000,
-      "vendor": "qwen",
-      "category": "Product",
-      "impact": "med",
-      "score": 51,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 2,
-        "cw": 15,
-        "st": 12,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "Google News"
-    },
-    {
-      "id": "746006855",
-      "title": "DeepSeek AI Predicts a Monster Bull Run for Cardano ADA to $1.85: Could This Happen?",
-      "titleZh": "DeepSeek AI预测Cardano的ADA将迎来一轮史诗级牛市行情，价格将涨至1.85美元：这可能发生吗？",
-      "summary": "DeepSeek AI Predicts a Monster Bull Run for Cardano ADA to $1.85: Could This Happen? Cryptonews",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcDMxdFJFTGd2Wi01VG0wMG9kY0NmSzluZ1NZNUhqamxBUXp6Smplc3hCalA5LVlSYlZET1lYRlZaVzc2eWZta3pWSkI3SlVYeGpJT1gxRTRhZkVkQzVTemIxVzZOQUZWcHA4N2R6a29JRndFcC1iSEFDS0NUcEFtcA?oc=5",
-      "pubDate": 1797762787000,
-      "vendor": "deepseek",
-      "category": "Product",
-      "impact": "med",
-      "score": 51,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 2,
-        "cw": 15,
-        "st": 12,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "Google News"
-    },
-    {
-      "id": "437844218",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "titleZh": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "pubDate": 1797713008000,
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
@@ -214,25 +529,67 @@
       "source": "TechCrunch"
     },
     {
-      "id": "31467798",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "titleZh": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "pubDate": 1797710757000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 45,
+      "id": "-1809511413",
+      "title": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
+      "titleZh": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
+      "summary": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUQ0X2JxNWQxNHZKdEVrRGxZdU96QW1wemtEUDNoelVqV2ZrMzJzYXVBdEFqNXVzZjBGTlIxMk5XZVhuQS16WVdwV0FUYjExX3J5RGl4Vk5HcU5mMGM2QXFLX1FGdXpnV2JJcGxIczktcEtZeVpjUzlOcDJQclE1LXFkRUlLS1QtQUhZcWtKSVg?oc=5",
+      "pubDate": 1797771000000,
+      "vendor": "deepseek",
+      "category": "Research",
+      "impact": "high",
+      "score": 58,
       "scoreBreakdown": {
         "cq": 18,
-        "kv": 1,
-        "cw": 15,
-        "st": 8,
+        "kv": 3,
+        "cw": 22,
+        "st": 12,
         "rc": 2,
         "cs": 1
       },
-      "source": "TechCrunch"
+      "source": "Google News"
+    },
+    {
+      "id": "-1430502024",
+      "title": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw",
+      "titleZh": "基于阿里巴巴通义千问的本地人工智能模拟了2026年圣诞彩票开奖",
+      "summary": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYWVhYXBWdVA2cTRvV05icHg2SDBsSkRsckVrUHFpeG5uT2luZUJ3WWpaNG5MeURCQ2xzS3lnMHptd1hlTXdDZWlfYnpBbEFEd3dzaGg4aFpqTmRqZmUtSThOdmhFenMwaGliMThsT1NQY1M2SmZvamVjb1FiUFE2VXhxd0lfcHFzaDJmUWI4dkp1eXRJVDYzMWpxNXFoVzNZLUpkUHBYTVc?oc=5",
+      "pubDate": 1797765092000,
+      "vendor": "qwen",
+      "category": "Product",
+      "impact": "med",
+      "score": 50,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 2,
+        "cw": 15,
+        "st": 12,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "Google News"
+    },
+    {
+      "id": "746006855",
+      "title": "DeepSeek AI Predicts a Monster Bull Run for Cardano ADA to $1.85: Could This Happen?",
+      "titleZh": "DeepSeek AI预测Cardano的ADA将迎来一波史诗级牛市行情，价格将涨至1.85美元：这可能发生吗？",
+      "summary": "DeepSeek AI Predicts a Monster Bull Run for Cardano ADA to $1.85: Could This Happen? Cryptonews",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcDMxdFJFTGd2Wi01VG0wMG9kY0NmSzluZ1NZNUhqamxBUXp6Smplc3hCalA5LVlSYlZET1lYRlZaVzc2eWZta3pWSkI3SlVYeGpJT1gxRTRhZkVkQzVTemIxVzZOQUZWcHA4N2R6a29JRndFcC1iSEFDS0NUcEFtcA?oc=5",
+      "pubDate": 1797762787000,
+      "vendor": "deepseek",
+      "category": "Product",
+      "impact": "med",
+      "score": 50,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 2,
+        "cw": 15,
+        "st": 12,
+        "rc": 2,
+        "cs": 1
+      },
+      "source": "Google News"
     },
     {
       "id": "-1340361278",
@@ -265,79 +622,16 @@
       "vendor": "qwen",
       "category": "Research",
       "impact": "med",
-      "score": 59,
+      "score": 58,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
-    },
-    {
-      "id": "-69990061",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "titleZh": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "pubDate": 1797637407000,
-      "vendor": "techcrunch",
-      "category": "Safety",
-      "impact": "med",
-      "score": 37,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 1,
-        "cw": 10,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "-893590603",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "titleZh": "EFF呼吁Google允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "pubDate": 1797632384000,
-      "vendor": "techcrunch",
-      "category": "Release",
-      "impact": "high",
-      "score": 57,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 2,
-        "cw": 25,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "678756915",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "titleZh": "Anthropic 希望放缓人工智能的发展步伐。华尔街则押注于加速发展。",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode…",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "pubDate": 1797626906000,
-      "vendor": "techcrunch",
-      "category": "Research",
-      "impact": "med",
-      "score": 55,
-      "scoreBreakdown": {
-        "cq": 22,
-        "kv": 1,
-        "cw": 22,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
     },
     {
       "id": "-998273932",
@@ -363,7 +657,7 @@
     {
       "id": "-1426097217",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "titleZh": "保持了解最新情况：衡量对代理人介导型人工智能研究的人为监督",
+      "titleZh": "保持知情：衡量对代理人调解的人工智能研究的人为监督",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "pubDate": 1797593400000,
@@ -384,7 +678,7 @@
     {
       "id": "577072631",
       "title": "Mistral vs Qwen: Which Open-Weight AI Offers Better Value?",
-      "titleZh": "Mistral与Qwen：哪款开源权重AI更具性价比？",
+      "titleZh": "Mistral 与 Qwen：哪款开源权重 AI 更具性价比？",
       "summary": "Mistral vs Qwen: Which Open-Weight AI Offers Better Value? Emergent",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBySmdJY3RiNWtQQ213SXVFdWlUUnFDUnZQMEVhOFB0MjVlSFV1aG50QUpPNU5fWU1wSThYbDQtNmtnVVUyUGJuTFZwNV9vdUhYVmtr?oc=5",
       "pubDate": 1797592634000,
@@ -405,7 +699,7 @@
     {
       "id": "708004762",
       "title": "How we built Intelligent UI in ChatGPT",
-      "titleZh": "我们是如何在ChatGPT中构建智能UI的",
+      "titleZh": "我们是如何在 ChatGPT 中构建智能 UI 的",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "link": "https://openai.com/index/how-we-built-intelligent-ui",
       "pubDate": 1797580800000,
@@ -426,7 +720,7 @@
     {
       "id": "-208507717",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "titleZh": "隆重推出支持全双工视频的 GPT-Live-1.2",
+      "titleZh": "隆重推出具备全双工视频功能的GPT-Live-1.2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "pubDate": 1797580800000,
@@ -445,235 +739,25 @@
       "source": "OpenAI"
     },
     {
-      "id": "-16995685",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "titleZh": "使用 NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR：为什么提示语言很重要",
-      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "pubDate": 1797570013000,
-      "vendor": "huggingface",
+      "id": "1081900939",
+      "title": "Market beyond your means",
+      "titleZh": "超出您承受能力的市场",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "pubDate": 1797552000000,
+      "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 44,
+      "score": 46,
       "scoreBreakdown": {
-        "cq": 13,
+        "cq": 14,
         "kv": 0,
         "cw": 15,
-        "st": 14,
+        "st": 15,
         "rc": 1,
         "cs": 1
       },
-      "source": "HuggingFace"
-    },
-    {
-      "id": "-1699473257",
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "titleZh": "一种用于药理警戒中疑似重复报告第二阶段裁定的概率锚定方法：算法的开发与验证",
-      "summary": "arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements li…",
-      "link": "https://arxiv.org/abs/2612.27260",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 56,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 3,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1569773255",
-      "title": "Reliable Activation Steering under Sampling",
-      "titleZh": "欠采样下的可靠激活转向",
-      "summary": "arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature…",
-      "link": "https://arxiv.org/abs/2612.27282",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 59,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 4,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-2076072346",
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "titleZh": "从助手到同事：企业中的 AI 代理",
-      "summary": "arXiv:2612.27320v1 Announce Type: new Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not a…",
-      "link": "https://arxiv.org/abs/2612.27320",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 61,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 6,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "664880237",
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "titleZh": "Agent Arena：用于人工智能评估的大规模随机对照试验",
-      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challengin…",
-      "link": "https://arxiv.org/abs/2612.27331",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Release",
-      "impact": "high",
-      "score": 64,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 6,
-        "cw": 25,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1078305160",
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "titleZh": "经验不是证据：迈向证据主导的临床诊断试剂记忆",
-      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from com…",
-      "link": "https://arxiv.org/abs/2612.27408",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Release",
-      "impact": "med",
-      "score": 61,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 3,
-        "cw": 25,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "693919699",
-      "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
-      "titleZh": "针对性投放的自适应人工监督：动态状态变量框架",
-      "summary": "arXiv:2612.27429v1 Announce Type: new Abstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attenti…",
-      "link": "https://arxiv.org/abs/2612.27429",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "high",
-      "score": 61,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 6,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1151372079",
-      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
-      "titleZh": "在有限字母表策略评估中冻结日志记录策略的成本",
-      "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We dete…",
-      "link": "https://arxiv.org/abs/2612.27533",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 59,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 4,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-991210910",
-      "title": "acumen: optimizing package-specific agentic skills",
-      "titleZh": "Acumen：优化特定于包的代理技能",
-      "summary": "arXiv:2612.27552v1 Announce Type: new Abstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It r…",
-      "link": "https://arxiv.org/abs/2612.27552",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Product",
-      "impact": "med",
-      "score": 60,
-      "scoreBreakdown": {
-        "cq": 24,
-        "kv": 6,
-        "cw": 15,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "-1571074486",
-      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "titleZh": "Refit：将 MAPF 算法通过 LLM 驱动的方式适配到新的智能体模型",
-      "summary": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep c…",
-      "link": "https://arxiv.org/abs/2612.27557",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 59,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 4,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
-    },
-    {
-      "id": "1160752433",
-      "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
-      "titleZh": "从断言到语境：整体信息核验需要语境信号",
-      "summary": "arXiv:2612.27575v1 Announce Type: new Abstract: Generative AI has dramatically lowered the cost of producing content that is internally coherent and semantically plausible, eroding the discriminative …",
-      "link": "https://arxiv.org/abs/2612.27575",
-      "pubDate": 1797570000000,
-      "vendor": "arxiv",
-      "category": "Research",
-      "impact": "med",
-      "score": 59,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 4,
-        "cw": 22,
-        "st": 13,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "arXiv"
+      "source": "OpenAI"
     },
     {
       "id": "1007104566",
@@ -699,7 +783,7 @@
     {
       "id": "675805786",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "titleZh": "Qodo 的代码审核速度提升 1.5 倍，代币使用量减少 50%",
+      "titleZh": "Qodo的审核代码速度提升1.5倍，代币使用量减少50%",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "link": "https://openai.com/business/customer-stories/qodo",
       "pubDate": 1797552000000,
@@ -711,27 +795,6 @@
         "cq": 22,
         "kv": 3,
         "cw": 20,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
-      "id": "1081900939",
-      "title": "Market beyond your means",
-      "titleZh": "超出您承受能力的市场",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "pubDate": 1797552000000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 46,
-      "scoreBreakdown": {
-        "cq": 14,
-        "kv": 0,
-        "cw": 15,
         "st": 15,
         "rc": 1,
         "cs": 1
@@ -762,7 +825,7 @@
     {
       "id": "643890620",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "titleZh": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的<em>高效</em><em>智能体</em><em>编码</em>",
+      "titleZh": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
       "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "link": "https://huggingface.co/blog/qwen4-harness-adapters",
       "pubDate": 1797552000000,
@@ -823,27 +886,6 @@
       "source": "HuggingFace"
     },
     {
-      "id": "440658264",
-      "title": "Global post-election report",
-      "titleZh": "全球选举后报告",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "link": "https://openai.com/index/global-post-election-report",
-      "pubDate": 1797526800000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 50,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
       "id": "1367813591",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "titleZh": "EmbeddingGemma 生物医学版简介",
@@ -888,7 +930,7 @@
     {
       "id": "-886516211",
       "title": "What artists taught us about creative tools in 2026",
-      "titleZh": "2026 年艺术家教会我们的创意工具知识",
+      "titleZh": "2026 年艺术家向我们传授的创意工具知识",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "pubDate": 1797516000000,
@@ -905,27 +947,6 @@
         "cs": 1
       },
       "source": "Google AI"
-    },
-    {
-      "id": "1371474798",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "titleZh": "PerfectTed is making AI everyone’s advantage",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "pubDate": 1797465600000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 52,
-      "scoreBreakdown": {
-        "cq": 20,
-        "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
     },
     {
       "id": "-221533091",
@@ -972,7 +993,7 @@
     {
       "id": "-729846865",
       "title": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports",
-      "titleZh": "Kimi K3发布8周后，月之暗面正在向警方报案",
+      "titleZh": "Kimi K3发布8周后，月之暗面开始报警",
       "summary": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports BeInCrypto",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRzNrbmhWd3ZSNVhkSkJRWWJpNmVScF85dkpackVmcWU3NzdCS01HeThMTFNXbDdMTjFZNVFJWVdEREpOX1VjT3huSGtpRlB3VVpwZnMtekk5SjlBYnhVU1MxR2llVzRsNkVHOXFFRnNIUjZLOHc?oc=5",
       "pubDate": 1797464915000,
@@ -993,7 +1014,7 @@
     {
       "id": "-278713435",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "titleZh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界",
+      "titleZh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的疆界",
       "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "pubDate": 1797451418000,
@@ -1075,30 +1096,9 @@
       "source": "Google News"
     },
     {
-      "id": "1698704569",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "titleZh": "德国电信如何将对话转化为联系",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "pubDate": 1797379200000,
-      "vendor": "openai",
-      "category": "Research",
-      "impact": "med",
-      "score": 57,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 22,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
       "id": "-916331833",
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "titleZh": "分词器 v1.0.0：更快。更准确。无处不在。",
+      "titleZh": "分词器 v1.0.0：更快。更准确。随处可用。",
       "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "pubDate": 1797379200000,
@@ -1119,7 +1119,7 @@
     {
       "id": "-112785244",
       "title": "Kimi K3.1 Pro is now available in GitHub Copilot - GitHub Changelog",
-      "titleZh": "Kimi K3.1 Pro现已在GitHub Copilot中上线 - GitHub更新日志",
+      "titleZh": "Kimi K3.1 Pro 现已在 GitHub Copilot 中上线 - GitHub 更新日志",
       "summary": "Kimi K3.1 Pro is now available in GitHub Copilot - GitHub Changelog The GitHub Blog",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWhDWmcxYS1ZQXpBejJTRk1pNWd3eWk4amdYX3lWVGthTnpjZG56Qkc4dFg0bl9PS1Noa0VTc0FNMWZOZFZYNTZUQkQ4ekg2QU8wTnRqdHJacnlSUF9CZi1IMGdSV0c0Y2huVzN4bnA0SV9iWnlYbjZzTGZqU0JxVFc0dk1fS2ZkNFlGeDZLVUpJcGVHWTdFOHVR?oc=5",
       "pubDate": 1797370271000,
@@ -1245,7 +1245,7 @@
     {
       "id": "699112042",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "titleZh": "Ash 使用 8 GB Jetson 驱动一个真正的机器人手臂，并运用了在模拟中习得的技能。",
+      "titleZh": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
       "summary": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "pubDate": 1797349672000,
@@ -1308,7 +1308,7 @@
     {
       "id": "1183881985",
       "title": "3 things we learned from 60 million AI interactions",
-      "titleZh": "我们从6000万次人工智能互动中学到的3件事",
+      "titleZh": "我们从6000万次人工智能互动中汲取的3点经验",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "pubDate": 1797343200000,
@@ -1399,13 +1399,13 @@
       "vendor": "nvidia",
       "category": "Product",
       "impact": "med",
-      "score": 57,
+      "score": 56,
       "scoreBreakdown": {
         "cq": 24,
         "kv": 6,
         "cw": 15,
         "st": 10,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "NVIDIA"
@@ -1413,20 +1413,20 @@
     {
       "id": "-1122296260",
       "title": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips",
-      "titleZh": "DeepSeek发布在华为和英伟达芯片上训练的新一代人工智能模型",
+      "titleZh": "DeepSeek发布在华为和英伟达芯片上训练的新人工智能模型",
       "summary": "DeepSeek reveals new AI model trained on both Huawei and Nvidia chips South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTB3X0lJaVY4TkFqd1ozaUdMTmRzeUcxaVNOeWxqSWZYekhVN3d5TFdkUzVqNHJPSkxWZGNJcFY3LVh5b2ZFUWItNjgxUVZlSzB3c1hfMEVTLWlhRHdEd2ZhQlFfcjNEZmNxRjRvQW0yek5EbHBjSXBaQW1ZU1BJUDJVcVRGTFBRdEZxWk04QWM3enFmbEdTMF9NbVdsZnNoWWRqTmlaM3FLZnZzV0FEX2ljUDBUcUNV0gG4AUFVX3lxTE81ZDdVcFAxZExUcUFOc2dJLTE0cHZFMGo5X0lRZ1hjN1lZMURNWXlPV25sd0hrSGI5M25wVU9hUTVMY0RyYnc3cDNfRk4tQ2s2SFhLbEI4NWdQREFDaGdZMnZWSWFvRjVaYWZpdFdTQnFmMlpvcmxzZVFXWDhmMllNS3NBTWJvT3BOTFZuZUJIY3R0SGl2Z3RVSWFEeWR2d25uUDVuTHFQUWZIU283TkZuaGdFMGQ4X3U?oc=5",
       "pubDate": 1797261644000,
       "vendor": "deepseek",
       "category": "Research",
       "impact": "med",
-      "score": 58,
+      "score": 57,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 2,
         "cw": 22,
         "st": 12,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "Google News"
@@ -1476,7 +1476,7 @@
     {
       "id": "-2016614194",
       "title": "Accurate, robust transcription for real-world audio",
-      "titleZh": "针对真实音频的准确、稳健的转录",
+      "titleZh": "准确、稳健的转写，适用于真实世界的音频",
       "summary": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "pubDate": 1796922400000,
@@ -1623,7 +1623,7 @@
     {
       "id": "354007440",
       "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "titleZh": "阿里巴巴的新开源模型Qwen的运行任务费用为0.55美元，比其前身便宜约6倍。",
+      "titleZh": "阿里巴巴的新型开源Qwen模型以0.55美元的价格运行任务，比其前身便宜约6倍。",
       "summary": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor The Decoder",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
       "pubDate": 1796371200000,
@@ -1686,7 +1686,7 @@
     {
       "id": "43952430",
       "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "titleZh": "随着全球对人工智能安全的担忧日益加剧，中国的DeepSeek对开源模型设定了限制",
+      "titleZh": "随着全球对人工智能安全的担忧加剧，中国的DeepSeek对开源模型设定了限制",
       "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
       "pubDate": 1796284800000,
@@ -1749,7 +1749,7 @@
     {
       "id": "-2115157368",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间智能",
+      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间情报处理速度",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially p…",
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "pubDate": 1796119247000,
@@ -2022,7 +2022,7 @@
     {
       "id": "-1183454760",
       "title": "When agents act on their own, governance has to live in the data layer",
-      "titleZh": "当代理自行行动时，治理必须存在于数据层",
+      "titleZh": "当代理自行行动时，治理必须存在于数据层中",
       "summary": "Presented by EDBRead more",
       "link": "https://venturebeat.com/security/when-agents-act-on-their-own-governance-has-to-live-in-the-data-layer",
       "pubDate": 1787832060000,
@@ -2085,7 +2085,7 @@
     {
       "id": "257049637",
       "title": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic",
-      "titleZh": "中国月之暗面（Moonshot AI）声称Kimi K3可以与OpenAI和Anthropic相媲美",
+      "titleZh": "中国月之暗面的人工智能公司声称，Kimi K3可以与OpenAI和Anthropic相媲美",
       "summary": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRWRCTzZXLWRlVV9jYTRzN3ktc1lFLWExbVlPa09HSVEwR0VyVWhxYkcxNG5mRUVHcDdGRVFaQ0hoOU95OHQ5ZmtRWkYxcnh6Z2dkYUowZ0FmQQ?oc=5",
       "pubDate": 1784271600000,
@@ -2127,7 +2127,7 @@
     {
       "id": "-1808614551",
       "title": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift",
-      "titleZh": "中国人工智能已然升级，并使人们重新关注开放权重模型的转变",
+      "titleZh": "中国人工智能已然升级，并使人们的注意力重新聚焦于开放权重模型的转变",
       "summary": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift CNBC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2gxRHB2VXl2NEdXWHowb0QtcEFsanhlQk5zTEQzWE03cjd5QWluNjV0VWtWUi1Ia2JIOFVQODdhYWloYTdxR0xWOU5MSHBXazJkeEo4SW1Db2I2Ul9CMjRjeVBLLUVFWS1objBHNy1Rb2NYYTFQT0pKWlZja0tVMThCWlJ3SkFVY3N6VmJB0gGTAUFVX3lxTE1sd0lHVWVmRHpwZ1FtV3BGV1E0TGpLRzhuWE14QTZ6ZUJjblBEdXVFYnhtbnJYR3BCcHhPVFFUcmxOS1cxU0NmMnc4VkwydVpIZVZPWUVQdUo4aDhRc3lEaWh1N0JWcy1iZTdHZldtZm1RN0c4WTNYQlV3REJtZVhjZjBVd0tuTzhnTmNLS1lHRl90NA?oc=5",
       "pubDate": 1784271600000,
@@ -2169,7 +2169,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway 获得1亿美元融资，以AI原生云基础设施挑战AWS",
+      "titleZh": "Railway 获得 1 亿美元融资，以 AI 原生云基础设施挑战 AWS",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2190,7 +2190,7 @@
     {
       "id": "749662964",
       "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
-      "titleZh": "Claude Code 的费用高达每月 200 美元。Goose 免费提供同样的功能。",
+      "titleZh": "Claude Code的费用高达每月200美元。Goose 免费提供同样的功能。",
       "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive.Read more",
       "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
       "pubDate": 1768831200000,
@@ -2379,7 +2379,7 @@
     {
       "id": "297070690",
       "title": "Microsoft empowers startups in India to achieve more",
-      "titleZh": "微软助力印度的初创企业取得更多成就",
+      "titleZh": "微软助力印度初创企业取得更多成就",
       "summary": "Five startups showcase their unique propositions at Future Decoded Tech Summit Bengaluru, February 25, 2020: Startups are an indisputable innovation engine, and Microsoft is partnering with startups a…",
       "link": "https://news.microsoft.com/en-in/microsoft-empowers-startups-in-india-to-achieve-more/",
       "pubDate": 1582633175000,
