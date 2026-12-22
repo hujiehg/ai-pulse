@@ -1,8 +1,155 @@
 {
-  "updated": "2026-12-21T18:03:06.009Z",
+  "updated": "2026-12-22T00:55:23.628Z",
   "count": 115,
   "sources": 12,
   "items": [
+    {
+      "id": "1125425532",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "titleZh": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "pubDate": 1797890148000,
+      "vendor": "techcrunch",
+      "category": "Safety",
+      "impact": "med",
+      "score": 42,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 1,
+        "cw": 10,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "1892331975",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "titleZh": "OpenAI正在放宽对其模型的限制，以利网络安全专业人士",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "pubDate": 1797888940000,
+      "vendor": "techcrunch",
+      "category": "Release",
+      "impact": "high",
+      "score": 61,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 3,
+        "cw": 25,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "1937175850",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "titleZh": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "pubDate": 1797884087000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 48,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-441559884",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "titleZh": "Anthropic发布具备增强型3D技能的新款Sonnet和Opus模型",
+      "summary": "Pricing will remain the same for both models.",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "pubDate": 1797881400000,
+      "vendor": "techcrunch",
+      "category": "Release",
+      "impact": "high",
+      "score": 54,
+      "scoreBreakdown": {
+        "cq": 14,
+        "kv": 2,
+        "cw": 25,
+        "st": 8,
+        "rc": 4,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-382918380",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "titleZh": "另一名人工智能员工因对前沿发展步伐的担忧而离开谷歌",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha…",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "pubDate": 1797876817000,
+      "vendor": "techcrunch",
+      "category": "Safety",
+      "impact": "high",
+      "score": 45,
+      "scoreBreakdown": {
+        "cq": 22,
+        "kv": 1,
+        "cw": 10,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
+    {
+      "id": "-825642708",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "titleZh": "在配备 DFlash2 绘图器的笔记本电脑和手机上，LFM3 的速度最高可提升 4.5 倍",
+      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "pubDate": 1797876759000,
+      "vendor": "huggingface",
+      "category": "Product",
+      "impact": "med",
+      "score": 44,
+      "scoreBreakdown": {
+        "cq": 11,
+        "kv": 0,
+        "cw": 15,
+        "st": 14,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "HuggingFace"
+    },
+    {
+      "id": "-1299591419",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "titleZh": "OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "pubDate": 1797876335000,
+      "vendor": "techcrunch",
+      "category": "Release",
+      "impact": "high",
+      "score": 59,
+      "scoreBreakdown": {
+        "cq": 20,
+        "kv": 2,
+        "cw": 25,
+        "st": 8,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
     {
       "id": "-443893599",
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
@@ -13,13 +160,13 @@
       "vendor": "techcrunch",
       "category": "Research",
       "impact": "med",
-      "score": 54,
+      "score": 52,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 22,
         "st": 8,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -34,22 +181,22 @@
       "vendor": "huggingface",
       "category": "Agent",
       "impact": "med",
-      "score": 43,
+      "score": 41,
       "scoreBreakdown": {
         "cq": 11,
         "kv": 0,
         "cw": 12,
         "st": 14,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "HuggingFace"
     },
     {
-      "id": "1471627972",
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
-      "titleZh": "Earendil发布开源智能体操作系统Pi Roam",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "id": "-405698063",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "titleZh": "Earendil 发布开源智能体操作系统 Pi Roam",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "pubDate": 1797872400000,
       "vendor": "techcrunch",
@@ -58,73 +205,73 @@
       "score": 61,
       "scoreBreakdown": {
         "cq": 16,
-        "kv": 6,
+        "kv": 8,
         "cw": 25,
         "st": 8,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
     },
     {
-      "id": "1288661943",
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-      "titleZh": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "id": "-1848163971",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "titleZh": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become …",
       "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "pubDate": 1797871331000,
       "vendor": "techcrunch",
       "category": "Agent",
       "impact": "med",
-      "score": 48,
+      "score": 46,
       "scoreBreakdown": {
         "cq": 22,
         "kv": 0,
         "cw": 12,
         "st": 8,
-        "rc": 5,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
+    },
+    {
+      "id": "19433539",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "titleZh": "2026 年 70 条最有帮助的提示和建议",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "pubDate": 1797868800000,
+      "vendor": "google",
+      "category": "Product",
+      "impact": "med",
+      "score": 58,
+      "scoreBreakdown": {
+        "cq": 22,
+        "kv": 2,
+        "cw": 15,
+        "st": 15,
+        "rc": 3,
+        "cs": 1
+      },
+      "source": "Google AI"
     },
     {
       "id": "-897122253",
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "titleZh": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
       "pubDate": 1797864756000,
       "vendor": "techcrunch",
       "category": "Agent",
       "impact": "med",
-      "score": 39,
+      "score": 38,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 0,
         "cw": 12,
         "st": 8,
-        "rc": 4,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "-218848874",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "titleZh": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "pubDate": 1797863650000,
-      "vendor": "techcrunch",
-      "category": "Research",
-      "impact": "med",
-      "score": 53,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 0,
-        "cw": 22,
-        "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -132,20 +279,20 @@
     {
       "id": "844472164",
       "title": "Introducing OpenAI Voyager",
-      "titleZh": "隆重推出 OpenAI Voyager",
+      "titleZh": "隆重推出OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "link": "https://openai.com/index/voyager",
       "pubDate": 1797861600000,
       "vendor": "openai",
       "category": "Release",
       "impact": "med",
-      "score": 63,
+      "score": 62,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 0,
         "cw": 25,
         "st": 15,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "OpenAI"
@@ -237,7 +384,7 @@
     {
       "id": "576060860",
       "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "titleZh": "椭圆曲线上的无除法合力、全密度模子集和与代数系属",
+      "titleZh": "椭圆曲线上的无除法合力、全密度模子集和与代数系数",
       "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked t…",
       "link": "https://arxiv.org/abs/2612.29654",
       "pubDate": 1797829200000,
@@ -258,7 +405,7 @@
     {
       "id": "1846248140",
       "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "titleZh": "跨越自我认知和自我关照倾向指标的LLM中的尺度关系和家族相似性效应",
+      "titleZh": "跨越自我认知和自我看待倾向性指标的LLM中的缩放关系和家族相似性效应",
       "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recogn…",
       "link": "https://arxiv.org/abs/2612.29685",
       "pubDate": 1797829200000,
@@ -403,25 +550,25 @@
       "source": "arXiv"
     },
     {
-      "id": "-139146621",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "titleZh": "在印度，得益于人工智能的推动，占星应用程序已经超过了约会应用程序。",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "pubDate": 1797814800000,
-      "vendor": "techcrunch",
-      "category": "Product",
+      "id": "37400465",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "titleZh": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "pubDate": 1797811200000,
+      "vendor": "openai",
+      "category": "Research",
       "impact": "med",
-      "score": 43,
+      "score": 63,
       "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 3,
+        "cq": 22,
+        "kv": 1,
+        "cw": 22,
+        "st": 15,
+        "rc": 2,
         "cs": 1
       },
-      "source": "TechCrunch"
+      "source": "OpenAI"
     },
     {
       "id": "194272212",
@@ -433,100 +580,16 @@
       "vendor": "deepseek",
       "category": "Research",
       "impact": "med",
-      "score": 59,
+      "score": 58,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 3,
         "cw": 22,
         "st": 12,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "Google News"
-    },
-    {
-      "id": "978971918",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "titleZh": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "pubDate": 1797803322000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 41,
-      "scoreBreakdown": {
-        "cq": 14,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "-1837136229",
-      "title": "US Senate passes new chip export controls",
-      "titleZh": "美国参议院通过新的芯片出口管制法案",
-      "summary": "The House could take up the bill on Monday.",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "pubDate": 1797800706000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 39,
-      "scoreBreakdown": {
-        "cq": 12,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 3,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "171485094",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "titleZh": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "pubDate": 1797787594000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 42,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "861583958",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "titleZh": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "pubDate": 1797783000000,
-      "vendor": "techcrunch",
-      "category": "Product",
-      "impact": "med",
-      "score": 42,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 0,
-        "cw": 15,
-        "st": 8,
-        "rc": 2,
-        "cs": 1
-      },
-      "source": "TechCrunch"
     },
     {
       "id": "-1809511413",
@@ -601,13 +664,13 @@
       "vendor": "kimi",
       "category": "Product",
       "impact": "med",
-      "score": 50,
+      "score": 49,
       "scoreBreakdown": {
         "cq": 20,
         "kv": 0,
         "cw": 15,
         "st": 12,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "Google News"
@@ -657,7 +720,7 @@
     {
       "id": "-1426097217",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "titleZh": "保持知情：衡量对代理人调解的人工智能研究的人为监督",
+      "titleZh": "保持知情：衡量对代理人介导的人工智能研究的人为监督",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "pubDate": 1797593400000,
@@ -678,7 +741,7 @@
     {
       "id": "577072631",
       "title": "Mistral vs Qwen: Which Open-Weight AI Offers Better Value?",
-      "titleZh": "Mistral 与 Qwen：哪款开源权重 AI 更具性价比？",
+      "titleZh": "Mistral与Qwen：哪款开源权重AI更具性价比？",
       "summary": "Mistral vs Qwen: Which Open-Weight AI Offers Better Value? Emergent",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBySmdJY3RiNWtQQ213SXVFdWlUUnFDUnZQMEVhOFB0MjVlSFV1aG50QUpPNU5fWU1wSThYbDQtNmtnVVUyUGJuTFZwNV9vdUhYVmtr?oc=5",
       "pubDate": 1797592634000,
@@ -720,7 +783,7 @@
     {
       "id": "-208507717",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "titleZh": "隆重推出具备全双工视频功能的GPT-Live-1.2",
+      "titleZh": "隆重推出支持全双工视频的GPT-Live-1.2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "link": "https://openai.com/index/introducing-gpt-live-1-2",
       "pubDate": 1797580800000,
@@ -741,7 +804,7 @@
     {
       "id": "1081900939",
       "title": "Market beyond your means",
-      "titleZh": "超出您承受能力的市场",
+      "titleZh": "超出您承受能力的营销",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "link": "https://openai.com/index/market-beyond-your-means",
       "pubDate": 1797552000000,
@@ -752,27 +815,6 @@
       "scoreBreakdown": {
         "cq": 14,
         "kv": 0,
-        "cw": 15,
-        "st": 15,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "OpenAI"
-    },
-    {
-      "id": "1007104566",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "titleZh": "一家小型财富管理公司如何让ChatGPT、Codex和Dots发挥作用",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "pubDate": 1797552000000,
-      "vendor": "openai",
-      "category": "Product",
-      "impact": "med",
-      "score": 51,
-      "scoreBreakdown": {
-        "cq": 18,
-        "kv": 1,
         "cw": 15,
         "st": 15,
         "rc": 1,
@@ -888,7 +930,7 @@
     {
       "id": "1367813591",
       "title": "Introducing EmbeddingGemma for Biomedicine",
-      "titleZh": "EmbeddingGemma 生物医学版简介",
+      "titleZh": "隆重推出用于生物医学的 EmbeddingGemma",
       "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "pubDate": 1797526800000,
@@ -930,7 +972,7 @@
     {
       "id": "-886516211",
       "title": "What artists taught us about creative tools in 2026",
-      "titleZh": "2026 年艺术家向我们传授的创意工具知识",
+      "titleZh": "2026 年艺术家教会我们的创意工具知识",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "pubDate": 1797516000000,
@@ -951,7 +993,7 @@
     {
       "id": "-221533091",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "titleZh": "绘制人工智能评估生态系统图谱：专业知识、可及性和开放性",
+      "titleZh": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
       "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "pubDate": 1797465600000,
@@ -1098,7 +1140,7 @@
     {
       "id": "-916331833",
       "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "titleZh": "分词器 v1.0.0：更快。更准确。随处可用。",
+      "titleZh": "分词器 v1.0.0：更快。更准确。无处不在。",
       "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
       "link": "https://huggingface.co/blog/tokenizers-v1-release",
       "pubDate": 1797379200000,
@@ -1257,27 +1299,6 @@
         "cq": 11,
         "kv": 0,
         "cw": 15,
-        "st": 14,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "HuggingFace"
-    },
-    {
-      "id": "-663933451",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "titleZh": "构建稳健且适应特定领域的表格基础模型",
-      "summary": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "pubDate": 1797347588000,
-      "vendor": "huggingface",
-      "category": "Research",
-      "impact": "med",
-      "score": 51,
-      "scoreBreakdown": {
-        "cq": 11,
-        "kv": 2,
-        "cw": 22,
         "st": 14,
         "rc": 1,
         "cs": 1
@@ -1476,7 +1497,7 @@
     {
       "id": "-2016614194",
       "title": "Accurate, robust transcription for real-world audio",
-      "titleZh": "准确、稳健的转写，适用于真实世界的音频",
+      "titleZh": "针对真实音频的准确、稳健的转录",
       "summary": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "pubDate": 1796922400000,
@@ -1493,27 +1514,6 @@
         "cs": 1
       },
       "source": "DeepMind"
-    },
-    {
-      "id": "290304469",
-      "title": "New updates to SynthID Detector",
-      "titleZh": "SynthID 检测器的最新更新",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "pubDate": 1796922000000,
-      "vendor": "google",
-      "category": "Product",
-      "impact": "high",
-      "score": 49,
-      "scoreBreakdown": {
-        "cq": 16,
-        "kv": 2,
-        "cw": 15,
-        "st": 15,
-        "rc": 0,
-        "cs": 1
-      },
-      "source": "Google AI"
     },
     {
       "id": "349147009",
@@ -1602,7 +1602,7 @@
     {
       "id": "-1651323737",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "titleZh": "NVIDIA开放模型邀请研究人员在各个领域开拓创新",
+      "titleZh": "NVIDIA 开源模型邀请研究人员在各个领域开拓创新",
       "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open mode…",
       "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "pubDate": 1796681357000,
@@ -1623,7 +1623,7 @@
     {
       "id": "354007440",
       "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
-      "titleZh": "阿里巴巴的新型开源Qwen模型以0.55美元的价格运行任务，比其前身便宜约6倍。",
+      "titleZh": "阿里巴巴的新开源模型Qwen的运行任务费用为0.55美元，比其前身便宜约6倍。",
       "summary": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor The Decoder",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTnpNN1BSaURjdEU0ZzJGbWUyemE2dDQySVRiZzdZMFdtWUF5Ny02TGNXRUpXbXZuenJTODFwVFdDbExLTGs5VWxzaGNnMDQtWnJpMzNIVWJsS1RmWjhwYzM1TVptWGxxY2ZpYUVSX1QxSkJFOFpuRVZTOTVQNU1zWVZ3SDdBbDZkUmg2UDRWbDNRUDJCVDlWWTlWaWtNbFJwaElxOHhBVVZXQnAxdHdxTk9XYw?oc=5",
       "pubDate": 1796371200000,
@@ -1686,7 +1686,7 @@
     {
       "id": "43952430",
       "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "titleZh": "随着全球对人工智能安全的担忧加剧，中国的DeepSeek对开源模型设定了限制",
+      "titleZh": "随着全球对人工智能安全的担忧日益加剧，中国的DeepSeek对开源模型设定了限制",
       "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5",
       "pubDate": 1796284800000,
@@ -1707,7 +1707,7 @@
     {
       "id": "-254445324",
       "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips",
-      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码，以便在华为芯片上运行人工智能",
+      "titleZh": "随着美国限制措施的加码，DeepSeek开源代码以便在华为芯片上运行人工智能",
       "summary": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
       "pubDate": 1796198400000,
@@ -1749,7 +1749,7 @@
     {
       "id": "-2115157368",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，以加快从地球到轨道的地理空间情报处理速度",
+      "titleZh": "NVIDIA GeoNeMo帮助开发者构建代理，加速从地球到轨道的地理空间智能",
       "summary": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially p…",
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "pubDate": 1796119247000,
@@ -2085,7 +2085,7 @@
     {
       "id": "257049637",
       "title": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic",
-      "titleZh": "中国月之暗面的人工智能公司声称，Kimi K3可以与OpenAI和Anthropic相媲美",
+      "titleZh": "中国月之暗面人工智能公司声称Kimi K3可以与OpenAI和Anthropic相媲美",
       "summary": "China's Moonshot AI claims Kimi K3 can rival OpenAI and Anthropic BBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRRWRCTzZXLWRlVV9jYTRzN3ktc1lFLWExbVlPa09HSVEwR0VyVWhxYkcxNG5mRUVHcDdGRVFaQ0hoOU95OHQ5ZmtRWkYxcnh6Z2dkYUowZ0FmQQ?oc=5",
       "pubDate": 1784271600000,
@@ -2127,7 +2127,7 @@
     {
       "id": "-1808614551",
       "title": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift",
-      "titleZh": "中国人工智能已然升级，并使人们的注意力重新聚焦于开放权重模型的转变",
+      "titleZh": "中国人工智能已然升级，并使人们重新关注开放权重模型的转变",
       "summary": "Chinese AI has leveled up, and brought renewed focus on the open weight model shift CNBC",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2gxRHB2VXl2NEdXWHowb0QtcEFsanhlQk5zTEQzWE03cjd5QWluNjV0VWtWUi1Ia2JIOFVQODdhYWloYTdxR0xWOU5MSHBXazJkeEo4SW1Db2I2Ul9CMjRjeVBLLUVFWS1objBHNy1Rb2NYYTFQT0pKWlZja0tVMThCWlJ3SkFVY3N6VmJB0gGTAUFVX3lxTE1sd0lHVWVmRHpwZ1FtV3BGV1E0TGpLRzhuWE14QTZ6ZUJjblBEdXVFYnhtbnJYR3BCcHhPVFFUcmxOS1cxU0NmMnc4VkwydVpIZVZPWUVQdUo4aDhRc3lEaWh1N0JWcy1iZTdHZldtZm1RN0c4WTNYQlV3REJtZVhjZjBVd0tuTzhnTmNLS1lHRl90NA?oc=5",
       "pubDate": 1784271600000,
@@ -2169,7 +2169,7 @@
     {
       "id": "-1380991222",
       "title": "Railway secures $100 million to challenge AWS with AI-native cloud infrastructure",
-      "titleZh": "Railway 获得 1 亿美元融资，以 AI 原生云基础设施挑战 AWS",
+      "titleZh": "Railway 获得 1.00 亿美元融资，以 AI 原生云基础设施挑战 AWS",
       "summary": "Railway, a San Francisco-based cloud platform that has quietly amassed two million developers without spending a dollar on marketing, announced Thursday that it raised $100 million in a Series B fundi…",
       "link": "https://venturebeat.com/infrastructure/railway-secures-usd100-million-to-challenge-aws-with-ai-native-cloud",
       "pubDate": 1769090400000,
@@ -2190,7 +2190,7 @@
     {
       "id": "749662964",
       "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
-      "titleZh": "Claude Code的费用高达每月200美元。Goose 免费提供同样的功能。",
+      "titleZh": "Claude Code 每月费用高达 $200。Goose 免费提供同样的功能。",
       "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive.Read more",
       "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
       "pubDate": 1768831200000,
@@ -2211,7 +2211,7 @@
     {
       "id": "251294355",
       "title": "Technology, recovery, and responsibility",
-      "titleZh": "技术、恢复和责任",
+      "titleZh": "技术、回收和责任",
       "summary": "By Sriram Rajamani, Managing Director, Microsoft Research India We started 2021 with the hope that the COVID-19 vaccines will immunize enough of the world’s population to give herd immunity in the com…",
       "link": "https://news.microsoft.com/en-in/technology-recovery-and-responsibility-sriram-rajamani/",
       "pubDate": 1615961906000,
@@ -2358,7 +2358,7 @@
     {
       "id": "-150806068",
       "title": "Microsoft announces program to accelerate growth of agritech startups in India",
-      "titleZh": "微软宣布推出一项计划，以加速印度农业科技初创企业的成长",
+      "titleZh": "微软宣布推出计划，以加速印度农业科技初创企业的成长",
       "summary": "New Delhi, June 03, 2020: Microsoft announced the launch of a program for agritech startups in India that are committed to driving transformation in agriculture. The Microsoft for Agritech Startups pr…",
       "link": "https://news.microsoft.com/en-in/microsoft-agritech-startups-program-india-launch/",
       "pubDate": 1591162175000,
@@ -2379,7 +2379,7 @@
     {
       "id": "297070690",
       "title": "Microsoft empowers startups in India to achieve more",
-      "titleZh": "微软助力印度初创企业取得更多成就",
+      "titleZh": "微软助力印度初创企业成就更多",
       "summary": "Five startups showcase their unique propositions at Future Decoded Tech Summit Bengaluru, February 25, 2020: Startups are an indisputable innovation engine, and Microsoft is partnering with startups a…",
       "link": "https://news.microsoft.com/en-in/microsoft-empowers-startups-in-india-to-achieve-more/",
       "pubDate": 1582633175000,
@@ -2400,7 +2400,7 @@
     {
       "id": "1830923333",
       "title": "Myntra accelerates its digital transformation journey with Microsoft Cloud",
-      "titleZh": "Myntra借助Microsoft Cloud加速其数字化转型之旅",
+      "titleZh": "Myntra借助微软云加速其数字化转型之旅",
       "summary": "reimagines online shopping experience for customers Azure powers biggest-ever End of Reason Sale New Delhi, February 19, 2020: Myntra, India’s leading destination for fashion and lifestyle, has partne…",
       "link": "https://news.microsoft.com/en-in/myntra-digital-transformation-microsoft-cloud/",
       "pubDate": 1582092103000,
