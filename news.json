@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-24T20:24:46.438Z",
+  "updated": "2026-12-25T00:29:22.002Z",
   "count": 114,
   "sources": 12,
   "items": [
+    {
+      "id": "636306047",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "titleZh": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "pubDate": 1798151562000,
+      "vendor": "techcrunch",
+      "category": "Product",
+      "impact": "med",
+      "score": 47,
+      "scoreBreakdown": {
+        "cq": 18,
+        "kv": 0,
+        "cw": 15,
+        "st": 8,
+        "rc": 5,
+        "cs": 1
+      },
+      "source": "TechCrunch"
+    },
     {
       "id": "-2139358964",
       "title": "Why tech made us feel insane this year",
@@ -13,13 +34,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 42,
+      "score": 41,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 0,
         "cw": 15,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -34,13 +55,13 @@
       "vendor": "techcrunch",
       "category": "Product",
       "impact": "med",
-      "score": 48,
+      "score": 47,
       "scoreBreakdown": {
         "cq": 18,
         "kv": 2,
         "cw": 15,
         "st": 8,
-        "rc": 4,
+        "rc": 3,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -90,7 +111,7 @@
     {
       "id": "-1648664943",
       "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "titleZh": "叙事供应链：跨 LLM 训练、提炼和部署移交的范围界定行为安全证据",
+      "titleZh": "叙事供应链：跨 LLM 训练、提炼和部署交接的范围界定行为安全证据",
       "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such clai…",
       "link": "https://arxiv.org/abs/2612.37840",
       "pubDate": 1798088400000,
@@ -153,7 +174,7 @@
     {
       "id": "265468837",
       "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "titleZh": "从奥林匹克竞赛到文字题：揭示大型语言模型中的推理缺陷",
+      "titleZh": "从奥林匹克竞赛到应用题：揭示大型语言模型中的推理缺陷",
       "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding com…",
       "link": "https://arxiv.org/abs/2612.37882",
       "pubDate": 1798088400000,
@@ -265,13 +286,13 @@
       "vendor": "techcrunch",
       "category": "Research",
       "impact": "med",
-      "score": 47,
+      "score": 46,
       "scoreBreakdown": {
         "cq": 12,
         "kv": 1,
         "cw": 22,
         "st": 8,
-        "rc": 3,
+        "rc": 2,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -279,7 +300,7 @@
     {
       "id": "329822994",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "titleZh": "在Anthropic内部，AI代理主导一切，人类则努力跟上步伐",
+      "titleZh": "在Anthropic内部，AI代理大显身手，人类则努力跟上步伐",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e…",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "pubDate": 1798051870000,
@@ -363,20 +384,20 @@
     {
       "id": "-2053473275",
       "title": "Animating worlds",
-      "titleZh": "生机勃勃的世界",
+      "titleZh": "让世界动起来",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "link": "https://openai.com/index/animating-worlds",
       "pubDate": 1797984000000,
       "vendor": "openai",
       "category": "Product",
       "impact": "med",
-      "score": 43,
+      "score": 42,
       "scoreBreakdown": {
         "cq": 10,
         "kv": 0,
         "cw": 15,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -391,13 +412,13 @@
       "vendor": "openai",
       "category": "Agent",
       "impact": "med",
-      "score": 47,
+      "score": 46,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 1,
         "cw": 12,
         "st": 15,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "OpenAI"
@@ -412,13 +433,13 @@
       "vendor": "techcrunch",
       "category": "Research",
       "impact": "med",
-      "score": 49,
+      "score": 48,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 22,
         "st": 8,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -433,13 +454,13 @@
       "vendor": "techcrunch",
       "category": "Agent",
       "impact": "med",
-      "score": 39,
+      "score": 38,
       "scoreBreakdown": {
         "cq": 16,
         "kv": 0,
         "cw": 12,
         "st": 8,
-        "rc": 2,
+        "rc": 1,
         "cs": 1
       },
       "source": "TechCrunch"
@@ -447,7 +468,7 @@
     {
       "id": "1916038668",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "titleZh": "搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT 更智能了",
+      "titleZh": "搭载 GPT-6.3 Astra 的新版金融服务版 ChatGPT 更智能了",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "pubDate": 1797966000000,
@@ -468,7 +489,7 @@
     {
       "id": "-589767421",
       "title": "Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash",
-      "titleZh": "Moonshot AI 推出更便宜、更快的 Kimi K3.2 Flash，瞄准高负载业务工作负载",
+      "titleZh": "Moonshot AI 推出更便宜、更快的 Kimi K3.2 Flash，瞄准高负载业务工作量",
       "summary": "Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash PYMNTS.com",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGk5aWJyZENJSHg3X2thTExxbkVkbEhyaDFnRXI0NXVjVUE5aC05RmlRbmJyVERTdFJXQUQ2LUdXbW9tc0VVcE4wamwyQkQ3d1BvWWJQRUhCMlVhTDY0UVNmNjMtVVpGNXBrX3B0cGphclFQd1J4T0QyVW1EOXhhWExjT19HX05LT1U2Q3BCeHhVR0Q5X09PcHFRX3BackQ4bEpSS2RZeFgzZE5VODNrWFVLaDlNNVhMOS1Pc3Q3ZnRTcFkwRFNpdmFsWW5pVFRaYXNWNWxn?oc=5",
       "pubDate": 1797960454000,
@@ -520,27 +541,6 @@
       "score": 38,
       "scoreBreakdown": {
         "cq": 16,
-        "kv": 0,
-        "cw": 12,
-        "st": 8,
-        "rc": 1,
-        "cs": 1
-      },
-      "source": "TechCrunch"
-    },
-    {
-      "id": "-1611035267",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "titleZh": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "pubDate": 1797954315000,
-      "vendor": "techcrunch",
-      "category": "Agent",
-      "impact": "med",
-      "score": 40,
-      "scoreBreakdown": {
-        "cq": 18,
         "kv": 0,
         "cw": 12,
         "st": 8,
@@ -615,7 +615,7 @@
     {
       "id": "1886838494",
       "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
-      "titleZh": "Moonshot AI推出低成本模型，向DeepSeek发起挑战",
+      "titleZh": "Moonshot AI 推出低成本模型，向 DeepSeek 发起挑战",
       "summary": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek The Information",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
       "pubDate": 1797931140000,
@@ -720,7 +720,7 @@
     {
       "id": "-1198187523",
       "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
-      "titleZh": "Moonshot发布全新AI模型，专注于速度和经济性",
+      "titleZh": "Moonshot发布全新AI模型，重点关注速度和经济性",
       "summary": "Moonshot Unveils New AI Model With Focus on Speed, Affordability Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcEZwdEw5Z096N1E0dVk4bmluZEdjUDFTU2dWU3ZYWGtKaDBxSU1DbkhiZGNLTWlrWXpYazlOdkVkSkNrc1lLdERydl9tNm1oNGpsQVFHZnRzYk4zV2doRjdBaWlaZ0VUS1pLVVpMOWh4bXBpSnBYZGlTNVBSaURzQXgxeHhFRmtEcUtrMl9uM3FhQ0h0OVpuNXJlLVE4YVctSzVWSHJqWGF3Znl2d0tqOVIwTk1HUkFxSmliNUlnX2M?oc=5",
       "pubDate": 1797911160000,
@@ -783,7 +783,7 @@
     {
       "id": "-251136155",
       "title": "Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes",
-      "titleZh": "独家报道：DeepSeek模型能够在不到五分钟的时间内攻破一些Web应用程序",
+      "titleZh": "独家报道：DeepSeek模型能在不到五分钟的时间内攻破一些Web应用程序",
       "summary": "Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes The Information",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5",
       "pubDate": 1797883260000,
@@ -888,7 +888,7 @@
     {
       "id": "631155248",
       "title": "Tencent WorkBuddy Adds Alibaba Qwen: AI Office Race Shifts Beyond Models",
-      "titleZh": "腾讯WorkBuddy接入阿里云通义千问：AI办公竞争超越模型范畴",
+      "titleZh": "腾讯WorkBuddy接入阿里云通义千问：AI办公竞争已不再局限于模型",
       "summary": "Tencent WorkBuddy Adds Alibaba Qwen: AI Office Race Shifts Beyond Models Longbridge",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CXzZxV0lyNXk5NjRVM2d0cXdXd1JIX2J5YVlGdlZWbmlPYnlQLU1yTU5ldy1hM2xlUzZQdUxRV3lmNjV2czlvYkxzNmN4NElIYk04?oc=5",
       "pubDate": 1797844388000,
@@ -930,7 +930,7 @@
     {
       "id": "-1121570969",
       "title": "The next generation of game development",
-      "titleZh": "新一代游戏开发",
+      "titleZh": "下一代游戏开发",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "link": "https://openai.com/index/next-generation-game-development",
       "pubDate": 1797831840000,
@@ -951,7 +951,7 @@
     {
       "id": "-729846865",
       "title": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports",
-      "titleZh": "Kimi K3发布8周后，月之暗面正在向警方报案",
+      "titleZh": "Kimi K3发布8周后，月之暗面开始报警",
       "summary": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports BeInCrypto",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRzNrbmhWd3ZSNVhkSkJRWWJpNmVScF85dkpackVmcWU3NzdCS01HeThMTFNXbDdMTjFZNVFJWVdEREpOX1VjT3huSGtpRlB3VVpwZnMtekk5SjlBYnhVU1MxR2llVzRsNkVHOXFFRnNIUjZLOHc?oc=5",
       "pubDate": 1797830813000,
@@ -972,7 +972,7 @@
     {
       "id": "-1169170769",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "titleZh": "Hebbia 使用 GPT-6.3 以减少 40% 的步骤获得正确答案",
+      "titleZh": "Hebbia 使用 GPT-6.3，以减少 40% 的步骤获得正确答案",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "pubDate": 1797811200000,
@@ -1056,7 +1056,7 @@
     {
       "id": "-733339604",
       "title": "Qwen vs ChatGPT (2026): Scores, Prices, Privacy, Verdict",
-      "titleZh": "通义千问与ChatGPT（2026年）：得分、价格、隐私、评判",
+      "titleZh": "通义千问与 ChatGPT 对比（2026 年）：评分、价格、隐私、评判",
       "summary": "Qwen vs ChatGPT (2026): Scores, Prices, Privacy, Verdict Fello AI",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OQ1VNZkRZQWd1enVtNjR4MFpfZlZpRUwxa3VCYjExSXBjN3ZTMHFKMDVJQTlOZk5XcHdQTEpENVJSaVo0SGx2TlUyckY?oc=5",
       "pubDate": 1797667200000,
@@ -1105,13 +1105,13 @@
       "vendor": "huggingface",
       "category": "Agent",
       "impact": "high",
-      "score": 45,
+      "score": 44,
       "scoreBreakdown": {
         "cq": 14,
         "kv": 3,
         "cw": 12,
         "st": 14,
-        "rc": 1,
+        "rc": 0,
         "cs": 1
       },
       "source": "HuggingFace"
@@ -1161,7 +1161,7 @@
     {
       "id": "1367813591",
       "title": "Introducing EmbeddingGemma for Biomedicine",
-      "titleZh": "隆重推出用于生物医学的 EmbeddingGemma",
+      "titleZh": "隆重推出面向生物医学的 EmbeddingGemma",
       "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "pubDate": 1797526800000,
@@ -1203,7 +1203,7 @@
     {
       "id": "-886516211",
       "title": "What artists taught us about creative tools in 2026",
-      "titleZh": "2026年艺术家教会我们的创意工具知识",
+      "titleZh": "2026 年艺术家教会我们的创意工具知识",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "pubDate": 1797516000000,
@@ -1224,7 +1224,7 @@
     {
       "id": "-221533091",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "titleZh": "绘制人工智能评估生态系统图谱：专业知识、可及性和开放性",
+      "titleZh": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
       "summary": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "pubDate": 1797465600000,
@@ -1266,7 +1266,7 @@
     {
       "id": "-278713435",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "titleZh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的疆界",
+      "titleZh": "借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界",
       "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "pubDate": 1797451418000,
@@ -1308,7 +1308,7 @@
     {
       "id": "-1861656348",
       "title": "Hugging Face Memo Series",
-      "titleZh": "拥抱脸备忘录系列",
+      "titleZh": "拥抱脸便签系列",
       "summary": "Hugging Face Memo Series",
       "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
       "pubDate": 1797423644000,
@@ -1476,7 +1476,7 @@
     {
       "id": "1183881985",
       "title": "3 things we learned from 60 million AI interactions",
-      "titleZh": "我们从6000万次人工智能互动中汲取的3大经验",
+      "titleZh": "我们从6000万次人工智能互动中汲取的3点经验",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "pubDate": 1797343200000,
@@ -1602,7 +1602,7 @@
     {
       "id": "2056559853",
       "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "titleZh": "阿里巴巴的Qwen团队发布了Qwen-SVG，这是一款能够以代码形式生成图像、动画、文本和声音的AI模型",
+      "titleZh": "阿里巴巴的Qwen团队发布了Qwen-SVG，这是一款能够以代码形式生成图像、动画、文本和声音的人工智能模型。",
       "summary": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code The Decoder",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5",
       "pubDate": 1796976000000,
@@ -1728,7 +1728,7 @@
     {
       "id": "-1651323737",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "titleZh": "NVIDIA开放模型邀请研究人员在各个领域取得突破",
+      "titleZh": "NVIDIA 开源模型邀请研究人员在各个领域开拓创新",
       "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open mode…",
       "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "pubDate": 1796681357000,
@@ -1791,7 +1791,7 @@
     {
       "id": "-755787063",
       "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "titleZh": "阿里巴巴通义千问发布全双工语音模型Qwen-Audio-3.1-Live，可在Agent工作时进行语音对话",
+      "titleZh": "阿里云通义千问发布全双工语音模型Qwen-Audio-3.1-Live，该模型可在代理工作时进行语音对话",
       "summary": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work MarkTechPost",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdtIBmAFBVV95cUxQTF9wWXhQeEdKRy1qZjN2RUw0UkdGeVlmQ2QyNmVpMG9tUU1HaFdjVzdPQndwRjNkTWJvaXdCb051VjFGbjROSXVXcHpucEFPODNKUE9Cek5zTHhVTlVHdGs0OWdYN1pYSDllazZBb1lfLTNnWWJ3MTBxQVdoaGVNQW04TW4wTTljSEdqZEZyZ0pyMkFmelJZdg?oc=5",
       "pubDate": 1796198400000,
@@ -1875,7 +1875,7 @@
     {
       "id": "1286674121",
       "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "titleZh": "从工厂车间到农田，机器人借助NVIDIA技术承担起繁重的体力劳动",
+      "titleZh": "从工厂车间到农田，机器人借助NVIDIA技术承担繁重的工作",
       "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offl…",
       "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
       "pubDate": 1796119208000,
@@ -1980,7 +1980,7 @@
     {
       "id": "-1344783723",
       "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-      "titleZh": "NVIDIA DGX Spark开发者套件将办公桌变为超级计算实验室",
+      "titleZh": "NVIDIA DGX Spark开发者套件将办公桌变成超级计算实验室",
       "summary": "At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node …",
       "link": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
       "pubDate": 1794870005000,
@@ -2190,7 +2190,7 @@
     {
       "id": "251294355",
       "title": "Technology, recovery, and responsibility",
-      "titleZh": "技术、回收和责任",
+      "titleZh": "技术、恢复和责任",
       "summary": "By Sriram Rajamani, Managing Director, Microsoft Research India We started 2021 with the hope that the COVID-19 vaccines will immunize enough of the world’s population to give herd immunity in the com…",
       "link": "https://news.microsoft.com/en-in/technology-recovery-and-responsibility-sriram-rajamani/",
       "pubDate": 1615961906000,
@@ -2358,7 +2358,7 @@
     {
       "id": "297070690",
       "title": "Microsoft empowers startups in India to achieve more",
-      "titleZh": "微软助力印度的初创企业实现更多目标",
+      "titleZh": "微软助力印度的初创企业取得更多成就",
       "summary": "Five startups showcase their unique propositions at Future Decoded Tech Summit Bengaluru, February 25, 2020: Startups are an indisputable innovation engine, and Microsoft is partnering with startups a…",
       "link": "https://news.microsoft.com/en-in/microsoft-empowers-startups-in-india-to-achieve-more/",
       "pubDate": 1582633175000,
@@ -2379,7 +2379,7 @@
     {
       "id": "1830923333",
       "title": "Myntra accelerates its digital transformation journey with Microsoft Cloud",
-      "titleZh": "Myntra借助微软云加速数字化转型之旅",
+      "titleZh": "Myntra借助微软云加速其数字化转型之旅",
       "summary": "reimagines online shopping experience for customers Azure powers biggest-ever End of Reason Sale New Delhi, February 19, 2020: Myntra, India’s leading destination for fashion and lifestyle, has partne…",
       "link": "https://news.microsoft.com/en-in/myntra-digital-transformation-microsoft-cloud/",
       "pubDate": 1582092103000,
